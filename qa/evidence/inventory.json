@@ -1,0 +1,3997 @@
+[
+  {
+    "realm": 1,
+    "buttons": [
+      {
+        "text": "CodeQuest\nREALMS OF LOGIC",
+        "disabled": false,
+        "aria": null
+      },
+      {
+        "text": "Workspace",
+        "disabled": false,
+        "aria": null
+      },
+      {
+        "text": "Campaign",
+        "disabled": false,
+        "aria": null
+      },
+      {
+        "text": "Loadout",
+        "disabled": false,
+        "aria": null
+      },
+      {
+        "text": "Workshop",
+        "disabled": false,
+        "aria": null
+      },
+      {
+        "text": "",
+        "disabled": false,
+        "aria": null
+      },
+      {
+        "text": "Campaign",
+        "disabled": false,
+        "aria": null
+      },
+      {
+        "text": "Campaign map",
+        "disabled": false,
+        "aria": null
+      },
+      {
+        "text": "",
+        "disabled": false,
+        "aria": null
+      },
+      {
+        "text": "",
+        "disabled": false,
+        "aria": null
+      },
+      {
+        "text": "",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "Run code",
+        "disabled": false,
+        "aria": null
+      },
+      {
+        "text": "Submit",
+        "disabled": false,
+        "aria": null
+      },
+      {
+        "text": "Player journal",
+        "disabled": false,
+        "aria": null
+      },
+      {
+        "text": "",
+        "disabled": false,
+        "aria": null
+      },
+      {
+        "text": "REALM I\nCatacombs\n0 / 8 story missions",
+        "disabled": false,
+        "aria": null
+      },
+      {
+        "text": "REALM II\nFrontier\n0 / 8 story missions",
+        "disabled": false,
+        "aria": null
+      },
+      {
+        "text": "REALM III\nDesert\n0 / 8 story missions",
+        "disabled": false,
+        "aria": null
+      },
+      {
+        "text": "REALM IV\nCitadel\n0 / 8 story missions",
+        "disabled": false,
+        "aria": null
+      },
+      {
+        "text": "REALM V\nKingdom\n0 / 8 story missions",
+        "disabled": false,
+        "aria": null
+      },
+      {
+        "text": "REALM VI\nDominion\n0 / 8 story missions",
+        "disabled": false,
+        "aria": null
+      },
+      {
+        "text": "SIDE CAMPAIGN\nTidelight\n0 / 5 story missions",
+        "disabled": false,
+        "aria": null
+      },
+      {
+        "text": "Story",
+        "disabled": false,
+        "aria": null
+      },
+      {
+        "text": "Practice",
+        "disabled": false,
+        "aria": null
+      },
+      {
+        "text": "All",
+        "disabled": false,
+        "aria": null
+      },
+      {
+        "text": "First Light\nSequential commands\nCurrent",
+        "disabled": false,
+        "aria": null
+      },
+      {
+        "text": "The Crooked Stair\nChanging direction",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Brass Key\nState and side effects",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "A Borrowed Flame\nVariables and properties",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Bell Keeper\nTargets and combat",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Counterweight\nCoordinates and switches",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Echo Courier\nStrings and message passing",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Candle Ledger\nArithmetic expressions",
+        "disabled": true,
+        "aria": null
+      }
+    ]
+  },
+  {
+    "realm": 2,
+    "buttons": [
+      {
+        "text": "CodeQuest\nREALMS OF LOGIC",
+        "disabled": false,
+        "aria": null
+      },
+      {
+        "text": "Workspace",
+        "disabled": false,
+        "aria": null
+      },
+      {
+        "text": "Campaign",
+        "disabled": false,
+        "aria": null
+      },
+      {
+        "text": "Loadout",
+        "disabled": false,
+        "aria": null
+      },
+      {
+        "text": "Workshop",
+        "disabled": false,
+        "aria": null
+      },
+      {
+        "text": "",
+        "disabled": false,
+        "aria": null
+      },
+      {
+        "text": "Campaign",
+        "disabled": false,
+        "aria": null
+      },
+      {
+        "text": "Campaign map",
+        "disabled": false,
+        "aria": null
+      },
+      {
+        "text": "",
+        "disabled": false,
+        "aria": null
+      },
+      {
+        "text": "",
+        "disabled": false,
+        "aria": null
+      },
+      {
+        "text": "",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "Run code",
+        "disabled": false,
+        "aria": null
+      },
+      {
+        "text": "Submit",
+        "disabled": false,
+        "aria": null
+      },
+      {
+        "text": "Player journal",
+        "disabled": false,
+        "aria": null
+      },
+      {
+        "text": "",
+        "disabled": false,
+        "aria": null
+      },
+      {
+        "text": "REALM I\nCatacombs\n0 / 8 story missions",
+        "disabled": false,
+        "aria": null
+      },
+      {
+        "text": "REALM II\nFrontier\n0 / 8 story missions",
+        "disabled": false,
+        "aria": null
+      },
+      {
+        "text": "REALM III\nDesert\n0 / 8 story missions",
+        "disabled": false,
+        "aria": null
+      },
+      {
+        "text": "REALM IV\nCitadel\n0 / 8 story missions",
+        "disabled": false,
+        "aria": null
+      },
+      {
+        "text": "REALM V\nKingdom\n0 / 8 story missions",
+        "disabled": false,
+        "aria": null
+      },
+      {
+        "text": "REALM VI\nDominion\n0 / 8 story missions",
+        "disabled": false,
+        "aria": null
+      },
+      {
+        "text": "SIDE CAMPAIGN\nTidelight\n0 / 5 story missions",
+        "disabled": false,
+        "aria": null
+      },
+      {
+        "text": "Story",
+        "disabled": false,
+        "aria": null
+      },
+      {
+        "text": "Practice",
+        "disabled": false,
+        "aria": null
+      },
+      {
+        "text": "All",
+        "disabled": false,
+        "aria": null
+      },
+      {
+        "text": "The Seedcatcher’s Run\nWhile loops",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "Moth Watch\nRepeating combat actions",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Weather Vane\nBoolean branches",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The First Harvest\nCounters and thresholds",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Reed Courier\nPersistent orders",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Ferry Load\nLoop guards",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Lantern Drill\nNested repetition",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Last Watch\nConditional defense",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Seedcatcher’s Run · High-water count\nWhile loops",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Seedcatcher’s Run · Storm balance\nWhile loops",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Seedcatcher’s Run · First alarm\nWhile loops",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Seedcatcher’s Run · Last quiet watch\nWhile loops",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Seedcatcher’s Run · Warning streak\nWhile loops",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Seedcatcher’s Run · Repair ration\nWhile loops",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Seedcatcher’s Run · Rising front\nWhile loops",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Seedcatcher’s Run · Falling edges\nWhile loops",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Seedcatcher’s Run · Relay seal\nWhile loops",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Seedcatcher’s Run · Distinct echoes\nWhile loops",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Seedcatcher’s Run · Nearest mark\nWhile loops",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Seedcatcher’s Run · Peak shutters\nWhile loops",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Seedcatcher’s Run · Crossing bells\nWhile loops",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Seedcatcher’s Run · Alternating watch\nWhile loops",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "Moth Watch · High-water count\nRepeating combat actions",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "Moth Watch · Storm balance\nRepeating combat actions",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "Moth Watch · First alarm\nRepeating combat actions",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "Moth Watch · Last quiet watch\nRepeating combat actions",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "Moth Watch · Warning streak\nRepeating combat actions",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "Moth Watch · Repair ration\nRepeating combat actions",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "Moth Watch · Rising front\nRepeating combat actions",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "Moth Watch · Falling edges\nRepeating combat actions",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "Moth Watch · Relay seal\nRepeating combat actions",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "Moth Watch · Distinct echoes\nRepeating combat actions",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "Moth Watch · Nearest mark\nRepeating combat actions",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "Moth Watch · Peak shutters\nRepeating combat actions",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "Moth Watch · Crossing bells\nRepeating combat actions",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "Moth Watch · Alternating watch\nRepeating combat actions",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Weather Vane · High-water count\nBoolean branches",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Weather Vane · Storm balance\nBoolean branches",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Weather Vane · First alarm\nBoolean branches",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Weather Vane · Last quiet watch\nBoolean branches",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The First Harvest · High-water count\nCounters and thresholds",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The First Harvest · Storm balance\nCounters and thresholds",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The First Harvest · First alarm\nCounters and thresholds",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The First Harvest · Last quiet watch\nCounters and thresholds",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The First Harvest · Warning streak\nCounters and thresholds",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The First Harvest · Repair ration\nCounters and thresholds",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The First Harvest · Rising front\nCounters and thresholds",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The First Harvest · Falling edges\nCounters and thresholds",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The First Harvest · Relay seal\nCounters and thresholds",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The First Harvest · Distinct echoes\nCounters and thresholds",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The First Harvest · Nearest mark\nCounters and thresholds",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The First Harvest · Peak shutters\nCounters and thresholds",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The First Harvest · Crossing bells\nCounters and thresholds",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The First Harvest · Alternating watch\nCounters and thresholds",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Reed Courier · High-water count\nPersistent orders",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Reed Courier · Storm balance\nPersistent orders",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Reed Courier · First alarm\nPersistent orders",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Reed Courier · Last quiet watch\nPersistent orders",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Reed Courier · Warning streak\nPersistent orders",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Reed Courier · Repair ration\nPersistent orders",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Reed Courier · Rising front\nPersistent orders",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Reed Courier · Falling edges\nPersistent orders",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Reed Courier · Relay seal\nPersistent orders",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Reed Courier · Distinct echoes\nPersistent orders",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Reed Courier · Nearest mark\nPersistent orders",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Reed Courier · Peak shutters\nPersistent orders",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Reed Courier · Crossing bells\nPersistent orders",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Reed Courier · Alternating watch\nPersistent orders",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Ferry Load · High-water count\nLoop guards",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Ferry Load · Storm balance\nLoop guards",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Ferry Load · First alarm\nLoop guards",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Ferry Load · Last quiet watch\nLoop guards",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Ferry Load · Warning streak\nLoop guards",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Ferry Load · Repair ration\nLoop guards",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Ferry Load · Rising front\nLoop guards",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Ferry Load · Falling edges\nLoop guards",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Ferry Load · Relay seal\nLoop guards",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Ferry Load · Distinct echoes\nLoop guards",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Ferry Load · Nearest mark\nLoop guards",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Ferry Load · Peak shutters\nLoop guards",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Ferry Load · Crossing bells\nLoop guards",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Ferry Load · Alternating watch\nLoop guards",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Lantern Drill · High-water count\nNested repetition",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Lantern Drill · Storm balance\nNested repetition",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Lantern Drill · First alarm\nNested repetition",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Lantern Drill · Last quiet watch\nNested repetition",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Lantern Drill · Warning streak\nNested repetition",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Lantern Drill · Repair ration\nNested repetition",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Lantern Drill · Rising front\nNested repetition",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Lantern Drill · Falling edges\nNested repetition",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Lantern Drill · Relay seal\nNested repetition",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Lantern Drill · Distinct echoes\nNested repetition",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Lantern Drill · Nearest mark\nNested repetition",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Lantern Drill · Peak shutters\nNested repetition",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Lantern Drill · Crossing bells\nNested repetition",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Lantern Drill · Alternating watch\nNested repetition",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Last Watch · High-water count\nConditional defense",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Last Watch · Storm balance\nConditional defense",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Last Watch · First alarm\nConditional defense",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Last Watch · Last quiet watch\nConditional defense",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Last Watch · Warning streak\nConditional defense",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Last Watch · Repair ration\nConditional defense",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Last Watch · Rising front\nConditional defense",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Last Watch · Falling edges\nConditional defense",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Last Watch · Relay seal\nConditional defense",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Last Watch · Distinct echoes\nConditional defense",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Last Watch · Nearest mark\nConditional defense",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Last Watch · Peak shutters\nConditional defense",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Last Watch · Crossing bells\nConditional defense",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Last Watch · Alternating watch\nConditional defense",
+        "disabled": true,
+        "aria": null
+      }
+    ]
+  },
+  {
+    "realm": 3,
+    "buttons": [
+      {
+        "text": "CodeQuest\nREALMS OF LOGIC",
+        "disabled": false,
+        "aria": null
+      },
+      {
+        "text": "Workspace",
+        "disabled": false,
+        "aria": null
+      },
+      {
+        "text": "Campaign",
+        "disabled": false,
+        "aria": null
+      },
+      {
+        "text": "Loadout",
+        "disabled": false,
+        "aria": null
+      },
+      {
+        "text": "Workshop",
+        "disabled": false,
+        "aria": null
+      },
+      {
+        "text": "",
+        "disabled": false,
+        "aria": null
+      },
+      {
+        "text": "Campaign",
+        "disabled": false,
+        "aria": null
+      },
+      {
+        "text": "Campaign map",
+        "disabled": false,
+        "aria": null
+      },
+      {
+        "text": "",
+        "disabled": false,
+        "aria": null
+      },
+      {
+        "text": "",
+        "disabled": false,
+        "aria": null
+      },
+      {
+        "text": "",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "Run code",
+        "disabled": false,
+        "aria": null
+      },
+      {
+        "text": "Submit",
+        "disabled": false,
+        "aria": null
+      },
+      {
+        "text": "Player journal",
+        "disabled": false,
+        "aria": null
+      },
+      {
+        "text": "",
+        "disabled": false,
+        "aria": null
+      },
+      {
+        "text": "REALM I\nCatacombs\n0 / 8 story missions",
+        "disabled": false,
+        "aria": null
+      },
+      {
+        "text": "REALM II\nFrontier\n0 / 8 story missions",
+        "disabled": false,
+        "aria": null
+      },
+      {
+        "text": "REALM III\nDesert\n0 / 8 story missions",
+        "disabled": false,
+        "aria": null
+      },
+      {
+        "text": "REALM IV\nCitadel\n0 / 8 story missions",
+        "disabled": false,
+        "aria": null
+      },
+      {
+        "text": "REALM V\nKingdom\n0 / 8 story missions",
+        "disabled": false,
+        "aria": null
+      },
+      {
+        "text": "REALM VI\nDominion\n0 / 8 story missions",
+        "disabled": false,
+        "aria": null
+      },
+      {
+        "text": "SIDE CAMPAIGN\nTidelight\n0 / 5 story missions",
+        "disabled": false,
+        "aria": null
+      },
+      {
+        "text": "Story",
+        "disabled": false,
+        "aria": null
+      },
+      {
+        "text": "Practice",
+        "disabled": false,
+        "aria": null
+      },
+      {
+        "text": "All",
+        "disabled": false,
+        "aria": null
+      },
+      {
+        "text": "The Brass Procession\nFor loops and lists",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Foundry Toll\nParallel lists",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Vesper Wells\nMinimum-cost selection",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Canvas Cut\nFunctions and integer division",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Seal Reader\nOrdered accumulation",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Glass Sentinels\nSelecting a live target",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Cistern Ridge\nSuccessive differences",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Trade Winds\nFunction decomposition",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Brass Procession · High-water count\nFor loops and lists",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Brass Procession · Storm balance\nFor loops and lists",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Brass Procession · First alarm\nFor loops and lists",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Brass Procession · Last quiet watch\nFor loops and lists",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Brass Procession · Warning streak\nFor loops and lists",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Brass Procession · Repair ration\nFor loops and lists",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Brass Procession · Rising front\nFor loops and lists",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Brass Procession · Falling edges\nFor loops and lists",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Brass Procession · Relay seal\nFor loops and lists",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Brass Procession · Distinct echoes\nFor loops and lists",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Brass Procession · Nearest mark\nFor loops and lists",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Brass Procession · Peak shutters\nFor loops and lists",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Brass Procession · Crossing bells\nFor loops and lists",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Brass Procession · Alternating watch\nFor loops and lists",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Foundry Toll · High-water count\nParallel lists",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Foundry Toll · Storm balance\nParallel lists",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Foundry Toll · First alarm\nParallel lists",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Foundry Toll · Last quiet watch\nParallel lists",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Foundry Toll · Warning streak\nParallel lists",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Foundry Toll · Repair ration\nParallel lists",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Foundry Toll · Rising front\nParallel lists",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Foundry Toll · Falling edges\nParallel lists",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Foundry Toll · Relay seal\nParallel lists",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Foundry Toll · Distinct echoes\nParallel lists",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Foundry Toll · Nearest mark\nParallel lists",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Foundry Toll · Peak shutters\nParallel lists",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Foundry Toll · Crossing bells\nParallel lists",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Foundry Toll · Alternating watch\nParallel lists",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Vesper Wells · High-water count\nMinimum-cost selection",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Vesper Wells · Storm balance\nMinimum-cost selection",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Vesper Wells · First alarm\nMinimum-cost selection",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Vesper Wells · Last quiet watch\nMinimum-cost selection",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Vesper Wells · Warning streak\nMinimum-cost selection",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Vesper Wells · Repair ration\nMinimum-cost selection",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Vesper Wells · Rising front\nMinimum-cost selection",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Vesper Wells · Falling edges\nMinimum-cost selection",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Vesper Wells · Relay seal\nMinimum-cost selection",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Vesper Wells · Distinct echoes\nMinimum-cost selection",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Vesper Wells · Nearest mark\nMinimum-cost selection",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Vesper Wells · Peak shutters\nMinimum-cost selection",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Vesper Wells · Crossing bells\nMinimum-cost selection",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Vesper Wells · Alternating watch\nMinimum-cost selection",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Canvas Cut · High-water count\nFunctions and integer division",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Canvas Cut · Storm balance\nFunctions and integer division",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Canvas Cut · First alarm\nFunctions and integer division",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Canvas Cut · Last quiet watch\nFunctions and integer division",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Canvas Cut · Warning streak\nFunctions and integer division",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Canvas Cut · Repair ration\nFunctions and integer division",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Canvas Cut · Rising front\nFunctions and integer division",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Canvas Cut · Falling edges\nFunctions and integer division",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Canvas Cut · Relay seal\nFunctions and integer division",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Canvas Cut · Distinct echoes\nFunctions and integer division",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Canvas Cut · Nearest mark\nFunctions and integer division",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Canvas Cut · Peak shutters\nFunctions and integer division",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Canvas Cut · Crossing bells\nFunctions and integer division",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Canvas Cut · Alternating watch\nFunctions and integer division",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Seal Reader · High-water count\nOrdered accumulation",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Seal Reader · Storm balance\nOrdered accumulation",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Seal Reader · First alarm\nOrdered accumulation",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Seal Reader · Last quiet watch\nOrdered accumulation",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Seal Reader · Warning streak\nOrdered accumulation",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Seal Reader · Repair ration\nOrdered accumulation",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Seal Reader · Rising front\nOrdered accumulation",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Seal Reader · Falling edges\nOrdered accumulation",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Seal Reader · Relay seal\nOrdered accumulation",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Seal Reader · Distinct echoes\nOrdered accumulation",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Seal Reader · Nearest mark\nOrdered accumulation",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Seal Reader · Peak shutters\nOrdered accumulation",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Seal Reader · Crossing bells\nOrdered accumulation",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Seal Reader · Alternating watch\nOrdered accumulation",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Glass Sentinels · High-water count\nSelecting a live target",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Glass Sentinels · Storm balance\nSelecting a live target",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Glass Sentinels · First alarm\nSelecting a live target",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Glass Sentinels · Last quiet watch\nSelecting a live target",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Glass Sentinels · Warning streak\nSelecting a live target",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Glass Sentinels · Repair ration\nSelecting a live target",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Glass Sentinels · Rising front\nSelecting a live target",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Glass Sentinels · Falling edges\nSelecting a live target",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Glass Sentinels · Relay seal\nSelecting a live target",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Glass Sentinels · Distinct echoes\nSelecting a live target",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Glass Sentinels · Nearest mark\nSelecting a live target",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Glass Sentinels · Peak shutters\nSelecting a live target",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Glass Sentinels · Crossing bells\nSelecting a live target",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Glass Sentinels · Alternating watch\nSelecting a live target",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Cistern Ridge · High-water count\nSuccessive differences",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Cistern Ridge · Storm balance\nSuccessive differences",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Cistern Ridge · First alarm\nSuccessive differences",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Cistern Ridge · Last quiet watch\nSuccessive differences",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Cistern Ridge · Warning streak\nSuccessive differences",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Cistern Ridge · Repair ration\nSuccessive differences",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Cistern Ridge · Rising front\nSuccessive differences",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Cistern Ridge · Falling edges\nSuccessive differences",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Cistern Ridge · Relay seal\nSuccessive differences",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Cistern Ridge · Distinct echoes\nSuccessive differences",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Cistern Ridge · Nearest mark\nSuccessive differences",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Cistern Ridge · Peak shutters\nSuccessive differences",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Cistern Ridge · Crossing bells\nSuccessive differences",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Cistern Ridge · Alternating watch\nSuccessive differences",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Trade Winds · High-water count\nFunction decomposition",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Trade Winds · Storm balance\nFunction decomposition",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Trade Winds · First alarm\nFunction decomposition",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Trade Winds · Last quiet watch\nFunction decomposition",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Trade Winds · Warning streak\nFunction decomposition",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Trade Winds · Repair ration\nFunction decomposition",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Trade Winds · Rising front\nFunction decomposition",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Trade Winds · Falling edges\nFunction decomposition",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Trade Winds · Relay seal\nFunction decomposition",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Trade Winds · Distinct echoes\nFunction decomposition",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Trade Winds · Nearest mark\nFunction decomposition",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Trade Winds · Peak shutters\nFunction decomposition",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Trade Winds · Crossing bells\nFunction decomposition",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Trade Winds · Alternating watch\nFunction decomposition",
+        "disabled": true,
+        "aria": null
+      }
+    ]
+  },
+  {
+    "realm": 4,
+    "buttons": [
+      {
+        "text": "CodeQuest\nREALMS OF LOGIC",
+        "disabled": false,
+        "aria": null
+      },
+      {
+        "text": "Workspace",
+        "disabled": false,
+        "aria": null
+      },
+      {
+        "text": "Campaign",
+        "disabled": false,
+        "aria": null
+      },
+      {
+        "text": "Loadout",
+        "disabled": false,
+        "aria": null
+      },
+      {
+        "text": "Workshop",
+        "disabled": false,
+        "aria": null
+      },
+      {
+        "text": "",
+        "disabled": false,
+        "aria": null
+      },
+      {
+        "text": "Campaign",
+        "disabled": false,
+        "aria": null
+      },
+      {
+        "text": "Campaign map",
+        "disabled": false,
+        "aria": null
+      },
+      {
+        "text": "",
+        "disabled": false,
+        "aria": null
+      },
+      {
+        "text": "",
+        "disabled": false,
+        "aria": null
+      },
+      {
+        "text": "",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "Run code",
+        "disabled": false,
+        "aria": null
+      },
+      {
+        "text": "Submit",
+        "disabled": false,
+        "aria": null
+      },
+      {
+        "text": "Player journal",
+        "disabled": false,
+        "aria": null
+      },
+      {
+        "text": "",
+        "disabled": false,
+        "aria": null
+      },
+      {
+        "text": "REALM I\nCatacombs\n0 / 8 story missions",
+        "disabled": false,
+        "aria": null
+      },
+      {
+        "text": "REALM II\nFrontier\n0 / 8 story missions",
+        "disabled": false,
+        "aria": null
+      },
+      {
+        "text": "REALM III\nDesert\n0 / 8 story missions",
+        "disabled": false,
+        "aria": null
+      },
+      {
+        "text": "REALM IV\nCitadel\n0 / 8 story missions",
+        "disabled": false,
+        "aria": null
+      },
+      {
+        "text": "REALM V\nKingdom\n0 / 8 story missions",
+        "disabled": false,
+        "aria": null
+      },
+      {
+        "text": "REALM VI\nDominion\n0 / 8 story missions",
+        "disabled": false,
+        "aria": null
+      },
+      {
+        "text": "SIDE CAMPAIGN\nTidelight\n0 / 5 story missions",
+        "disabled": false,
+        "aria": null
+      },
+      {
+        "text": "Story",
+        "disabled": false,
+        "aria": null
+      },
+      {
+        "text": "Practice",
+        "disabled": false,
+        "aria": null
+      },
+      {
+        "text": "All",
+        "disabled": false,
+        "aria": null
+      },
+      {
+        "text": "The House Register\nDictionary lookup",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Lantern Gallery\nNested loops over a grid",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Coal Ledger\nGrouping records",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Silver Convoy\nMulti-unit coordination",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Frost Stencil\nMatrix transpose",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Bell Pairs\nUnordered pairs",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Snow Line\nGrid neighborhoods",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Crew Seals\nPredicate functions",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The House Register · High-water count\nDictionary lookup",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The House Register · Storm balance\nDictionary lookup",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The House Register · First alarm\nDictionary lookup",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The House Register · Last quiet watch\nDictionary lookup",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The House Register · Warning streak\nDictionary lookup",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The House Register · Repair ration\nDictionary lookup",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The House Register · Rising front\nDictionary lookup",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The House Register · Falling edges\nDictionary lookup",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The House Register · Relay seal\nDictionary lookup",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The House Register · Distinct echoes\nDictionary lookup",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The House Register · Nearest mark\nDictionary lookup",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The House Register · Peak shutters\nDictionary lookup",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The House Register · Crossing bells\nDictionary lookup",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The House Register · Alternating watch\nDictionary lookup",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Lantern Gallery · High-water count\nNested loops over a grid",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Lantern Gallery · Storm balance\nNested loops over a grid",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Lantern Gallery · First alarm\nNested loops over a grid",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Lantern Gallery · Last quiet watch\nNested loops over a grid",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Lantern Gallery · Warning streak\nNested loops over a grid",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Lantern Gallery · Repair ration\nNested loops over a grid",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Lantern Gallery · Rising front\nNested loops over a grid",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Lantern Gallery · Falling edges\nNested loops over a grid",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Lantern Gallery · Relay seal\nNested loops over a grid",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Lantern Gallery · Distinct echoes\nNested loops over a grid",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Lantern Gallery · Nearest mark\nNested loops over a grid",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Lantern Gallery · Peak shutters\nNested loops over a grid",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Lantern Gallery · Crossing bells\nNested loops over a grid",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Lantern Gallery · Alternating watch\nNested loops over a grid",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Coal Ledger · High-water count\nGrouping records",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Coal Ledger · Storm balance\nGrouping records",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Coal Ledger · First alarm\nGrouping records",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Coal Ledger · Last quiet watch\nGrouping records",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Coal Ledger · Warning streak\nGrouping records",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Coal Ledger · Repair ration\nGrouping records",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Coal Ledger · Rising front\nGrouping records",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Coal Ledger · Falling edges\nGrouping records",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Coal Ledger · Relay seal\nGrouping records",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Coal Ledger · Distinct echoes\nGrouping records",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Coal Ledger · Nearest mark\nGrouping records",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Coal Ledger · Peak shutters\nGrouping records",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Coal Ledger · Crossing bells\nGrouping records",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Coal Ledger · Alternating watch\nGrouping records",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Silver Convoy · High-water count\nMulti-unit coordination",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Silver Convoy · Storm balance\nMulti-unit coordination",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Silver Convoy · First alarm\nMulti-unit coordination",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Silver Convoy · Last quiet watch\nMulti-unit coordination",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Silver Convoy · Warning streak\nMulti-unit coordination",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Silver Convoy · Repair ration\nMulti-unit coordination",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Silver Convoy · Rising front\nMulti-unit coordination",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Silver Convoy · Falling edges\nMulti-unit coordination",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Silver Convoy · Relay seal\nMulti-unit coordination",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Silver Convoy · Distinct echoes\nMulti-unit coordination",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Silver Convoy · Nearest mark\nMulti-unit coordination",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Silver Convoy · Peak shutters\nMulti-unit coordination",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Silver Convoy · Crossing bells\nMulti-unit coordination",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Silver Convoy · Alternating watch\nMulti-unit coordination",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Frost Stencil · High-water count\nMatrix transpose",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Frost Stencil · Storm balance\nMatrix transpose",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Frost Stencil · First alarm\nMatrix transpose",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Frost Stencil · Last quiet watch\nMatrix transpose",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Frost Stencil · Warning streak\nMatrix transpose",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Frost Stencil · Repair ration\nMatrix transpose",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Frost Stencil · Rising front\nMatrix transpose",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Frost Stencil · Falling edges\nMatrix transpose",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Frost Stencil · Relay seal\nMatrix transpose",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Frost Stencil · Distinct echoes\nMatrix transpose",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Frost Stencil · Nearest mark\nMatrix transpose",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Frost Stencil · Peak shutters\nMatrix transpose",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Frost Stencil · Crossing bells\nMatrix transpose",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Frost Stencil · Alternating watch\nMatrix transpose",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Bell Pairs · High-water count\nUnordered pairs",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Bell Pairs · Storm balance\nUnordered pairs",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Bell Pairs · First alarm\nUnordered pairs",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Bell Pairs · Last quiet watch\nUnordered pairs",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Bell Pairs · Warning streak\nUnordered pairs",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Bell Pairs · Repair ration\nUnordered pairs",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Bell Pairs · Rising front\nUnordered pairs",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Bell Pairs · Falling edges\nUnordered pairs",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Bell Pairs · Relay seal\nUnordered pairs",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Bell Pairs · Distinct echoes\nUnordered pairs",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Bell Pairs · Nearest mark\nUnordered pairs",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Bell Pairs · Peak shutters\nUnordered pairs",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Bell Pairs · Crossing bells\nUnordered pairs",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Bell Pairs · Alternating watch\nUnordered pairs",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Snow Line · High-water count\nGrid neighborhoods",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Snow Line · Storm balance\nGrid neighborhoods",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Snow Line · First alarm\nGrid neighborhoods",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Snow Line · Last quiet watch\nGrid neighborhoods",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Snow Line · Warning streak\nGrid neighborhoods",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Snow Line · Repair ration\nGrid neighborhoods",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Snow Line · Rising front\nGrid neighborhoods",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Snow Line · Falling edges\nGrid neighborhoods",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Snow Line · Relay seal\nGrid neighborhoods",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Snow Line · Distinct echoes\nGrid neighborhoods",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Snow Line · Nearest mark\nGrid neighborhoods",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Snow Line · Peak shutters\nGrid neighborhoods",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Snow Line · Crossing bells\nGrid neighborhoods",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Snow Line · Alternating watch\nGrid neighborhoods",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Crew Seals · High-water count\nPredicate functions",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Crew Seals · Storm balance\nPredicate functions",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Crew Seals · First alarm\nPredicate functions",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Crew Seals · Last quiet watch\nPredicate functions",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Crew Seals · Warning streak\nPredicate functions",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Crew Seals · Repair ration\nPredicate functions",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Crew Seals · Rising front\nPredicate functions",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Crew Seals · Falling edges\nPredicate functions",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Crew Seals · Relay seal\nPredicate functions",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Crew Seals · Distinct echoes\nPredicate functions",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Crew Seals · Nearest mark\nPredicate functions",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Crew Seals · Peak shutters\nPredicate functions",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Crew Seals · Crossing bells\nPredicate functions",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Crew Seals · Alternating watch\nPredicate functions",
+        "disabled": true,
+        "aria": null
+      }
+    ]
+  },
+  {
+    "realm": 5,
+    "buttons": [
+      {
+        "text": "CodeQuest\nREALMS OF LOGIC",
+        "disabled": false,
+        "aria": null
+      },
+      {
+        "text": "Workspace",
+        "disabled": false,
+        "aria": null
+      },
+      {
+        "text": "Campaign",
+        "disabled": false,
+        "aria": null
+      },
+      {
+        "text": "Loadout",
+        "disabled": false,
+        "aria": null
+      },
+      {
+        "text": "Workshop",
+        "disabled": false,
+        "aria": null
+      },
+      {
+        "text": "",
+        "disabled": false,
+        "aria": null
+      },
+      {
+        "text": "Campaign",
+        "disabled": false,
+        "aria": null
+      },
+      {
+        "text": "Campaign map",
+        "disabled": false,
+        "aria": null
+      },
+      {
+        "text": "",
+        "disabled": false,
+        "aria": null
+      },
+      {
+        "text": "",
+        "disabled": false,
+        "aria": null
+      },
+      {
+        "text": "",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "Run code",
+        "disabled": false,
+        "aria": null
+      },
+      {
+        "text": "Submit",
+        "disabled": false,
+        "aria": null
+      },
+      {
+        "text": "Player journal",
+        "disabled": false,
+        "aria": null
+      },
+      {
+        "text": "",
+        "disabled": false,
+        "aria": null
+      },
+      {
+        "text": "REALM I\nCatacombs\n0 / 8 story missions",
+        "disabled": false,
+        "aria": null
+      },
+      {
+        "text": "REALM II\nFrontier\n0 / 8 story missions",
+        "disabled": false,
+        "aria": null
+      },
+      {
+        "text": "REALM III\nDesert\n0 / 8 story missions",
+        "disabled": false,
+        "aria": null
+      },
+      {
+        "text": "REALM IV\nCitadel\n0 / 8 story missions",
+        "disabled": false,
+        "aria": null
+      },
+      {
+        "text": "REALM V\nKingdom\n0 / 8 story missions",
+        "disabled": false,
+        "aria": null
+      },
+      {
+        "text": "REALM VI\nDominion\n0 / 8 story missions",
+        "disabled": false,
+        "aria": null
+      },
+      {
+        "text": "SIDE CAMPAIGN\nTidelight\n0 / 5 story missions",
+        "disabled": false,
+        "aria": null
+      },
+      {
+        "text": "Story",
+        "disabled": false,
+        "aria": null
+      },
+      {
+        "text": "Practice",
+        "disabled": false,
+        "aria": null
+      },
+      {
+        "text": "All",
+        "disabled": false,
+        "aria": null
+      },
+      {
+        "text": "The Order of Stars\nStable sorting",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Eclipse Table\nBinary search",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Comet Chant\nRecursive trees",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Orbital Dial\nFinite-state machines",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Unfolding Skybridge\nShortest grid paths",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Observing Windows\nGreedy interval scheduling",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Twin Catalogues\nSets and membership",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Folded Orbits\nRecursive choice trees",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Order of Stars · High-water count\nStable sorting",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Order of Stars · Storm balance\nStable sorting",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Order of Stars · First alarm\nStable sorting",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Order of Stars · Last quiet watch\nStable sorting",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Order of Stars · Warning streak\nStable sorting",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Order of Stars · Repair ration\nStable sorting",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Order of Stars · Rising front\nStable sorting",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Order of Stars · Falling edges\nStable sorting",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Order of Stars · Relay seal\nStable sorting",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Order of Stars · Distinct echoes\nStable sorting",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Order of Stars · Nearest mark\nStable sorting",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Order of Stars · Peak shutters\nStable sorting",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Order of Stars · Crossing bells\nStable sorting",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Order of Stars · Alternating watch\nStable sorting",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Eclipse Table · High-water count\nBinary search",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Eclipse Table · Storm balance\nBinary search",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Eclipse Table · First alarm\nBinary search",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Eclipse Table · Last quiet watch\nBinary search",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Eclipse Table · Warning streak\nBinary search",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Eclipse Table · Repair ration\nBinary search",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Eclipse Table · Rising front\nBinary search",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Eclipse Table · Falling edges\nBinary search",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Eclipse Table · Relay seal\nBinary search",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Eclipse Table · Distinct echoes\nBinary search",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Eclipse Table · Nearest mark\nBinary search",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Eclipse Table · Peak shutters\nBinary search",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Eclipse Table · Crossing bells\nBinary search",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Eclipse Table · Alternating watch\nBinary search",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Comet Chant · High-water count\nRecursive trees",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Comet Chant · Storm balance\nRecursive trees",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Comet Chant · First alarm\nRecursive trees",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Comet Chant · Last quiet watch\nRecursive trees",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Comet Chant · Warning streak\nRecursive trees",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Comet Chant · Repair ration\nRecursive trees",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Comet Chant · Rising front\nRecursive trees",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Comet Chant · Falling edges\nRecursive trees",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Comet Chant · Relay seal\nRecursive trees",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Comet Chant · Distinct echoes\nRecursive trees",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Comet Chant · Nearest mark\nRecursive trees",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Comet Chant · Peak shutters\nRecursive trees",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Comet Chant · Crossing bells\nRecursive trees",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Comet Chant · Alternating watch\nRecursive trees",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Orbital Dial · High-water count\nFinite-state machines",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Orbital Dial · Storm balance\nFinite-state machines",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Orbital Dial · First alarm\nFinite-state machines",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Orbital Dial · Last quiet watch\nFinite-state machines",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Orbital Dial · Warning streak\nFinite-state machines",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Orbital Dial · Repair ration\nFinite-state machines",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Orbital Dial · Rising front\nFinite-state machines",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Orbital Dial · Falling edges\nFinite-state machines",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Orbital Dial · Relay seal\nFinite-state machines",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Orbital Dial · Distinct echoes\nFinite-state machines",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Orbital Dial · Nearest mark\nFinite-state machines",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Orbital Dial · Peak shutters\nFinite-state machines",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Orbital Dial · Crossing bells\nFinite-state machines",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Orbital Dial · Alternating watch\nFinite-state machines",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Unfolding Skybridge · High-water count\nShortest grid paths",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Unfolding Skybridge · Storm balance\nShortest grid paths",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Unfolding Skybridge · First alarm\nShortest grid paths",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Unfolding Skybridge · Last quiet watch\nShortest grid paths",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Unfolding Skybridge · Warning streak\nShortest grid paths",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Unfolding Skybridge · Repair ration\nShortest grid paths",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Unfolding Skybridge · Rising front\nShortest grid paths",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Unfolding Skybridge · Falling edges\nShortest grid paths",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Unfolding Skybridge · Relay seal\nShortest grid paths",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Unfolding Skybridge · Distinct echoes\nShortest grid paths",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Unfolding Skybridge · Nearest mark\nShortest grid paths",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Unfolding Skybridge · Peak shutters\nShortest grid paths",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Unfolding Skybridge · Crossing bells\nShortest grid paths",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Unfolding Skybridge · Alternating watch\nShortest grid paths",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Observing Windows · High-water count\nGreedy interval scheduling",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Observing Windows · Storm balance\nGreedy interval scheduling",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Observing Windows · First alarm\nGreedy interval scheduling",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Observing Windows · Last quiet watch\nGreedy interval scheduling",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Observing Windows · Warning streak\nGreedy interval scheduling",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Observing Windows · Repair ration\nGreedy interval scheduling",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Observing Windows · Rising front\nGreedy interval scheduling",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Observing Windows · Falling edges\nGreedy interval scheduling",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Observing Windows · Relay seal\nGreedy interval scheduling",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Observing Windows · Distinct echoes\nGreedy interval scheduling",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Observing Windows · Nearest mark\nGreedy interval scheduling",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Observing Windows · Peak shutters\nGreedy interval scheduling",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Observing Windows · Crossing bells\nGreedy interval scheduling",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Observing Windows · Alternating watch\nGreedy interval scheduling",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Twin Catalogues · High-water count\nSets and membership",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Twin Catalogues · Storm balance\nSets and membership",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Twin Catalogues · First alarm\nSets and membership",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Twin Catalogues · Last quiet watch\nSets and membership",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Twin Catalogues · Warning streak\nSets and membership",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Twin Catalogues · Repair ration\nSets and membership",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Twin Catalogues · Rising front\nSets and membership",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Twin Catalogues · Falling edges\nSets and membership",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Twin Catalogues · Relay seal\nSets and membership",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Twin Catalogues · Distinct echoes\nSets and membership",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Twin Catalogues · Nearest mark\nSets and membership",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Twin Catalogues · Peak shutters\nSets and membership",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Twin Catalogues · Crossing bells\nSets and membership",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Twin Catalogues · Alternating watch\nSets and membership",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Folded Orbits · High-water count\nRecursive choice trees",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Folded Orbits · Storm balance\nRecursive choice trees",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Folded Orbits · First alarm\nRecursive choice trees",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Folded Orbits · Last quiet watch\nRecursive choice trees",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Folded Orbits · Warning streak\nRecursive choice trees",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Folded Orbits · Repair ration\nRecursive choice trees",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Folded Orbits · Rising front\nRecursive choice trees",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Folded Orbits · Falling edges\nRecursive choice trees",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Folded Orbits · Relay seal\nRecursive choice trees",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Folded Orbits · Distinct echoes\nRecursive choice trees",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Folded Orbits · Nearest mark\nRecursive choice trees",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Folded Orbits · Peak shutters\nRecursive choice trees",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Folded Orbits · Crossing bells\nRecursive choice trees",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Folded Orbits · Alternating watch\nRecursive choice trees",
+        "disabled": true,
+        "aria": null
+      }
+    ]
+  },
+  {
+    "realm": 6,
+    "buttons": [
+      {
+        "text": "CodeQuest\nREALMS OF LOGIC",
+        "disabled": false,
+        "aria": null
+      },
+      {
+        "text": "Workspace",
+        "disabled": false,
+        "aria": null
+      },
+      {
+        "text": "Campaign",
+        "disabled": false,
+        "aria": null
+      },
+      {
+        "text": "Loadout",
+        "disabled": false,
+        "aria": null
+      },
+      {
+        "text": "Workshop",
+        "disabled": false,
+        "aria": null
+      },
+      {
+        "text": "",
+        "disabled": false,
+        "aria": null
+      },
+      {
+        "text": "Campaign",
+        "disabled": false,
+        "aria": null
+      },
+      {
+        "text": "Campaign map",
+        "disabled": false,
+        "aria": null
+      },
+      {
+        "text": "",
+        "disabled": false,
+        "aria": null
+      },
+      {
+        "text": "",
+        "disabled": false,
+        "aria": null
+      },
+      {
+        "text": "",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "Run code",
+        "disabled": false,
+        "aria": null
+      },
+      {
+        "text": "Submit",
+        "disabled": false,
+        "aria": null
+      },
+      {
+        "text": "Player journal",
+        "disabled": false,
+        "aria": null
+      },
+      {
+        "text": "",
+        "disabled": false,
+        "aria": null
+      },
+      {
+        "text": "REALM I\nCatacombs\n0 / 8 story missions",
+        "disabled": false,
+        "aria": null
+      },
+      {
+        "text": "REALM II\nFrontier\n0 / 8 story missions",
+        "disabled": false,
+        "aria": null
+      },
+      {
+        "text": "REALM III\nDesert\n0 / 8 story missions",
+        "disabled": false,
+        "aria": null
+      },
+      {
+        "text": "REALM IV\nCitadel\n0 / 8 story missions",
+        "disabled": false,
+        "aria": null
+      },
+      {
+        "text": "REALM V\nKingdom\n0 / 8 story missions",
+        "disabled": false,
+        "aria": null
+      },
+      {
+        "text": "REALM VI\nDominion\n0 / 8 story missions",
+        "disabled": false,
+        "aria": null
+      },
+      {
+        "text": "SIDE CAMPAIGN\nTidelight\n0 / 5 story missions",
+        "disabled": false,
+        "aria": null
+      },
+      {
+        "text": "Story",
+        "disabled": false,
+        "aria": null
+      },
+      {
+        "text": "Practice",
+        "disabled": false,
+        "aria": null
+      },
+      {
+        "text": "All",
+        "disabled": false,
+        "aria": null
+      },
+      {
+        "text": "The Bellnet\nBreadth-first graph traversal",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Silent District\nDepth-first search",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Toll of Ages\nDynamic programming",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Mosaic Reserve\n0–1 knapsack",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "Southbound Dispatch\nWeighted shortest paths",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Lockworks\nTopological processing",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The River of Lanterns\nGrid dynamic programming",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Last Returning Road\nA* and heuristics",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Bellnet · High-water count\nBreadth-first graph traversal",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Bellnet · Storm balance\nBreadth-first graph traversal",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Bellnet · First alarm\nBreadth-first graph traversal",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Bellnet · Last quiet watch\nBreadth-first graph traversal",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Bellnet · Warning streak\nBreadth-first graph traversal",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Bellnet · Repair ration\nBreadth-first graph traversal",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Bellnet · Rising front\nBreadth-first graph traversal",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Bellnet · Falling edges\nBreadth-first graph traversal",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Bellnet · Relay seal\nBreadth-first graph traversal",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Bellnet · Distinct echoes\nBreadth-first graph traversal",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Bellnet · Nearest mark\nBreadth-first graph traversal",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Bellnet · Peak shutters\nBreadth-first graph traversal",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Bellnet · Crossing bells\nBreadth-first graph traversal",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Bellnet · Alternating watch\nBreadth-first graph traversal",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Silent District · High-water count\nDepth-first search",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Silent District · Storm balance\nDepth-first search",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Silent District · First alarm\nDepth-first search",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Silent District · Last quiet watch\nDepth-first search",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Silent District · Warning streak\nDepth-first search",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Silent District · Repair ration\nDepth-first search",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Silent District · Rising front\nDepth-first search",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Silent District · Falling edges\nDepth-first search",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Silent District · Relay seal\nDepth-first search",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Silent District · Distinct echoes\nDepth-first search",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Silent District · Nearest mark\nDepth-first search",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Silent District · Peak shutters\nDepth-first search",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Silent District · Crossing bells\nDepth-first search",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Silent District · Alternating watch\nDepth-first search",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Toll of Ages · High-water count\nDynamic programming",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Toll of Ages · Storm balance\nDynamic programming",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Toll of Ages · First alarm\nDynamic programming",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Toll of Ages · Last quiet watch\nDynamic programming",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Toll of Ages · Warning streak\nDynamic programming",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Toll of Ages · Repair ration\nDynamic programming",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Toll of Ages · Rising front\nDynamic programming",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Toll of Ages · Falling edges\nDynamic programming",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Toll of Ages · Relay seal\nDynamic programming",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Toll of Ages · Distinct echoes\nDynamic programming",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Toll of Ages · Nearest mark\nDynamic programming",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Toll of Ages · Peak shutters\nDynamic programming",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Toll of Ages · Crossing bells\nDynamic programming",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Toll of Ages · Alternating watch\nDynamic programming",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Mosaic Reserve · High-water count\n0–1 knapsack",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Mosaic Reserve · Storm balance\n0–1 knapsack",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Mosaic Reserve · First alarm\n0–1 knapsack",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Mosaic Reserve · Last quiet watch\n0–1 knapsack",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Mosaic Reserve · Warning streak\n0–1 knapsack",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Mosaic Reserve · Repair ration\n0–1 knapsack",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Mosaic Reserve · Rising front\n0–1 knapsack",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Mosaic Reserve · Falling edges\n0–1 knapsack",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Mosaic Reserve · Relay seal\n0–1 knapsack",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Mosaic Reserve · Distinct echoes\n0–1 knapsack",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Mosaic Reserve · Nearest mark\n0–1 knapsack",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Mosaic Reserve · Peak shutters\n0–1 knapsack",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Mosaic Reserve · Crossing bells\n0–1 knapsack",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Mosaic Reserve · Alternating watch\n0–1 knapsack",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "Southbound Dispatch · High-water count\nWeighted shortest paths",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "Southbound Dispatch · Storm balance\nWeighted shortest paths",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "Southbound Dispatch · First alarm\nWeighted shortest paths",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "Southbound Dispatch · Last quiet watch\nWeighted shortest paths",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "Southbound Dispatch · Warning streak\nWeighted shortest paths",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "Southbound Dispatch · Repair ration\nWeighted shortest paths",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "Southbound Dispatch · Rising front\nWeighted shortest paths",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "Southbound Dispatch · Falling edges\nWeighted shortest paths",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "Southbound Dispatch · Relay seal\nWeighted shortest paths",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "Southbound Dispatch · Distinct echoes\nWeighted shortest paths",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "Southbound Dispatch · Nearest mark\nWeighted shortest paths",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "Southbound Dispatch · Peak shutters\nWeighted shortest paths",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "Southbound Dispatch · Crossing bells\nWeighted shortest paths",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "Southbound Dispatch · Alternating watch\nWeighted shortest paths",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Lockworks · High-water count\nTopological processing",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Lockworks · Storm balance\nTopological processing",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Lockworks · First alarm\nTopological processing",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Lockworks · Last quiet watch\nTopological processing",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Lockworks · Warning streak\nTopological processing",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Lockworks · Repair ration\nTopological processing",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Lockworks · Rising front\nTopological processing",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Lockworks · Falling edges\nTopological processing",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Lockworks · Relay seal\nTopological processing",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Lockworks · Distinct echoes\nTopological processing",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Lockworks · Nearest mark\nTopological processing",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Lockworks · Peak shutters\nTopological processing",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Lockworks · Crossing bells\nTopological processing",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Lockworks · Alternating watch\nTopological processing",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The River of Lanterns · High-water count\nGrid dynamic programming",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The River of Lanterns · Storm balance\nGrid dynamic programming",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The River of Lanterns · First alarm\nGrid dynamic programming",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The River of Lanterns · Last quiet watch\nGrid dynamic programming",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The River of Lanterns · Warning streak\nGrid dynamic programming",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The River of Lanterns · Repair ration\nGrid dynamic programming",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The River of Lanterns · Rising front\nGrid dynamic programming",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The River of Lanterns · Falling edges\nGrid dynamic programming",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The River of Lanterns · Relay seal\nGrid dynamic programming",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The River of Lanterns · Distinct echoes\nGrid dynamic programming",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The River of Lanterns · Nearest mark\nGrid dynamic programming",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The River of Lanterns · Peak shutters\nGrid dynamic programming",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The River of Lanterns · Crossing bells\nGrid dynamic programming",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The River of Lanterns · Alternating watch\nGrid dynamic programming",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Last Returning Road · High-water count\nA* and heuristics",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Last Returning Road · Storm balance\nA* and heuristics",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Last Returning Road · First alarm\nA* and heuristics",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Last Returning Road · Last quiet watch\nA* and heuristics",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Last Returning Road · Warning streak\nA* and heuristics",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Last Returning Road · Repair ration\nA* and heuristics",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Last Returning Road · Rising front\nA* and heuristics",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Last Returning Road · Falling edges\nA* and heuristics",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Last Returning Road · Relay seal\nA* and heuristics",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Last Returning Road · Distinct echoes\nA* and heuristics",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Last Returning Road · Nearest mark\nA* and heuristics",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Last Returning Road · Peak shutters\nA* and heuristics",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Last Returning Road · Crossing bells\nA* and heuristics",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Last Returning Road · Alternating watch\nA* and heuristics",
+        "disabled": true,
+        "aria": null
+      }
+    ]
+  },
+  {
+    "realm": 7,
+    "buttons": [
+      {
+        "text": "CodeQuest\nREALMS OF LOGIC",
+        "disabled": false,
+        "aria": null
+      },
+      {
+        "text": "Workspace",
+        "disabled": false,
+        "aria": null
+      },
+      {
+        "text": "Campaign",
+        "disabled": false,
+        "aria": null
+      },
+      {
+        "text": "Loadout",
+        "disabled": false,
+        "aria": null
+      },
+      {
+        "text": "Workshop",
+        "disabled": false,
+        "aria": null
+      },
+      {
+        "text": "",
+        "disabled": false,
+        "aria": null
+      },
+      {
+        "text": "Campaign",
+        "disabled": false,
+        "aria": null
+      },
+      {
+        "text": "Campaign map",
+        "disabled": false,
+        "aria": null
+      },
+      {
+        "text": "",
+        "disabled": false,
+        "aria": null
+      },
+      {
+        "text": "",
+        "disabled": false,
+        "aria": null
+      },
+      {
+        "text": "",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "Run code",
+        "disabled": false,
+        "aria": null
+      },
+      {
+        "text": "Submit",
+        "disabled": false,
+        "aria": null
+      },
+      {
+        "text": "Player journal",
+        "disabled": false,
+        "aria": null
+      },
+      {
+        "text": "",
+        "disabled": false,
+        "aria": null
+      },
+      {
+        "text": "REALM I\nCatacombs\n0 / 8 story missions",
+        "disabled": false,
+        "aria": null
+      },
+      {
+        "text": "REALM II\nFrontier\n0 / 8 story missions",
+        "disabled": false,
+        "aria": null
+      },
+      {
+        "text": "REALM III\nDesert\n0 / 8 story missions",
+        "disabled": false,
+        "aria": null
+      },
+      {
+        "text": "REALM IV\nCitadel\n0 / 8 story missions",
+        "disabled": false,
+        "aria": null
+      },
+      {
+        "text": "REALM V\nKingdom\n0 / 8 story missions",
+        "disabled": false,
+        "aria": null
+      },
+      {
+        "text": "REALM VI\nDominion\n0 / 8 story missions",
+        "disabled": false,
+        "aria": null
+      },
+      {
+        "text": "SIDE CAMPAIGN\nTidelight\n0 / 5 story missions",
+        "disabled": false,
+        "aria": null
+      },
+      {
+        "text": "Story",
+        "disabled": false,
+        "aria": null
+      },
+      {
+        "text": "Practice",
+        "disabled": false,
+        "aria": null
+      },
+      {
+        "text": "All",
+        "disabled": false,
+        "aria": null
+      },
+      {
+        "text": "The Wreck Lights\nFiltering a live collection",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Semaphore Wharf\nDecoding runs",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "A Window in the Tide\nSliding windows",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Ballast Pair\nPair selection and tie breaking",
+        "disabled": true,
+        "aria": null
+      },
+      {
+        "text": "The Last Pilot\nMinimax dynamic programming",
+        "disabled": true,
+        "aria": null
+      }
+    ]
+  }
+]
