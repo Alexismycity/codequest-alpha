@@ -1,0 +1,59 @@
+{
+  "url": "https://alexismycity.github.io/codequest-alpha/",
+  "results": [
+    {
+      "name": "invalid argument recovers",
+      "status": "pass",
+      "detail": "CodeQuest\nREALMS OF LOGIC\nWorkspace\nCampaign\nLoadout\nWorkshop\n0\n0\nCampaign\nThe Forgotten Catacombs\nMISSION 01\n◆\nSEQUENTIAL COMMANDS\nFirst Light\nCampaign map\nWorld view\nTICK\n00\n/\n9\nWarrior\n30 / 30\nClick a tile to inspect\nExit\nShard\n1×\nBriefing\nHints\nInspect\n\nA shard still glows on the old lamplighter’s road. Cross the gallery, recover its light, and carry it to the arch.\n\nOBJECTIVES\nCollect the blue waystone shard.\nReach the lit arch three tiles east of your starting position.\nREWARDS\n75 XP\n18 gold\nBonus objectives\nScript editor\nPy\nPython\nJavaScript\nsolution.py\nLn 1\n1\nhero.moveXY(\"wrong\", None)\nCode error\n0 ticks\nRun code\nSubmit\n⌘\n↵\nCode error on line 1\n\nhero.moveXY is not available in this mission. Check the API guide.\n\nAPI reference\nRun log\nTrace\n\nLine 1 · hero.moveXY is not available in this mission. Check the API guide.\n\nT0 hero.moveXY is not available in this mission. Check the API guide.\n\nSaved locally\nPlayer journal\nAdventurer level 1\n0 XP"
+    },
+    {
+      "name": "long but bounded submission",
+      "status": "pass",
+      "detail": "500 comment lines and three movement calls completed without reward"
+    },
+    {
+      "name": "rapid submit once",
+      "status": "pass",
+      "detail": "One reward after double click"
+    },
+    {
+      "name": "two tabs and refresh preserve earned XP",
+      "status": "pass",
+      "detail": "New tab and original refreshed tab both show 75 XP"
+    },
+    {
+      "name": "stop and rerun",
+      "status": "pass",
+      "detail": "Stop restored Run code, replay could be rerun without granting XP"
+    },
+    {
+      "name": "reload during submission replay",
+      "status": "pass",
+      "detail": "Confirmed 150 XP persisted after reload; replay active at confirmation: true"
+    },
+    {
+      "name": "mobile overflow diagnostic",
+      "status": "fail",
+      "detail": "AssertionError [ERR_ASSERTION]: {\"width\":390,\"scrollWidth\":396,\"overflow\":[{\"tag\":\"BUTTON\",\"cls\":\"\",\"right\":396,\"width\":90}]}"
+    },
+    {
+      "name": "missing save starts fresh in isolated profile",
+      "status": "pass",
+      "detail": "No saved progression yields fresh First Light"
+    },
+    {
+      "name": "save mechanism inventory",
+      "status": "pass",
+      "detail": {
+        "localStorageKeys": [],
+        "indexedDB": [
+          {
+            "name": "codequest-realms",
+            "version": 2
+          }
+        ]
+      }
+    }
+  ],
+  "errors": []
+}
