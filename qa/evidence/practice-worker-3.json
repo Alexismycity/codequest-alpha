@@ -1,0 +1,2333 @@
+{
+  "cookies": [],
+  "origins": [
+    {
+      "origin": "https://alexismycity.github.io",
+      "localStorage": [],
+      "indexedDB": [
+        {
+          "name": "codequest-realms",
+          "version": 2,
+          "stores": [
+            {
+              "name": "journal",
+              "autoIncrement": false,
+              "records": [
+                {
+                  "key": "player",
+                  "value": {
+                    "version": 2,
+                    "completed": {
+                      "catacombs-first-light": {
+                        "ticks": 3,
+                        "lines": 3,
+                        "languages": [
+                          "python"
+                        ],
+                        "efficient": true,
+                        "compact": true
+                      },
+                      "catacombs-crooked-stair": {
+                        "ticks": 7,
+                        "lines": 7,
+                        "languages": [
+                          "python"
+                        ],
+                        "efficient": true,
+                        "compact": true
+                      },
+                      "catacombs-brass-key": {
+                        "ticks": 6,
+                        "lines": 6,
+                        "languages": [
+                          "python"
+                        ],
+                        "efficient": true,
+                        "compact": true
+                      },
+                      "catacombs-borrowed-flame": {
+                        "ticks": 10,
+                        "lines": 4,
+                        "languages": [
+                          "python"
+                        ],
+                        "efficient": true,
+                        "compact": true
+                      },
+                      "catacombs-bell-keeper": {
+                        "ticks": 7,
+                        "lines": 5,
+                        "languages": [
+                          "python"
+                        ],
+                        "efficient": true,
+                        "compact": true
+                      },
+                      "catacombs-counterweight": {
+                        "ticks": 9,
+                        "lines": 4,
+                        "languages": [
+                          "python"
+                        ],
+                        "efficient": true,
+                        "compact": true
+                      },
+                      "catacombs-echo-courier": {
+                        "ticks": 11,
+                        "lines": 3,
+                        "languages": [
+                          "python"
+                        ],
+                        "efficient": true,
+                        "compact": true
+                      },
+                      "catacombs-candle-ledger": {
+                        "ticks": 17,
+                        "lines": 3,
+                        "languages": [
+                          "python"
+                        ],
+                        "efficient": true,
+                        "compact": true
+                      },
+                      "frontier-seedcatchers": {
+                        "ticks": 36,
+                        "lines": 6,
+                        "languages": [
+                          "python"
+                        ],
+                        "efficient": true,
+                        "compact": true
+                      },
+                      "frontier-moth-watch": {
+                        "ticks": 18,
+                        "lines": 6,
+                        "languages": [
+                          "python"
+                        ],
+                        "efficient": true,
+                        "compact": true
+                      },
+                      "frontier-weather-vane": {
+                        "ticks": 13,
+                        "lines": 11,
+                        "languages": [
+                          "python"
+                        ],
+                        "efficient": true,
+                        "compact": true
+                      },
+                      "frontier-first-harvest": {
+                        "ticks": 13,
+                        "lines": 8,
+                        "languages": [
+                          "python"
+                        ],
+                        "efficient": true,
+                        "compact": true
+                      },
+                      "frontier-reed-courier": {
+                        "ticks": 8,
+                        "lines": 4,
+                        "languages": [
+                          "python"
+                        ],
+                        "efficient": true,
+                        "compact": true
+                      },
+                      "frontier-ferry-load": {
+                        "ticks": 17,
+                        "lines": 10,
+                        "languages": [
+                          "python"
+                        ],
+                        "efficient": true,
+                        "compact": true
+                      },
+                      "frontier-lantern-drill": {
+                        "ticks": 24,
+                        "lines": 11,
+                        "languages": [
+                          "python"
+                        ],
+                        "efficient": false,
+                        "compact": true
+                      },
+                      "frontier-last-watch": {
+                        "ticks": 29,
+                        "lines": 7,
+                        "languages": [
+                          "python"
+                        ],
+                        "efficient": true,
+                        "compact": false
+                      },
+                      "desert-brass-procession": {
+                        "ticks": 52,
+                        "lines": 4,
+                        "languages": [
+                          "python"
+                        ],
+                        "efficient": true,
+                        "compact": true
+                      },
+                      "desert-foundry-toll": {
+                        "ticks": 13,
+                        "lines": 6,
+                        "languages": [
+                          "python"
+                        ],
+                        "efficient": true,
+                        "compact": true
+                      },
+                      "desert-vesper-wells": {
+                        "ticks": 11,
+                        "lines": 9,
+                        "languages": [
+                          "python"
+                        ],
+                        "efficient": true,
+                        "compact": true
+                      },
+                      "desert-canvas-cut": {
+                        "ticks": 11,
+                        "lines": 8,
+                        "languages": [
+                          "python"
+                        ],
+                        "efficient": true,
+                        "compact": true
+                      },
+                      "desert-seal-reader": {
+                        "ticks": 13,
+                        "lines": 6,
+                        "languages": [
+                          "python"
+                        ],
+                        "efficient": true,
+                        "compact": true
+                      },
+                      "desert-glass-sentinels": {
+                        "ticks": 15,
+                        "lines": 17,
+                        "languages": [
+                          "python"
+                        ],
+                        "efficient": true,
+                        "compact": false
+                      },
+                      "desert-cistern-ridge": {
+                        "ticks": 11,
+                        "lines": 7,
+                        "languages": [
+                          "python"
+                        ],
+                        "efficient": true,
+                        "compact": true
+                      },
+                      "desert-trade-winds": {
+                        "ticks": 15,
+                        "lines": 9,
+                        "languages": [
+                          "python"
+                        ],
+                        "efficient": true,
+                        "compact": true
+                      },
+                      "citadel-house-register": {
+                        "ticks": 15,
+                        "lines": 4,
+                        "languages": [
+                          "python"
+                        ],
+                        "efficient": true,
+                        "compact": true
+                      },
+                      "citadel-lantern-gallery": {
+                        "ticks": 21,
+                        "lines": 7,
+                        "languages": [
+                          "python"
+                        ],
+                        "efficient": true,
+                        "compact": false
+                      },
+                      "citadel-coal-ledger": {
+                        "ticks": 11,
+                        "lines": 8,
+                        "languages": [
+                          "python"
+                        ],
+                        "efficient": true,
+                        "compact": false
+                      },
+                      "citadel-silver-convoy": {
+                        "ticks": 50,
+                        "lines": 6,
+                        "languages": [
+                          "python"
+                        ],
+                        "efficient": true,
+                        "compact": true
+                      },
+                      "citadel-frost-stencil": {
+                        "ticks": 13,
+                        "lines": 10,
+                        "languages": [
+                          "python"
+                        ],
+                        "efficient": true,
+                        "compact": true
+                      },
+                      "citadel-bell-pairs": {
+                        "ticks": 15,
+                        "lines": 9,
+                        "languages": [
+                          "python"
+                        ],
+                        "efficient": true,
+                        "compact": true
+                      },
+                      "citadel-snow-line": {
+                        "ticks": 15,
+                        "lines": 13,
+                        "languages": [
+                          "python"
+                        ],
+                        "efficient": true,
+                        "compact": false
+                      },
+                      "citadel-crew-seals": {
+                        "ticks": 17,
+                        "lines": 9,
+                        "languages": [
+                          "python"
+                        ],
+                        "efficient": true,
+                        "compact": true
+                      },
+                      "celestial-star-order": {
+                        "ticks": 17,
+                        "lines": 14,
+                        "languages": [
+                          "python"
+                        ],
+                        "efficient": true,
+                        "compact": false
+                      },
+                      "celestial-eclipse-table": {
+                        "ticks": 13,
+                        "lines": 12,
+                        "languages": [
+                          "python"
+                        ],
+                        "efficient": true,
+                        "compact": false
+                      },
+                      "celestial-comet-chant": {
+                        "ticks": 15,
+                        "lines": 10,
+                        "languages": [
+                          "python"
+                        ],
+                        "efficient": true,
+                        "compact": true
+                      },
+                      "celestial-orbital-dial": {
+                        "ticks": 21,
+                        "lines": 13,
+                        "languages": [
+                          "python"
+                        ],
+                        "efficient": true,
+                        "compact": false
+                      },
+                      "celestial-skybridge": {
+                        "ticks": 10,
+                        "lines": 28,
+                        "languages": [
+                          "python"
+                        ],
+                        "efficient": false,
+                        "compact": false
+                      },
+                      "celestial-observing-windows": {
+                        "ticks": 21,
+                        "lines": 17,
+                        "languages": [
+                          "python"
+                        ],
+                        "efficient": true,
+                        "compact": false
+                      },
+                      "celestial-twin-catalogues": {
+                        "ticks": 21,
+                        "lines": 7,
+                        "languages": [
+                          "python"
+                        ],
+                        "efficient": true,
+                        "compact": true
+                      },
+                      "celestial-folded-orbits": {
+                        "ticks": 11,
+                        "lines": 9,
+                        "languages": [
+                          "python"
+                        ],
+                        "efficient": true,
+                        "compact": true
+                      },
+                      "dominion-bellnet": {
+                        "ticks": 13,
+                        "lines": 18,
+                        "languages": [
+                          "python"
+                        ],
+                        "efficient": true,
+                        "compact": false
+                      },
+                      "dominion-silent-district": {
+                        "ticks": 13,
+                        "lines": 12,
+                        "languages": [
+                          "python"
+                        ],
+                        "efficient": true,
+                        "compact": true
+                      },
+                      "dominion-toll-of-ages": {
+                        "ticks": 23,
+                        "lines": 10,
+                        "languages": [
+                          "python"
+                        ],
+                        "efficient": true,
+                        "compact": false
+                      },
+                      "dominion-mosaic-reserve": {
+                        "ticks": 21,
+                        "lines": 20,
+                        "languages": [
+                          "python"
+                        ],
+                        "efficient": true,
+                        "compact": false
+                      },
+                      "dominion-toll-network": {
+                        "ticks": 15,
+                        "lines": 18,
+                        "languages": [
+                          "python"
+                        ],
+                        "efficient": true,
+                        "compact": false
+                      },
+                      "dominion-lockworks": {
+                        "ticks": 27,
+                        "lines": 17,
+                        "languages": [
+                          "python"
+                        ],
+                        "efficient": true,
+                        "compact": true
+                      },
+                      "dominion-river-lanterns": {
+                        "ticks": 12,
+                        "lines": 15,
+                        "languages": [
+                          "python"
+                        ],
+                        "efficient": true,
+                        "compact": false
+                      },
+                      "dominion-last-road": {
+                        "ticks": 11,
+                        "lines": 37,
+                        "languages": [
+                          "python"
+                        ],
+                        "efficient": true,
+                        "compact": false
+                      },
+                      "tidelight-wreck-lights": {
+                        "ticks": 26,
+                        "lines": 6,
+                        "languages": [
+                          "python"
+                        ],
+                        "efficient": true,
+                        "compact": false
+                      },
+                      "tidelight-semaphore": {
+                        "ticks": 15,
+                        "lines": 12,
+                        "languages": [
+                          "python"
+                        ],
+                        "efficient": true,
+                        "compact": false
+                      },
+                      "tidelight-sounding-window": {
+                        "ticks": 9,
+                        "lines": 8,
+                        "languages": [
+                          "python"
+                        ],
+                        "efficient": true,
+                        "compact": true
+                      },
+                      "tidelight-ballast-pair": {
+                        "ticks": 25,
+                        "lines": 15,
+                        "languages": [
+                          "python"
+                        ],
+                        "efficient": true,
+                        "compact": false
+                      },
+                      "tidelight-storm-chart": {
+                        "ticks": 11,
+                        "lines": 14,
+                        "languages": [
+                          "python"
+                        ],
+                        "efficient": true,
+                        "compact": false
+                      },
+                      "frontier-moth-watch-field-03": {
+                        "ticks": 24,
+                        "lines": 15,
+                        "languages": [
+                          "python"
+                        ],
+                        "efficient": true,
+                        "compact": true
+                      },
+                      "frontier-moth-watch-field-06": {
+                        "ticks": 18,
+                        "lines": 13,
+                        "languages": [
+                          "python"
+                        ],
+                        "efficient": true,
+                        "compact": true
+                      },
+                      "frontier-moth-watch-field-09": {
+                        "ticks": 20,
+                        "lines": 13,
+                        "languages": [
+                          "python"
+                        ],
+                        "efficient": true,
+                        "compact": true
+                      },
+                      "frontier-moth-watch-field-14": {
+                        "ticks": 15,
+                        "lines": 16,
+                        "languages": [
+                          "python"
+                        ],
+                        "efficient": true,
+                        "compact": true
+                      },
+                      "frontier-weather-vane-field-03": {
+                        "ticks": 14,
+                        "lines": 20,
+                        "languages": [
+                          "python"
+                        ],
+                        "efficient": true,
+                        "compact": true
+                      },
+                      "frontier-first-harvest-field-03": {
+                        "ticks": 16,
+                        "lines": 17,
+                        "languages": [
+                          "python"
+                        ],
+                        "efficient": true,
+                        "compact": true
+                      },
+                      "frontier-first-harvest-field-07": {
+                        "ticks": 24,
+                        "lines": 19,
+                        "languages": [
+                          "python"
+                        ],
+                        "efficient": true,
+                        "compact": true
+                      },
+                      "frontier-first-harvest-field-12": {
+                        "ticks": 14,
+                        "lines": 16,
+                        "languages": [
+                          "python"
+                        ],
+                        "efficient": true,
+                        "compact": true
+                      },
+                      "frontier-reed-courier-field-01": {
+                        "ticks": 14,
+                        "lines": 12,
+                        "languages": [
+                          "python"
+                        ],
+                        "efficient": true,
+                        "compact": true
+                      },
+                      "frontier-reed-courier-field-06": {
+                        "ticks": 13,
+                        "lines": 11,
+                        "languages": [
+                          "python"
+                        ],
+                        "efficient": true,
+                        "compact": true
+                      },
+                      "frontier-reed-courier-field-10": {
+                        "ticks": 19,
+                        "lines": 13,
+                        "languages": [
+                          "python"
+                        ],
+                        "efficient": true,
+                        "compact": true
+                      },
+                      "frontier-ferry-load-field-02": {
+                        "ticks": 18,
+                        "lines": 17,
+                        "languages": [
+                          "python"
+                        ],
+                        "efficient": true,
+                        "compact": true
+                      },
+                      "frontier-ferry-load-field-06": {
+                        "ticks": 16,
+                        "lines": 17,
+                        "languages": [
+                          "python"
+                        ],
+                        "efficient": true,
+                        "compact": true
+                      },
+                      "frontier-ferry-load-field-09": {
+                        "ticks": 12,
+                        "lines": 17,
+                        "languages": [
+                          "python"
+                        ],
+                        "efficient": true,
+                        "compact": true
+                      },
+                      "frontier-ferry-load-field-12": {
+                        "ticks": 20,
+                        "lines": 18,
+                        "languages": [
+                          "python"
+                        ],
+                        "efficient": true,
+                        "compact": true
+                      },
+                      "frontier-lantern-drill-field-02": {
+                        "ticks": 15,
+                        "lines": 18,
+                        "languages": [
+                          "python"
+                        ],
+                        "efficient": false,
+                        "compact": true
+                      },
+                      "frontier-lantern-drill-field-06": {
+                        "ticks": 19,
+                        "lines": 18,
+                        "languages": [
+                          "python"
+                        ],
+                        "efficient": false,
+                        "compact": true
+                      },
+                      "frontier-lantern-drill-field-09": {
+                        "ticks": 11,
+                        "lines": 18,
+                        "languages": [
+                          "python"
+                        ],
+                        "efficient": false,
+                        "compact": true
+                      },
+                      "frontier-lantern-drill-field-13": {
+                        "ticks": 19,
+                        "lines": 19,
+                        "languages": [
+                          "python"
+                        ],
+                        "efficient": false,
+                        "compact": true
+                      },
+                      "frontier-last-watch-field-04": {
+                        "ticks": 27,
+                        "lines": 15,
+                        "languages": [
+                          "python"
+                        ],
+                        "efficient": true,
+                        "compact": true
+                      },
+                      "frontier-last-watch-field-08": {
+                        "ticks": 19,
+                        "lines": 15,
+                        "languages": [
+                          "python"
+                        ],
+                        "efficient": true,
+                        "compact": true
+                      },
+                      "frontier-last-watch-field-10": {
+                        "ticks": 30,
+                        "lines": 16,
+                        "languages": [
+                          "python"
+                        ],
+                        "efficient": true,
+                        "compact": true
+                      },
+                      "frontier-last-watch-field-14": {
+                        "ticks": 30,
+                        "lines": 17,
+                        "languages": [
+                          "python"
+                        ],
+                        "efficient": true,
+                        "compact": true
+                      },
+                      "desert-brass-procession-field-05": {
+                        "ticks": 25,
+                        "lines": 16,
+                        "languages": [
+                          "python"
+                        ],
+                        "efficient": true,
+                        "compact": true
+                      },
+                      "desert-brass-procession-field-08": {
+                        "ticks": 29,
+                        "lines": 12,
+                        "languages": [
+                          "python"
+                        ],
+                        "efficient": true,
+                        "compact": true
+                      },
+                      "desert-brass-procession-field-12": {
+                        "ticks": 33,
+                        "lines": 12,
+                        "languages": [
+                          "python"
+                        ],
+                        "efficient": true,
+                        "compact": true
+                      },
+                      "desert-foundry-toll-field-02": {
+                        "ticks": 18,
+                        "lines": 13,
+                        "languages": [
+                          "python"
+                        ],
+                        "efficient": true,
+                        "compact": true
+                      },
+                      "desert-foundry-toll-field-05": {
+                        "ticks": 24,
+                        "lines": 18,
+                        "languages": [
+                          "python"
+                        ],
+                        "efficient": true,
+                        "compact": true
+                      },
+                      "desert-foundry-toll-field-09": {
+                        "ticks": 32,
+                        "lines": 13,
+                        "languages": [
+                          "python"
+                        ],
+                        "efficient": true,
+                        "compact": true
+                      },
+                      "desert-vesper-wells-field-01": {
+                        "ticks": 24,
+                        "lines": 17,
+                        "languages": [
+                          "python"
+                        ],
+                        "efficient": true,
+                        "compact": true
+                      },
+                      "desert-vesper-wells-field-06": {
+                        "ticks": 24,
+                        "lines": 16,
+                        "languages": [
+                          "python"
+                        ],
+                        "efficient": true,
+                        "compact": true
+                      },
+                      "desert-vesper-wells-field-08": {
+                        "ticks": 26,
+                        "lines": 17,
+                        "languages": [
+                          "python"
+                        ],
+                        "efficient": true,
+                        "compact": true
+                      },
+                      "desert-vesper-wells-field-13": {
+                        "ticks": 14,
+                        "lines": 17,
+                        "languages": [
+                          "python"
+                        ],
+                        "efficient": true,
+                        "compact": true
+                      },
+                      "desert-canvas-cut-field-03": {
+                        "ticks": 18,
+                        "lines": 17,
+                        "languages": [
+                          "python"
+                        ],
+                        "efficient": true,
+                        "compact": true
+                      },
+                      "desert-canvas-cut-field-07": {
+                        "ticks": 24,
+                        "lines": 19,
+                        "languages": [
+                          "python"
+                        ],
+                        "efficient": true,
+                        "compact": true
+                      },
+                      "desert-canvas-cut-field-11": {
+                        "ticks": 14,
+                        "lines": 16,
+                        "languages": [
+                          "python"
+                        ],
+                        "efficient": true,
+                        "compact": true
+                      },
+                      "desert-seal-reader-field-01": {
+                        "ticks": 16,
+                        "lines": 14,
+                        "languages": [
+                          "python"
+                        ],
+                        "efficient": true,
+                        "compact": true
+                      },
+                      "desert-seal-reader-field-04": {
+                        "ticks": 16,
+                        "lines": 14,
+                        "languages": [
+                          "python"
+                        ],
+                        "efficient": true,
+                        "compact": true
+                      },
+                      "desert-seal-reader-field-09": {
+                        "ticks": 16,
+                        "lines": 13,
+                        "languages": [
+                          "python"
+                        ],
+                        "efficient": true,
+                        "compact": true
+                      },
+                      "desert-seal-reader-field-13": {
+                        "ticks": 14,
+                        "lines": 14,
+                        "languages": [
+                          "python"
+                        ],
+                        "efficient": true,
+                        "compact": true
+                      },
+                      "desert-glass-sentinels-field-02": {
+                        "ticks": 14,
+                        "lines": 24,
+                        "languages": [
+                          "python"
+                        ],
+                        "efficient": true,
+                        "compact": false
+                      },
+                      "desert-glass-sentinels-field-06": {
+                        "ticks": 12,
+                        "lines": 24,
+                        "languages": [
+                          "python"
+                        ],
+                        "efficient": true,
+                        "compact": false
+                      },
+                      "desert-glass-sentinels-field-09": {
+                        "ticks": 18,
+                        "lines": 24,
+                        "languages": [
+                          "python"
+                        ],
+                        "efficient": true,
+                        "compact": false
+                      },
+                      "desert-glass-sentinels-field-13": {
+                        "ticks": 16,
+                        "lines": 25,
+                        "languages": [
+                          "python"
+                        ],
+                        "efficient": true,
+                        "compact": false
+                      },
+                      "desert-cistern-ridge-field-03": {
+                        "ticks": 18,
+                        "lines": 16,
+                        "languages": [
+                          "python"
+                        ],
+                        "efficient": true,
+                        "compact": true
+                      },
+                      "desert-cistern-ridge-field-06": {
+                        "ticks": 20,
+                        "lines": 14,
+                        "languages": [
+                          "python"
+                        ],
+                        "efficient": true,
+                        "compact": true
+                      },
+                      "desert-cistern-ridge-field-10": {
+                        "ticks": 20,
+                        "lines": 16,
+                        "languages": [
+                          "python"
+                        ],
+                        "efficient": true,
+                        "compact": true
+                      },
+                      "desert-trade-winds-field-01": {
+                        "ticks": 16,
+                        "lines": 17,
+                        "languages": [
+                          "python"
+                        ],
+                        "efficient": true,
+                        "compact": true
+                      },
+                      "desert-trade-winds-field-05": {
+                        "ticks": 12,
+                        "lines": 21,
+                        "languages": [
+                          "python"
+                        ],
+                        "efficient": true,
+                        "compact": true
+                      },
+                      "desert-trade-winds-field-08": {
+                        "ticks": 18,
+                        "lines": 17,
+                        "languages": [
+                          "python"
+                        ],
+                        "efficient": true,
+                        "compact": true
+                      },
+                      "desert-trade-winds-field-12": {
+                        "ticks": 14,
+                        "lines": 17,
+                        "languages": [
+                          "python"
+                        ],
+                        "efficient": true,
+                        "compact": true
+                      },
+                      "citadel-house-register-field-02": {
+                        "ticks": 20,
+                        "lines": 11,
+                        "languages": [
+                          "python"
+                        ],
+                        "efficient": true,
+                        "compact": true
+                      },
+                      "citadel-house-register-field-06": {
+                        "ticks": 14,
+                        "lines": 11,
+                        "languages": [
+                          "python"
+                        ],
+                        "efficient": true,
+                        "compact": true
+                      },
+                      "citadel-house-register-field-07": {
+                        "ticks": 14,
+                        "lines": 15,
+                        "languages": [
+                          "python"
+                        ],
+                        "efficient": true,
+                        "compact": true
+                      },
+                      "citadel-house-register-field-12": {
+                        "ticks": 22,
+                        "lines": 12,
+                        "languages": [
+                          "python"
+                        ],
+                        "efficient": true,
+                        "compact": true
+                      },
+                      "citadel-lantern-gallery-field-04": {
+                        "ticks": 21,
+                        "lines": 15,
+                        "languages": [
+                          "python"
+                        ],
+                        "efficient": true,
+                        "compact": true
+                      },
+                      "citadel-lantern-gallery-field-06": {
+                        "ticks": 12,
+                        "lines": 14,
+                        "languages": [
+                          "python"
+                        ],
+                        "efficient": true,
+                        "compact": true
+                      },
+                      "citadel-lantern-gallery-field-09": {
+                        "ticks": 33,
+                        "lines": 14,
+                        "languages": [
+                          "python"
+                        ],
+                        "efficient": true,
+                        "compact": true
+                      },
+                      "citadel-coal-ledger-field-02": {
+                        "ticks": 18,
+                        "lines": 15,
+                        "languages": [
+                          "python"
+                        ],
+                        "efficient": true,
+                        "compact": true
+                      },
+                      "citadel-coal-ledger-field-04": {
+                        "ticks": 26,
+                        "lines": 16,
+                        "languages": [
+                          "python"
+                        ],
+                        "efficient": true,
+                        "compact": true
+                      },
+                      "citadel-coal-ledger-field-09": {
+                        "ticks": 14,
+                        "lines": 15,
+                        "languages": [
+                          "python"
+                        ],
+                        "efficient": true,
+                        "compact": true
+                      },
+                      "citadel-coal-ledger-field-12": {
+                        "ticks": 12,
+                        "lines": 16,
+                        "languages": [
+                          "python"
+                        ],
+                        "efficient": true,
+                        "compact": true
+                      },
+                      "citadel-silver-convoy-field-02": {
+                        "ticks": 51,
+                        "lines": 13,
+                        "languages": [
+                          "python"
+                        ],
+                        "efficient": true,
+                        "compact": true
+                      },
+                      "citadel-silver-convoy-field-06": {
+                        "ticks": 49,
+                        "lines": 13,
+                        "languages": [
+                          "python"
+                        ],
+                        "efficient": true,
+                        "compact": true
+                      },
+                      "citadel-silver-convoy-field-10": {
+                        "ticks": 49,
+                        "lines": 15,
+                        "languages": [
+                          "python"
+                        ],
+                        "efficient": true,
+                        "compact": true
+                      },
+                      "citadel-silver-convoy-field-14": {
+                        "ticks": 50,
+                        "lines": 16,
+                        "languages": [
+                          "python"
+                        ],
+                        "efficient": true,
+                        "compact": true
+                      },
+                      "citadel-frost-stencil-field-07": {
+                        "ticks": 20,
+                        "lines": 21,
+                        "languages": [
+                          "python"
+                        ],
+                        "efficient": true,
+                        "compact": false
+                      },
+                      "citadel-frost-stencil-field-12": {
+                        "ticks": 12,
+                        "lines": 18,
+                        "languages": [
+                          "python"
+                        ],
+                        "efficient": true,
+                        "compact": true
+                      },
+                      "citadel-bell-pairs-field-01": {
+                        "ticks": 20,
+                        "lines": 17,
+                        "languages": [
+                          "python"
+                        ],
+                        "efficient": true,
+                        "compact": true
+                      },
+                      "citadel-bell-pairs-field-06": {
+                        "ticks": 12,
+                        "lines": 16,
+                        "languages": [
+                          "python"
+                        ],
+                        "efficient": true,
+                        "compact": true
+                      },
+                      "citadel-bell-pairs-field-08": {
+                        "ticks": 18,
+                        "lines": 17,
+                        "languages": [
+                          "python"
+                        ],
+                        "efficient": true,
+                        "compact": true
+                      },
+                      "citadel-bell-pairs-field-13": {
+                        "ticks": 26,
+                        "lines": 17,
+                        "languages": [
+                          "python"
+                        ],
+                        "efficient": true,
+                        "compact": true
+                      },
+                      "citadel-snow-line-field-03": {
+                        "ticks": 16,
+                        "lines": 22,
+                        "languages": [
+                          "python"
+                        ],
+                        "efficient": true,
+                        "compact": true
+                      },
+                      "citadel-snow-line-field-07": {
+                        "ticks": 20,
+                        "lines": 24,
+                        "languages": [
+                          "python"
+                        ],
+                        "efficient": true,
+                        "compact": false
+                      },
+                      "citadel-snow-line-field-11": {
+                        "ticks": 24,
+                        "lines": 21,
+                        "languages": [
+                          "python"
+                        ],
+                        "efficient": true,
+                        "compact": true
+                      },
+                      "citadel-crew-seals-field-01": {
+                        "ticks": 14,
+                        "lines": 17,
+                        "languages": [
+                          "python"
+                        ],
+                        "efficient": true,
+                        "compact": true
+                      },
+                      "citadel-crew-seals-field-05": {
+                        "ticks": 24,
+                        "lines": 21,
+                        "languages": [
+                          "python"
+                        ],
+                        "efficient": true,
+                        "compact": true
+                      },
+                      "citadel-crew-seals-field-10": {
+                        "ticks": 20,
+                        "lines": 18,
+                        "languages": [
+                          "python"
+                        ],
+                        "efficient": true,
+                        "compact": true
+                      },
+                      "celestial-star-order-field-01": {
+                        "ticks": 32,
+                        "lines": 22,
+                        "languages": [
+                          "python"
+                        ],
+                        "efficient": true,
+                        "compact": false
+                      },
+                      "celestial-star-order-field-07": {
+                        "ticks": 24,
+                        "lines": 25,
+                        "languages": [
+                          "python"
+                        ],
+                        "efficient": true,
+                        "compact": false
+                      },
+                      "celestial-star-order-field-11": {
+                        "ticks": 12,
+                        "lines": 22,
+                        "languages": [
+                          "python"
+                        ],
+                        "efficient": true,
+                        "compact": false
+                      },
+                      "celestial-eclipse-table-field-01": {
+                        "ticks": 22,
+                        "lines": 20,
+                        "languages": [
+                          "python"
+                        ],
+                        "efficient": true,
+                        "compact": true
+                      },
+                      "celestial-eclipse-table-field-05": {
+                        "ticks": 14,
+                        "lines": 24,
+                        "languages": [
+                          "python"
+                        ],
+                        "efficient": true,
+                        "compact": true
+                      },
+                      "celestial-eclipse-table-field-08": {
+                        "ticks": 14,
+                        "lines": 20,
+                        "languages": [
+                          "python"
+                        ],
+                        "efficient": true,
+                        "compact": true
+                      },
+                      "celestial-eclipse-table-field-11": {
+                        "ticks": 14,
+                        "lines": 20,
+                        "languages": [
+                          "python"
+                        ],
+                        "efficient": true,
+                        "compact": true
+                      },
+                      "celestial-comet-chant-field-01": {
+                        "ticks": 18,
+                        "lines": 18,
+                        "languages": [
+                          "python"
+                        ],
+                        "efficient": true,
+                        "compact": true
+                      },
+                      "celestial-comet-chant-field-05": {
+                        "ticks": 18,
+                        "lines": 22,
+                        "languages": [
+                          "python"
+                        ],
+                        "efficient": true,
+                        "compact": true
+                      },
+                      "celestial-comet-chant-field-09": {
+                        "ticks": 14,
+                        "lines": 17,
+                        "languages": [
+                          "python"
+                        ],
+                        "efficient": true,
+                        "compact": true
+                      },
+                      "celestial-comet-chant-field-13": {
+                        "ticks": 24,
+                        "lines": 18,
+                        "languages": [
+                          "python"
+                        ],
+                        "efficient": true,
+                        "compact": true
+                      },
+                      "celestial-orbital-dial-field-03": {
+                        "ticks": 22,
+                        "lines": 22,
+                        "languages": [
+                          "python"
+                        ],
+                        "efficient": true,
+                        "compact": true
+                      },
+                      "celestial-orbital-dial-field-07": {
+                        "ticks": 26,
+                        "lines": 24,
+                        "languages": [
+                          "python"
+                        ],
+                        "efficient": true,
+                        "compact": false
+                      },
+                      "celestial-orbital-dial-field-14": {
+                        "ticks": 12,
+                        "lines": 23,
+                        "languages": [
+                          "python"
+                        ],
+                        "efficient": true,
+                        "compact": true
+                      },
+                      "celestial-skybridge-field-02": {
+                        "ticks": 11,
+                        "lines": 35,
+                        "languages": [
+                          "python"
+                        ],
+                        "efficient": false,
+                        "compact": false
+                      },
+                      "celestial-skybridge-field-05": {
+                        "ticks": 11,
+                        "lines": 40,
+                        "languages": [
+                          "python"
+                        ],
+                        "efficient": false,
+                        "compact": false
+                      },
+                      "celestial-skybridge-field-07": {
+                        "ticks": 23,
+                        "lines": 39,
+                        "languages": [
+                          "python"
+                        ],
+                        "efficient": false,
+                        "compact": false
+                      },
+                      "celestial-skybridge-field-14": {
+                        "ticks": 11,
+                        "lines": 38,
+                        "languages": [
+                          "python"
+                        ],
+                        "efficient": false,
+                        "compact": false
+                      },
+                      "celestial-observing-windows-field-02": {
+                        "ticks": 14,
+                        "lines": 24,
+                        "languages": [
+                          "python"
+                        ],
+                        "efficient": true,
+                        "compact": false
+                      },
+                      "celestial-observing-windows-field-06": {
+                        "ticks": 18,
+                        "lines": 24,
+                        "languages": [
+                          "python"
+                        ],
+                        "efficient": true,
+                        "compact": false
+                      },
+                      "celestial-observing-windows-field-09": {
+                        "ticks": 14,
+                        "lines": 24,
+                        "languages": [
+                          "python"
+                        ],
+                        "efficient": true,
+                        "compact": false
+                      },
+                      "celestial-observing-windows-field-13": {
+                        "ticks": 16,
+                        "lines": 25,
+                        "languages": [
+                          "python"
+                        ],
+                        "efficient": true,
+                        "compact": false
+                      },
+                      "celestial-twin-catalogues-field-03": {
+                        "ticks": 14,
+                        "lines": 16,
+                        "languages": [
+                          "python"
+                        ],
+                        "efficient": true,
+                        "compact": true
+                      },
+                      "celestial-twin-catalogues-field-07": {
+                        "ticks": 20,
+                        "lines": 18,
+                        "languages": [
+                          "python"
+                        ],
+                        "efficient": true,
+                        "compact": true
+                      },
+                      "celestial-twin-catalogues-field-10": {
+                        "ticks": 16,
+                        "lines": 16,
+                        "languages": [
+                          "python"
+                        ],
+                        "efficient": true,
+                        "compact": true
+                      },
+                      "celestial-folded-orbits-field-01": {
+                        "ticks": 22,
+                        "lines": 17,
+                        "languages": [
+                          "python"
+                        ],
+                        "efficient": true,
+                        "compact": true
+                      },
+                      "celestial-folded-orbits-field-04": {
+                        "ticks": 14,
+                        "lines": 17,
+                        "languages": [
+                          "python"
+                        ],
+                        "efficient": true,
+                        "compact": true
+                      },
+                      "celestial-folded-orbits-field-09": {
+                        "ticks": 18,
+                        "lines": 16,
+                        "languages": [
+                          "python"
+                        ],
+                        "efficient": true,
+                        "compact": true
+                      },
+                      "celestial-folded-orbits-field-11": {
+                        "ticks": 12,
+                        "lines": 17,
+                        "languages": [
+                          "python"
+                        ],
+                        "efficient": true,
+                        "compact": true
+                      },
+                      "dominion-bellnet-field-01": {
+                        "ticks": 14,
+                        "lines": 26,
+                        "languages": [
+                          "python"
+                        ],
+                        "efficient": true,
+                        "compact": true
+                      },
+                      "dominion-bellnet-field-04": {
+                        "ticks": 16,
+                        "lines": 26,
+                        "languages": [
+                          "python"
+                        ],
+                        "efficient": true,
+                        "compact": true
+                      },
+                      "dominion-bellnet-field-08": {
+                        "ticks": 28,
+                        "lines": 26,
+                        "languages": [
+                          "python"
+                        ],
+                        "efficient": true,
+                        "compact": true
+                      },
+                      "dominion-bellnet-field-14": {
+                        "ticks": 20,
+                        "lines": 28,
+                        "languages": [
+                          "python"
+                        ],
+                        "efficient": true,
+                        "compact": true
+                      },
+                      "dominion-silent-district-field-04": {
+                        "ticks": 22,
+                        "lines": 20,
+                        "languages": [
+                          "python"
+                        ],
+                        "efficient": true,
+                        "compact": true
+                      },
+                      "dominion-silent-district-field-09": {
+                        "ticks": 16,
+                        "lines": 19,
+                        "languages": [
+                          "python"
+                        ],
+                        "efficient": true,
+                        "compact": true
+                      },
+                      "dominion-silent-district-field-13": {
+                        "ticks": 16,
+                        "lines": 20,
+                        "languages": [
+                          "python"
+                        ],
+                        "efficient": true,
+                        "compact": true
+                      },
+                      "dominion-toll-of-ages-field-03": {
+                        "ticks": 16,
+                        "lines": 19,
+                        "languages": [
+                          "python"
+                        ],
+                        "efficient": true,
+                        "compact": true
+                      },
+                      "dominion-toll-of-ages-field-07": {
+                        "ticks": 16,
+                        "lines": 21,
+                        "languages": [
+                          "python"
+                        ],
+                        "efficient": true,
+                        "compact": false
+                      },
+                      "dominion-toll-of-ages-field-11": {
+                        "ticks": 16,
+                        "lines": 18,
+                        "languages": [
+                          "python"
+                        ],
+                        "efficient": true,
+                        "compact": true
+                      },
+                      "dominion-toll-of-ages-field-14": {
+                        "ticks": 18,
+                        "lines": 20,
+                        "languages": [
+                          "python"
+                        ],
+                        "efficient": true,
+                        "compact": true
+                      },
+                      "dominion-mosaic-reserve-field-04": {
+                        "ticks": 16,
+                        "lines": 28,
+                        "languages": [
+                          "python"
+                        ],
+                        "efficient": true,
+                        "compact": false
+                      },
+                      "dominion-mosaic-reserve-field-06": {
+                        "ticks": 20,
+                        "lines": 27,
+                        "languages": [
+                          "python"
+                        ],
+                        "efficient": true,
+                        "compact": false
+                      },
+                      "dominion-mosaic-reserve-field-10": {
+                        "ticks": 18,
+                        "lines": 29,
+                        "languages": [
+                          "python"
+                        ],
+                        "efficient": true,
+                        "compact": false
+                      },
+                      "dominion-mosaic-reserve-field-13": {
+                        "ticks": 18,
+                        "lines": 28,
+                        "languages": [
+                          "python"
+                        ],
+                        "efficient": true,
+                        "compact": false
+                      },
+                      "dominion-toll-network-field-03": {
+                        "ticks": 16,
+                        "lines": 27,
+                        "languages": [
+                          "python"
+                        ],
+                        "efficient": true,
+                        "compact": true
+                      },
+                      "dominion-toll-network-field-07": {
+                        "ticks": 14,
+                        "lines": 29,
+                        "languages": [
+                          "python"
+                        ],
+                        "efficient": true,
+                        "compact": false
+                      },
+                      "dominion-toll-network-field-10": {
+                        "ticks": 22,
+                        "lines": 27,
+                        "languages": [
+                          "python"
+                        ],
+                        "efficient": true,
+                        "compact": false
+                      },
+                      "dominion-lockworks-field-01": {
+                        "ticks": 14,
+                        "lines": 25,
+                        "languages": [
+                          "python"
+                        ],
+                        "efficient": true,
+                        "compact": true
+                      },
+                      "dominion-lockworks-field-05": {
+                        "ticks": 12,
+                        "lines": 29,
+                        "languages": [
+                          "python"
+                        ],
+                        "efficient": true,
+                        "compact": true
+                      },
+                      "dominion-lockworks-field-08": {
+                        "ticks": 16,
+                        "lines": 25,
+                        "languages": [
+                          "python"
+                        ],
+                        "efficient": true,
+                        "compact": true
+                      },
+                      "dominion-lockworks-field-11": {
+                        "ticks": 16,
+                        "lines": 25,
+                        "languages": [
+                          "python"
+                        ],
+                        "efficient": true,
+                        "compact": true
+                      },
+                      "dominion-river-lanterns-field-01": {
+                        "ticks": 10,
+                        "lines": 23,
+                        "languages": [
+                          "python"
+                        ],
+                        "efficient": true,
+                        "compact": false
+                      },
+                      "dominion-river-lanterns-field-04": {
+                        "ticks": 11,
+                        "lines": 23,
+                        "languages": [
+                          "python"
+                        ],
+                        "efficient": true,
+                        "compact": false
+                      },
+                      "dominion-river-lanterns-field-08": {
+                        "ticks": 10,
+                        "lines": 23,
+                        "languages": [
+                          "python"
+                        ],
+                        "efficient": true,
+                        "compact": false
+                      },
+                      "dominion-river-lanterns-field-12": {
+                        "ticks": 10,
+                        "lines": 23,
+                        "languages": [
+                          "python"
+                        ],
+                        "efficient": true,
+                        "compact": false
+                      },
+                      "dominion-last-road-field-02": {
+                        "ticks": 12,
+                        "lines": 44,
+                        "languages": [
+                          "python"
+                        ],
+                        "efficient": true,
+                        "compact": false
+                      },
+                      "dominion-last-road-field-05": {
+                        "ticks": 18,
+                        "lines": 49,
+                        "languages": [
+                          "python"
+                        ],
+                        "efficient": true,
+                        "compact": false
+                      },
+                      "dominion-last-road-field-10": {
+                        "ticks": 16,
+                        "lines": 46,
+                        "languages": [
+                          "python"
+                        ],
+                        "efficient": true,
+                        "compact": false
+                      },
+                      "dominion-last-road-field-13": {
+                        "ticks": 18,
+                        "lines": 45,
+                        "languages": [
+                          "python"
+                        ],
+                        "efficient": true,
+                        "compact": false
+                      }
+                    },
+                    "code": {
+                      "catacombs-first-light": {
+                        "python": "hero.moveRight()\nhero.moveRight()\nhero.moveRight()"
+                      },
+                      "catacombs-crooked-stair": {
+                        "python": "hero.moveUp()\nhero.moveUp()\nhero.moveRight()\nhero.moveRight()\nhero.moveRight()\nhero.moveDown()\nhero.moveDown()"
+                      },
+                      "catacombs-brass-key": {
+                        "python": "hero.moveDown()\nhero.moveUp()\nhero.moveRight()\nhero.moveRight()\nhero.moveRight()\nhero.moveRight()"
+                      },
+                      "catacombs-borrowed-flame": {
+                        "python": "shard = hero.findNearestItem()\nhero.moveXY(shard.x, shard.y)\ndata = hero.getData()\nhero.moveXY(data[\"exit\"][\"x\"], data[\"exit\"][\"y\"])"
+                      },
+                      "catacombs-bell-keeper": {
+                        "python": "sentinel = hero.findNearestEnemy()\nhero.attack(sentinel)\nhero.attack(sentinel)\ndata = hero.getData()\nhero.moveXY(data[\"exit\"][\"x\"], data[\"exit\"][\"y\"])"
+                      },
+                      "catacombs-counterweight": {
+                        "python": "hero.moveXY(2, 4)\nhero.moveXY(5, 2)\ndata = hero.getData()\nhero.moveXY(data[\"exit\"][\"x\"], data[\"exit\"][\"y\"])"
+                      },
+                      "catacombs-echo-courier": {
+                        "python": "data = hero.getData()\nhero.say(data[\"keeper\"])\nhero.moveXY(data[\"exit\"][\"x\"], data[\"exit\"][\"y\"])"
+                      },
+                      "catacombs-candle-ledger": {
+                        "python": "data = hero.getData()\nhero.say(data[\"crates\"] * data[\"perCrate\"] + data[\"loose\"])\nhero.moveXY(data[\"exit\"][\"x\"], data[\"exit\"][\"y\"])"
+                      },
+                      "frontier-seedcatchers": {
+                        "python": "seed = hero.findNearestItem()\nwhile seed:\n    hero.moveXY(seed.x, seed.y)\n    seed = hero.findNearestItem()\ndata = hero.getData()\nhero.moveXY(data[\"exit\"][\"x\"], data[\"exit\"][\"y\"])"
+                      },
+                      "frontier-moth-watch": {
+                        "python": "moth = hero.findNearestEnemy()\nwhile moth:\n    hero.attack(moth)\n    moth = hero.findNearestEnemy()\ndata = hero.getData()\nhero.moveXY(data[\"exit\"][\"x\"], data[\"exit\"][\"y\"])"
+                      },
+                      "frontier-weather-vane": {
+                        "python": "data = hero.getData()\nif data[\"flood\"]:\n    index = 2\nelif data[\"wind\"]:\n    index = 1\nelse:\n    index = 0\nhero.say(index)\npost = data[\"posts\"][index]\nhero.moveXY(post[\"x\"], post[\"y\"])\nhero.moveXY(data[\"exit\"][\"x\"], data[\"exit\"][\"y\"])"
+                      },
+                      "frontier-first-harvest": {
+                        "python": "data = hero.getData()\ntotal = 0\nfor day, harvest in enumerate(data[\"harvests\"], 1):\n    total += harvest\n    if total >= data[\"quota\"]:\n        break\nhero.say(day)\nhero.moveXY(data[\"exit\"][\"x\"], data[\"exit\"][\"y\"])"
+                      },
+                      "frontier-reed-courier": {
+                        "python": "courier = hero.findFriends()[0]\narch = hero.getData()[\"exit\"]\nhero.command(courier, \"move\", arch)\nhero.wait(30)"
+                      },
+                      "frontier-ferry-load": {
+                        "python": "data = hero.getData()\ntotal = 0\ncount = 0\nfor pack in data[\"packs\"]:\n    if total + pack > data[\"limit\"]:\n        break\n    total += pack\n    count += 1\nhero.say(count)\nhero.moveXY(data[\"exit\"][\"x\"], data[\"exit\"][\"y\"])"
+                      },
+                      "frontier-lantern-drill": {
+                        "python": "runs = hero.getData()[\"runs\"]\nfor direction, length in runs:\n    for i in range(length):\n        if direction == \"N\":\n            hero.moveUp()\n        elif direction == \"E\":\n            hero.moveRight()\n        elif direction == \"S\":\n            hero.moveDown()\n        else:\n            hero.moveLeft()"
+                      },
+                      "frontier-last-watch": {
+                        "python": "watch = hero.getData()[\"watch\"]\nwhile hero.getTick() < watch:\n    enemy = hero.findNearestEnemy()\n    if enemy:\n        hero.attack(enemy)\n    else:\n        hero.wait(1)"
+                      },
+                      "desert-brass-procession": {
+                        "python": "data = hero.getData()\nfor post in data[\"posts\"]:\n    hero.moveXY(post[\"x\"], post[\"y\"])\nhero.moveXY(data[\"exit\"][\"x\"], data[\"exit\"][\"y\"])"
+                      },
+                      "desert-foundry-toll": {
+                        "python": "data = hero.getData()\ntotal = 0\nfor i in range(len(data[\"weights\"])):\n    total += data[\"weights\"][i] * data[\"rates\"][i]\nhero.say(total)\nhero.moveXY(data[\"exit\"][\"x\"], data[\"exit\"][\"y\"])"
+                      },
+                      "desert-vesper-wells": {
+                        "python": "data = hero.getData()\nindex = 0\nfor i in range(len(data[\"wells\"])):\n    if sum(data[\"wells\"][i]) < sum(data[\"wells\"][index]):\n        index = i\nhero.say(index)\npost = data[\"posts\"][index]\nhero.moveXY(post[\"x\"], post[\"y\"])\nhero.moveXY(data[\"exit\"][\"x\"], data[\"exit\"][\"y\"])"
+                      },
+                      "desert-canvas-cut": {
+                        "python": "data = hero.getData()\ndef rolls(length, width):\n    return (length + width - 1) // width\ntotal = 0\nfor length in data[\"lengths\"]:\n    total += rolls(length, data[\"width\"])\nhero.say(total)\nhero.moveXY(data[\"exit\"][\"x\"], data[\"exit\"][\"y\"])"
+                      },
+                      "desert-seal-reader": {
+                        "python": "data = hero.getData()\nmark = 0\nfor digit in data[\"marks\"]:\n    mark = (mark * 7 + digit) % 97\nhero.say(mark)\nhero.moveXY(data[\"exit\"][\"x\"], data[\"exit\"][\"y\"])"
+                      },
+                      "desert-glass-sentinels": {
+                        "python": "guards = hero.findEnemies()\nweakest = guards[0]\nfor guard in guards:\n    if guard.health < weakest.health:\n        weakest = guard\nhero.say(weakest.id)\nhero.moveXY(weakest.x, weakest.y)\nwhile True:\n    target = None\n    for guard in hero.findEnemies():\n        if guard.id == weakest.id:\n            target = guard\n    if not target:\n        break\n    hero.attack(target)\ndata = hero.getData()\nhero.moveXY(data[\"exit\"][\"x\"], data[\"exit\"][\"y\"])"
+                      },
+                      "desert-cistern-ridge": {
+                        "python": "data = hero.getData()\nheights = data[\"heights\"]\ntotal = 0\nfor i in range(1, len(heights)):\n    total += max(0, heights[i] - heights[i-1])\nhero.say(total)\nhero.moveXY(data[\"exit\"][\"x\"], data[\"exit\"][\"y\"])"
+                      },
+                      "desert-trade-winds": {
+                        "python": "data = hero.getData()\ndef price(contract):\n    units, unitPrice, fragile = contract\n    return units * unitPrice + (3 if fragile else 0) + 2\ntotal = 0\nfor contract in data[\"contracts\"]:\n    total += price(contract)\nhero.say(total)\nhero.moveXY(data[\"exit\"][\"x\"], data[\"exit\"][\"y\"])"
+                      },
+                      "citadel-house-register": {
+                        "python": "data = hero.getData()\nhouse = data[\"houses\"][data[\"courier\"]]\nhero.say(data[\"codes\"][house])\nhero.moveXY(data[\"exit\"][\"x\"], data[\"exit\"][\"y\"])"
+                      },
+                      "citadel-lantern-gallery": {
+                        "python": "data = hero.getData()\nlamps = data[\"lamps\"]\nfor r in range(len(lamps)):\n    for c in range(len(lamps[r])):\n        if lamps[r][c] == 1:\n            hero.moveXY(c + 2, r + 2)\nhero.moveXY(data[\"exit\"][\"x\"], data[\"exit\"][\"y\"])"
+                      },
+                      "citadel-coal-ledger": {
+                        "python": "data = hero.getData()\ntotals = {}\nfor foundry, weight in data[\"deliveries\"]:\n    if foundry not in totals:\n        totals[foundry] = 0\n    totals[foundry] += weight\nhero.say(totals)\nhero.moveXY(data[\"exit\"][\"x\"], data[\"exit\"][\"y\"])"
+                      },
+                      "citadel-silver-convoy": {
+                        "python": "data = hero.getData()\nrooms = data[\"rooms\"]\nfor ally in hero.findFriends():\n    hero.command(ally, \"move\", rooms[ally.id])\nhero.wait(30)\nhero.moveXY(data[\"exit\"][\"x\"], data[\"exit\"][\"y\"])"
+                      },
+                      "citadel-frost-stencil": {
+                        "python": "data = hero.getData()\ngrid = data[\"grid\"]\nout = []\nfor c in range(len(grid[0])):\n    col = []\n    for r in range(len(grid)):\n        col.append(grid[r][c])\n    out.append(col)\nhero.say(out)\nhero.moveXY(data[\"exit\"][\"x\"], data[\"exit\"][\"y\"])"
+                      },
+                      "citadel-bell-pairs": {
+                        "python": "data = hero.getData()\npitches = data[\"pitches\"]\ncount = 0\nfor i in range(len(pitches)):\n    for j in range(i+1, len(pitches)):\n        if pitches[i] + pitches[j] == data[\"tone\"]:\n            count += 1\nhero.say(count)\nhero.moveXY(data[\"exit\"][\"x\"], data[\"exit\"][\"y\"])"
+                      },
+                      "citadel-snow-line": {
+                        "python": "data = hero.getData()\nice = data[\"ice\"]\nbraces = 0\nfor r in range(len(ice)):\n    for c in range(len(ice[r])):\n        if ice[r][c] == 1:\n            for dr, dc in [[-1,0],[1,0],[0,-1],[0,1]]:\n                nr = r + dr\n                nc = c + dc\n                if nr < 0 or nr >= len(ice) or nc < 0 or nc >= len(ice[r]) or ice[nr][nc] == 0:\n                    braces += 1\nhero.say(braces)\nhero.moveXY(data[\"exit\"][\"x\"], data[\"exit\"][\"y\"])"
+                      },
+                      "citadel-crew-seals": {
+                        "python": "data = hero.getData()\nneed = data[\"need\"]\nfor i, team in enumerate(data[\"teams\"]):\n    if team[\"climb\"] >= need[\"climb\"] and team[\"repair\"] >= need[\"repair\"]:\n        break\nhero.say(i)\npost = data[\"posts\"][i]\nhero.moveXY(post[\"x\"], post[\"y\"])\nhero.moveXY(data[\"exit\"][\"x\"], data[\"exit\"][\"y\"])"
+                      },
+                      "celestial-star-order": {
+                        "python": "data = hero.getData()\norders = data[\"orders\"]\nfor i in range(1, len(orders)):\n    item = orders[i]\n    j = i-1\n    while j >= 0 and orders[j][1] > item[1]:\n        orders[j+1] = orders[j]\n        j -= 1\n    orders[j+1] = item\nids = []\nfor item in orders:\n    ids.append(item[0])\nhero.say(ids)\nhero.moveXY(data[\"exit\"][\"x\"], data[\"exit\"][\"y\"])"
+                      },
+                      "celestial-eclipse-table": {
+                        "python": "data = hero.getData()\ndates = data[\"dates\"]\nlo = 0\nhi = len(dates)\nwhile lo < hi:\n    mid = (lo + hi) // 2\n    if dates[mid] < data[\"target\"]:\n        lo = mid + 1\n    else:\n        hi = mid\nhero.say(lo)\nhero.moveXY(data[\"exit\"][\"x\"], data[\"exit\"][\"y\"])"
+                      },
+                      "celestial-comet-chant": {
+                        "python": "data = hero.getData()\ndef energy(node):\n    if isinstance(node, int):\n        return node\n    total = 0\n    for child in node:\n        total += energy(child)\n    return total\nhero.say(energy(data[\"choir\"]))\nhero.moveXY(data[\"exit\"][\"x\"], data[\"exit\"][\"y\"])"
+                      },
+                      "celestial-orbital-dial": {
+                        "python": "data = hero.getData()\nstation = data[\"start\"]\nfor pulse in data[\"pulses\"]:\n    if pulse == \"+\":\n        station = (station + 1) % 4\n    elif pulse == \"-\":\n        station = (station - 1) % 4\n    else:\n        station = (station * 2) % 4\nhero.say(station)\npost = data[\"posts\"][station]\nhero.moveXY(post[\"x\"], post[\"y\"])\nhero.moveXY(data[\"exit\"][\"x\"], data[\"exit\"][\"y\"])"
+                      },
+                      "celestial-skybridge": {
+                        "python": "data = hero.getData()\ntiles = hero.getMap()\nstart = data[\"start\"]\ngoal = data[\"exit\"]\nqueue = [[start[\"x\"], start[\"y\"], []]]\nseen = [[start[\"x\"], start[\"y\"]]]\nhead = 0\nwhile head < len(queue):\n    x, y, path = queue[head]\n    head += 1\n    if x == goal[\"x\"] and y == goal[\"y\"]:\n        break\n    for dx, dy, direction in [[1,0,\"R\"],[-1,0,\"L\"],[0,-1,\"U\"],[0,1,\"D\"]]:\n        nx = x + dx\n        ny = y + dy\n        if ny >= 0 and ny < len(tiles) and nx >= 0 and nx < len(tiles[ny]):\n            if tiles[ny][nx] not in [\"#\", \"~\"] and [nx,ny] not in seen:\n                seen.append([nx,ny])\n                queue.append([nx,ny,path + [direction]])\nfor direction in path:\n    if direction == \"R\":\n        hero.moveRight()\n    elif direction == \"L\":\n        hero.moveLeft()\n    elif direction == \"U\":\n        hero.moveUp()\n    else:\n        hero.moveDown()"
+                      },
+                      "celestial-observing-windows": {
+                        "python": "data = hero.getData()\nwindows = data[\"windows\"]\nfor i in range(1, len(windows)):\n    item = windows[i]\n    j = i-1\n    while j >= 0 and windows[j][1] > item[1]:\n        windows[j+1] = windows[j]\n        j -= 1\n    windows[j+1] = item\ncount = 0\nlast = None\nfor start, end in windows:\n    if last == None or start >= last:\n        count += 1\n        last = end\nhero.say(count)\nhero.moveXY(data[\"exit\"][\"x\"], data[\"exit\"][\"y\"])"
+                      },
+                      "celestial-twin-catalogues": {
+                        "python": "data = hero.getData()\nout = []\nfor name in data[\"west\"]:\n    if name in data[\"east\"] and name not in out:\n        out.append(name)\nhero.say(out)\nhero.moveXY(data[\"exit\"][\"x\"], data[\"exit\"][\"y\"])"
+                      },
+                      "celestial-folded-orbits": {
+                        "python": "data = hero.getData()\ntarget = data[\"target\"]\ncounts = [0] * (target + 1)\ncounts[0] = 1\nfor weight in data[\"weights\"]:\n    for s in range(target, weight-1, -1):\n        counts[s] += counts[s-weight]\nhero.say(counts[target])\nhero.moveXY(data[\"exit\"][\"x\"], data[\"exit\"][\"y\"])"
+                      },
+                      "dominion-bellnet": {
+                        "python": "data = hero.getData()\nlinks = data[\"links\"]\nstart = data[\"start\"]\nfinish = data[\"finish\"]\nqueue = [[start,0]]\nseen = [start]\nhead = 0\nwhile head < len(queue):\n    tower, distance = queue[head]\n    head += 1\n    if tower == finish:\n        break\n    for neighbor in links[tower]:\n        if neighbor not in seen:\n            seen.append(neighbor)\n            queue.append([neighbor, distance+1])\nhero.say(distance)\nhero.moveXY(data[\"exit\"][\"x\"], data[\"exit\"][\"y\"])"
+                      },
+                      "dominion-silent-district": {
+                        "python": "data = hero.getData()\nlinks = data[\"links\"]\nseen = []\ndef dfs(tower):\n    if tower in seen or tower in data[\"sealed\"]:\n        return\n    seen.append(tower)\n    for neighbor in links[tower]:\n        dfs(neighbor)\ndfs(data[\"start\"])\nhero.say(len(seen))\nhero.moveXY(data[\"exit\"][\"x\"], data[\"exit\"][\"y\"])"
+                      },
+                      "dominion-toll-of-ages": {
+                        "python": "data = hero.getData()\ntolls = data[\"tolls\"]\ndp = [tolls[0]]\nfor i in range(1,len(tolls)):\n    best = dp[i-1]\n    if i >= 2:\n        best = min(best, dp[i-2])\n    dp.append(best+tolls[i])\nhero.say(dp[len(tolls)-1])\nhero.moveXY(data[\"exit\"][\"x\"], data[\"exit\"][\"y\"])"
+                      },
+                      "dominion-mosaic-reserve": {
+                        "python": "data = hero.getData()\npieces = data[\"pieces\"]\ncap = data[\"capacity\"]\nbest = [0] * (cap + 1)\nchoices = []\nfor c in range(cap+1):\n    choices.append([])\nfor i, piece in enumerate(pieces):\n    mass = piece[\"mass\"]\n    value = piece[\"value\"]\n    for c in range(cap, mass-1, -1):\n        score = best[c-mass] + value\n        if score > best[c]:\n            best[c] = score\n            choices[c] = choices[c-mass] + [i]\nhero.say(best[cap])\nfor i in choices[cap]:\n    piece = pieces[i]\n    hero.moveXY(piece[\"x\"],piece[\"y\"])\nhero.moveXY(data[\"exit\"][\"x\"], data[\"exit\"][\"y\"])"
+                      },
+                      "dominion-toll-network": {
+                        "python": "data = hero.getData()\nroads = data[\"roads\"]\ndist = {data[\"start\"]: 0}\nvisited = []\nwhile True:\n    best = None\n    for u in dist:\n        if u not in visited and (best == None or dist[u] < dist[best]):\n            best = u\n    if best == data[\"finish\"]:\n        break\n    visited.append(best)\n    for v, toll in roads[best]:\n        cost = dist[best] + toll\n        if v not in dist or cost < dist[v]:\n            dist[v] = cost\nhero.say(dist[data[\"finish\"]])\nhero.moveXY(data[\"exit\"][\"x\"], data[\"exit\"][\"y\"])"
+                      },
+                      "dominion-lockworks": {
+                        "python": "data = hero.getData()\nrequires = data[\"requires\"]\nopened = []\nchanged = True\nwhile changed:\n    changed = False\n    for i in range(len(requires)):\n        if i not in opened:\n            ready = True\n            for pred in requires[i]:\n                if pred not in opened:\n                    ready = False\n            if ready:\n                opened.append(i)\n                changed = True\nhero.say(len(opened))\nhero.moveXY(data[\"exit\"][\"x\"], data[\"exit\"][\"y\"])"
+                      },
+                      "dominion-river-lanterns": {
+                        "python": "data = hero.getData()\ntiles = hero.getMap()\ngoal = data[\"exit\"]\ndp = []\nfor row in tiles:\n    dp.append([0] * len(row))\ndp[1][1] = 1\nfor y in range(1,goal[\"y\"]+1):\n    for x in range(1,goal[\"x\"]+1):\n        if x == 1 and y == 1:\n            continue\n        if tiles[y][x] not in [\"#\", \"~\"]:\n            dp[y][x] = dp[y-1][x] + dp[y][x-1]\nhero.say(dp[goal[\"y\"]][goal[\"x\"]])\nhero.moveXY(goal[\"x\"],goal[\"y\"])"
+                      },
+                      "dominion-last-road": {
+                        "python": "tiles = hero.getMap()\ndata = hero.getData()\ngoal = data[\"exit\"]\nstart = {\"x\":1,\"y\":1}\nif \"start\" in data:\n    start = data[\"start\"]\nsx, sy = start[\"x\"], start[\"y\"]\ngx, gy = goal[\"x\"], goal[\"y\"]\nbest = []\nfor row in tiles:\n    best.append([99999] * len(row))\nbest[sy][sx] = 0\nh = abs(sx-gx) + abs(sy-gy)\nfrontier = [[h,h,sy,sx,0]]\nexpansions = 0\nwhile len(frontier) > 0:\n    index = 0\n    for i in range(1,len(frontier)):\n        a = frontier[i]\n        b = frontier[index]\n        if a[0] < b[0] or (a[0] == b[0] and (a[1] < b[1] or (a[1] == b[1] and (a[2] < b[2] or (a[2] == b[2] and a[3] < b[3]))))):\n            index = i\n    f,h,y,x,g = frontier.pop(index)\n    if g != best[y][x]:\n        continue\n    expansions += 1\n    if x == gx and y == gy:\n        break\n    for dx,dy in [[1,0],[-1,0],[0,1],[0,-1]]:\n        nx,ny = x+dx,y+dy\n        if ny >= 0 and ny < len(tiles) and nx >= 0 and nx < len(tiles[ny]):\n            if tiles[ny][nx] not in [\"#\",\"~\"] and g+1 < best[ny][nx]:\n                best[ny][nx] = g+1\n                nh = abs(nx-gx)+abs(ny-gy)\n                frontier.append([g+1+nh,nh,ny,nx,g+1])\nhero.say([g,expansions])\nhero.moveXY(gx,gy)"
+                      },
+                      "tidelight-wreck-lights": {
+                        "python": "items = hero.findItems()\nfor item in items:\n    if item.type == \"shard\":\n        hero.moveXY(item.x,item.y)\ndata = hero.getData()\nhero.moveXY(data[\"exit\"][\"x\"], data[\"exit\"][\"y\"])"
+                      },
+                      "tidelight-semaphore": {
+                        "python": "chart = hero.getData()\nindex = chart[\"startIndex\"]\nfor direction, flashes in chart[\"signals\"]:\n    if direction in [\"R\",\"right\",\"Right\",\"r\"]:\n        index += flashes\n    else:\n        index -= flashes\nindex %= len(chart[\"berths\"])\nhero.say(index)\nberth = chart[\"berths\"][index]\nhero.moveXY(berth[\"x\"], berth[\"y\"])\nhero.moveXY(chart[\"exit\"][\"x\"], chart[\"exit\"][\"y\"])"
+                      },
+                      "tidelight-sounding-window": {
+                        "python": "chart = hero.getData()\ndepths = chart[\"depths\"]\ndraft = chart[\"draft\"]\nfor i in range(len(depths)-2):\n    if depths[i] >= draft and depths[i+1] >= draft and depths[i+2] >= draft:\n        break\nhero.say(i)\nhero.moveXY(chart[\"exit\"][\"x\"],chart[\"exit\"][\"y\"])"
+                      },
+                      "tidelight-ballast-pair": {
+                        "python": "d = hero.getData()\nweights = d[\"weights\"]\npair = []\nfor i in range(len(weights)):\n    for j in range(i+1,len(weights)):\n        if weights[i]+weights[j] == d[\"target\"]:\n            pair = [i,j]\n            break\n    if pair:\n        break\nhero.say(pair)\nfor index in pair:\n    berth = d[\"berths\"][index]\n    hero.moveXY(berth[\"x\"],berth[\"y\"])\nhero.moveXY(d[\"exit\"][\"x\"],d[\"exit\"][\"y\"])"
+                      },
+                      "tidelight-storm-chart": {
+                        "python": "chart = hero.getData()\nwaves = chart[\"waves\"]\ndp = [999999, waves[0][1], 999999]\nfor col in range(1,len(waves)):\n    nxt = []\n    for lane in range(3):\n        best = 999999\n        for prev in range(3):\n            if abs(prev-lane) <= 1:\n                best = min(best,max(dp[prev],waves[col][lane]))\n        nxt.append(best)\n    dp = nxt\nhero.say(dp[1])\nhero.moveXY(chart[\"exit\"][\"x\"],chart[\"exit\"][\"y\"])"
+                      },
+                      "frontier-moth-watch-field-03": {
+                        "python": "dispatch = hero.getData()[\"dispatch\"]\nreadings = dispatch[\"readings\"]\nthreshold = dispatch[\"threshold\"]\nvalue = -1\nfor i,x in enumerate(readings):\n    if x > threshold:\n        value = i\n        break\nhero.say({\"dispatch\": value})\nmoth = hero.findNearestEnemy()\nwhile moth:\n    hero.attack(moth)\n    moth = hero.findNearestEnemy()\ndata = hero.getData()\nhero.moveXY(data[\"exit\"][\"x\"], data[\"exit\"][\"y\"])"
+                      },
+                      "frontier-moth-watch-field-06": {
+                        "python": "dispatch = hero.getData()[\"dispatch\"]\nreadings = dispatch[\"readings\"]\nthreshold = dispatch[\"threshold\"]\nvalue = 0\nfor x in readings:\n    value += max(0,x-threshold)\nhero.say({\"dispatch\": value})\nmoth = hero.findNearestEnemy()\nwhile moth:\n    hero.attack(moth)\n    moth = hero.findNearestEnemy()\ndata = hero.getData()\nhero.moveXY(data[\"exit\"][\"x\"], data[\"exit\"][\"y\"])"
+                      },
+                      "frontier-moth-watch-field-09": {
+                        "python": "dispatch = hero.getData()[\"dispatch\"]\nreadings = dispatch[\"readings\"]\nthreshold = dispatch[\"threshold\"]\nvalue = 0\nfor i,x in enumerate(readings):\n    value += (i+1)*x\nhero.say({\"dispatch\": value})\nmoth = hero.findNearestEnemy()\nwhile moth:\n    hero.attack(moth)\n    moth = hero.findNearestEnemy()\ndata = hero.getData()\nhero.moveXY(data[\"exit\"][\"x\"], data[\"exit\"][\"y\"])"
+                      },
+                      "frontier-moth-watch-field-14": {
+                        "python": "dispatch = hero.getData()[\"dispatch\"]\nreadings = dispatch[\"readings\"]\nthreshold = dispatch[\"threshold\"]\nvalue = 0\nfor i,x in enumerate(readings):\n    if i % 2 == 0:\n        value += x\n    else:\n        value -= x\nhero.say({\"dispatch\": value})\nmoth = hero.findNearestEnemy()\nwhile moth:\n    hero.attack(moth)\n    moth = hero.findNearestEnemy()\ndata = hero.getData()\nhero.moveXY(data[\"exit\"][\"x\"], data[\"exit\"][\"y\"])"
+                      },
+                      "frontier-weather-vane-field-03": {
+                        "python": "dispatch = hero.getData()[\"dispatch\"]\nreadings = dispatch[\"readings\"]\nthreshold = dispatch[\"threshold\"]\nvalue = -1\nfor i,x in enumerate(readings):\n    if x > threshold:\n        value = i\n        break\nhero.say({\"dispatch\": value})\ndata = hero.getData()\nif data[\"flood\"]:\n    index = 2\nelif data[\"wind\"]:\n    index = 1\nelse:\n    index = 0\nhero.say(index)\npost = data[\"posts\"][index]\nhero.moveXY(post[\"x\"], post[\"y\"])\nhero.moveXY(data[\"exit\"][\"x\"], data[\"exit\"][\"y\"])"
+                      },
+                      "frontier-first-harvest-field-03": {
+                        "python": "dispatch = hero.getData()[\"dispatch\"]\nreadings = dispatch[\"readings\"]\nthreshold = dispatch[\"threshold\"]\nvalue = -1\nfor i,x in enumerate(readings):\n    if x > threshold:\n        value = i\n        break\nhero.say({\"dispatch\": value})\ndata = hero.getData()\ntotal = 0\nfor day, harvest in enumerate(data[\"harvests\"], 1):\n    total += harvest\n    if total >= data[\"quota\"]:\n        break\nhero.say(day)\nhero.moveXY(data[\"exit\"][\"x\"], data[\"exit\"][\"y\"])"
+                      },
+                      "frontier-first-harvest-field-07": {
+                        "python": "dispatch = hero.getData()[\"dispatch\"]\nreadings = dispatch[\"readings\"]\nthreshold = dispatch[\"threshold\"]\nvalue = 0\nif readings:\n    value = 1\n    for i in range(1,len(readings)):\n        if readings[i] <= readings[i-1]:\n            break\n        value += 1\nhero.say({\"dispatch\": value})\ndata = hero.getData()\ntotal = 0\nfor day, harvest in enumerate(data[\"harvests\"], 1):\n    total += harvest\n    if total >= data[\"quota\"]:\n        break\nhero.say(day)\nhero.moveXY(data[\"exit\"][\"x\"], data[\"exit\"][\"y\"])"
+                      },
+                      "frontier-first-harvest-field-12": {
+                        "python": "dispatch = hero.getData()[\"dispatch\"]\nreadings = dispatch[\"readings\"]\nthreshold = dispatch[\"threshold\"]\nvalue = 0\nfor i in range(1,len(readings)-1):\n    if readings[i] > readings[i-1] and readings[i] > readings[i+1]:\n        value += 1\nhero.say({\"dispatch\": value})\ndata = hero.getData()\ntotal = 0\nfor day, harvest in enumerate(data[\"harvests\"], 1):\n    total += harvest\n    if total >= data[\"quota\"]:\n        break\nhero.say(day)\nhero.moveXY(data[\"exit\"][\"x\"], data[\"exit\"][\"y\"])"
+                      },
+                      "frontier-reed-courier-field-01": {
+                        "python": "dispatch = hero.getData()[\"dispatch\"]\nreadings = dispatch[\"readings\"]\nthreshold = dispatch[\"threshold\"]\nvalue = 0\nfor x in readings:\n    if x >= threshold:\n        value += 1\nhero.say({\"dispatch\": value})\ncourier = hero.findFriends()[0]\narch = hero.getData()[\"exit\"]\nhero.command(courier, \"move\", arch)\nhero.wait(30)"
+                      },
+                      "frontier-reed-courier-field-06": {
+                        "python": "dispatch = hero.getData()[\"dispatch\"]\nreadings = dispatch[\"readings\"]\nthreshold = dispatch[\"threshold\"]\nvalue = 0\nfor x in readings:\n    value += max(0,x-threshold)\nhero.say({\"dispatch\": value})\ncourier = hero.findFriends()[0]\narch = hero.getData()[\"exit\"]\nhero.command(courier, \"move\", arch)\nhero.wait(30)"
+                      },
+                      "frontier-reed-courier-field-10": {
+                        "python": "dispatch = hero.getData()[\"dispatch\"]\nreadings = dispatch[\"readings\"]\nthreshold = dispatch[\"threshold\"]\nseen = []\nfor x in readings:\n    if x not in seen:\n        seen.append(x)\nvalue = len(seen)\nhero.say({\"dispatch\": value})\ncourier = hero.findFriends()[0]\narch = hero.getData()[\"exit\"]\nhero.command(courier, \"move\", arch)\nhero.wait(30)"
+                      },
+                      "frontier-ferry-load-field-02": {
+                        "python": "dispatch = hero.getData()[\"dispatch\"]\nreadings = dispatch[\"readings\"]\nthreshold = dispatch[\"threshold\"]\nvalue = 0\nfor x in readings:\n    value += x - threshold\nhero.say({\"dispatch\": value})\ndata = hero.getData()\ntotal = 0\ncount = 0\nfor pack in data[\"packs\"]:\n    if total + pack > data[\"limit\"]:\n        break\n    total += pack\n    count += 1\nhero.say(count)\nhero.moveXY(data[\"exit\"][\"x\"], data[\"exit\"][\"y\"])"
+                      },
+                      "frontier-ferry-load-field-06": {
+                        "python": "dispatch = hero.getData()[\"dispatch\"]\nreadings = dispatch[\"readings\"]\nthreshold = dispatch[\"threshold\"]\nvalue = 0\nfor x in readings:\n    value += max(0,x-threshold)\nhero.say({\"dispatch\": value})\ndata = hero.getData()\ntotal = 0\ncount = 0\nfor pack in data[\"packs\"]:\n    if total + pack > data[\"limit\"]:\n        break\n    total += pack\n    count += 1\nhero.say(count)\nhero.moveXY(data[\"exit\"][\"x\"], data[\"exit\"][\"y\"])"
+                      },
+                      "frontier-ferry-load-field-09": {
+                        "python": "dispatch = hero.getData()[\"dispatch\"]\nreadings = dispatch[\"readings\"]\nthreshold = dispatch[\"threshold\"]\nvalue = 0\nfor i,x in enumerate(readings):\n    value += (i+1)*x\nhero.say({\"dispatch\": value})\ndata = hero.getData()\ntotal = 0\ncount = 0\nfor pack in data[\"packs\"]:\n    if total + pack > data[\"limit\"]:\n        break\n    total += pack\n    count += 1\nhero.say(count)\nhero.moveXY(data[\"exit\"][\"x\"], data[\"exit\"][\"y\"])"
+                      },
+                      "frontier-ferry-load-field-12": {
+                        "python": "dispatch = hero.getData()[\"dispatch\"]\nreadings = dispatch[\"readings\"]\nthreshold = dispatch[\"threshold\"]\nvalue = 0\nfor i in range(1,len(readings)-1):\n    if readings[i] > readings[i-1] and readings[i] > readings[i+1]:\n        value += 1\nhero.say({\"dispatch\": value})\ndata = hero.getData()\ntotal = 0\ncount = 0\nfor pack in data[\"packs\"]:\n    if total + pack > data[\"limit\"]:\n        break\n    total += pack\n    count += 1\nhero.say(count)\nhero.moveXY(data[\"exit\"][\"x\"], data[\"exit\"][\"y\"])"
+                      },
+                      "frontier-lantern-drill-field-02": {
+                        "python": "dispatch = hero.getData()[\"dispatch\"]\nreadings = dispatch[\"readings\"]\nthreshold = dispatch[\"threshold\"]\nvalue = 0\nfor x in readings:\n    value += x - threshold\nhero.say({\"dispatch\": value})\nruns = hero.getData()[\"runs\"]\nfor direction, length in runs:\n    for i in range(length):\n        if direction == \"N\":\n            hero.moveUp()\n        elif direction == \"E\":\n            hero.moveRight()\n        elif direction == \"S\":\n            hero.moveDown()\n        else:\n            hero.moveLeft()"
+                      },
+                      "frontier-lantern-drill-field-06": {
+                        "python": "dispatch = hero.getData()[\"dispatch\"]\nreadings = dispatch[\"readings\"]\nthreshold = dispatch[\"threshold\"]\nvalue = 0\nfor x in readings:\n    value += max(0,x-threshold)\nhero.say({\"dispatch\": value})\nruns = hero.getData()[\"runs\"]\nfor direction, length in runs:\n    for i in range(length):\n        if direction == \"N\":\n            hero.moveUp()\n        elif direction == \"E\":\n            hero.moveRight()\n        elif direction == \"S\":\n            hero.moveDown()\n        else:\n            hero.moveLeft()"
+                      },
+                      "frontier-lantern-drill-field-09": {
+                        "python": "dispatch = hero.getData()[\"dispatch\"]\nreadings = dispatch[\"readings\"]\nthreshold = dispatch[\"threshold\"]\nvalue = 0\nfor i,x in enumerate(readings):\n    value += (i+1)*x\nhero.say({\"dispatch\": value})\nruns = hero.getData()[\"runs\"]\nfor direction, length in runs:\n    for i in range(length):\n        if direction == \"N\":\n            hero.moveUp()\n        elif direction == \"E\":\n            hero.moveRight()\n        elif direction == \"S\":\n            hero.moveDown()\n        else:\n            hero.moveLeft()"
+                      },
+                      "frontier-lantern-drill-field-13": {
+                        "python": "dispatch = hero.getData()[\"dispatch\"]\nreadings = dispatch[\"readings\"]\nthreshold = dispatch[\"threshold\"]\nvalue = 0\nfor i in range(1,len(readings)):\n    if (readings[i] < threshold) != (readings[i-1] < threshold):\n        value += 1\nhero.say({\"dispatch\": value})\nruns = hero.getData()[\"runs\"]\nfor direction, length in runs:\n    for i in range(length):\n        if direction == \"N\":\n            hero.moveUp()\n        elif direction == \"E\":\n            hero.moveRight()\n        elif direction == \"S\":\n            hero.moveDown()\n        else:\n            hero.moveLeft()"
+                      },
+                      "frontier-last-watch-field-04": {
+                        "python": "dispatch = hero.getData()[\"dispatch\"]\nreadings = dispatch[\"readings\"]\nthreshold = dispatch[\"threshold\"]\nvalue = -1\nfor i,x in enumerate(readings):\n    if x < threshold:\n        value = i\nhero.say({\"dispatch\": value})\nwatch = hero.getData()[\"watch\"]\nwhile hero.getTick() < watch:\n    enemy = hero.findNearestEnemy()\n    if enemy:\n        hero.attack(enemy)\n    else:\n        hero.wait(1)"
+                      },
+                      "frontier-last-watch-field-08": {
+                        "python": "dispatch = hero.getData()[\"dispatch\"]\nreadings = dispatch[\"readings\"]\nthreshold = dispatch[\"threshold\"]\nvalue = 0\nfor i in range(1,len(readings)):\n    if readings[i] < readings[i-1]:\n        value += 1\nhero.say({\"dispatch\": value})\nwatch = hero.getData()[\"watch\"]\nwhile hero.getTick() < watch:\n    enemy = hero.findNearestEnemy()\n    if enemy:\n        hero.attack(enemy)\n    else:\n        hero.wait(1)"
+                      },
+                      "frontier-last-watch-field-10": {
+                        "python": "dispatch = hero.getData()[\"dispatch\"]\nreadings = dispatch[\"readings\"]\nthreshold = dispatch[\"threshold\"]\nseen = []\nfor x in readings:\n    if x not in seen:\n        seen.append(x)\nvalue = len(seen)\nhero.say({\"dispatch\": value})\nwatch = hero.getData()[\"watch\"]\nwhile hero.getTick() < watch:\n    enemy = hero.findNearestEnemy()\n    if enemy:\n        hero.attack(enemy)\n    else:\n        hero.wait(1)"
+                      },
+                      "frontier-last-watch-field-14": {
+                        "python": "dispatch = hero.getData()[\"dispatch\"]\nreadings = dispatch[\"readings\"]\nthreshold = dispatch[\"threshold\"]\nvalue = 0\nfor i,x in enumerate(readings):\n    if i % 2 == 0:\n        value += x\n    else:\n        value -= x\nhero.say({\"dispatch\": value})\nwatch = hero.getData()[\"watch\"]\nwhile hero.getTick() < watch:\n    enemy = hero.findNearestEnemy()\n    if enemy:\n        hero.attack(enemy)\n    else:\n        hero.wait(1)"
+                      },
+                      "desert-brass-procession-field-05": {
+                        "python": "dispatch = hero.getData()[\"dispatch\"]\nreadings = dispatch[\"readings\"]\nthreshold = dispatch[\"threshold\"]\nvalue = 0\nstreak = 0\nfor x in readings:\n    if x >= threshold:\n        streak += 1\n        value = max(value,streak)\n    else:\n        streak = 0\nhero.say({\"dispatch\": value})\ndata = hero.getData()\nfor post in data[\"posts\"]:\n    hero.moveXY(post[\"x\"], post[\"y\"])\nhero.moveXY(data[\"exit\"][\"x\"], data[\"exit\"][\"y\"])"
+                      },
+                      "desert-brass-procession-field-08": {
+                        "python": "dispatch = hero.getData()[\"dispatch\"]\nreadings = dispatch[\"readings\"]\nthreshold = dispatch[\"threshold\"]\nvalue = 0\nfor i in range(1,len(readings)):\n    if readings[i] < readings[i-1]:\n        value += 1\nhero.say({\"dispatch\": value})\ndata = hero.getData()\nfor post in data[\"posts\"]:\n    hero.moveXY(post[\"x\"], post[\"y\"])\nhero.moveXY(data[\"exit\"][\"x\"], data[\"exit\"][\"y\"])"
+                      },
+                      "desert-brass-procession-field-12": {
+                        "python": "dispatch = hero.getData()[\"dispatch\"]\nreadings = dispatch[\"readings\"]\nthreshold = dispatch[\"threshold\"]\nvalue = 0\nfor i in range(1,len(readings)-1):\n    if readings[i] > readings[i-1] and readings[i] > readings[i+1]:\n        value += 1\nhero.say({\"dispatch\": value})\ndata = hero.getData()\nfor post in data[\"posts\"]:\n    hero.moveXY(post[\"x\"], post[\"y\"])\nhero.moveXY(data[\"exit\"][\"x\"], data[\"exit\"][\"y\"])"
+                      },
+                      "desert-foundry-toll-field-02": {
+                        "python": "dispatch = hero.getData()[\"dispatch\"]\nreadings = dispatch[\"readings\"]\nthreshold = dispatch[\"threshold\"]\nvalue = 0\nfor x in readings:\n    value += x - threshold\nhero.say({\"dispatch\": value})\ndata = hero.getData()\ntotal = 0\nfor i in range(len(data[\"weights\"])):\n    total += data[\"weights\"][i] * data[\"rates\"][i]\nhero.say(total)\nhero.moveXY(data[\"exit\"][\"x\"], data[\"exit\"][\"y\"])"
+                      },
+                      "desert-foundry-toll-field-05": {
+                        "python": "dispatch = hero.getData()[\"dispatch\"]\nreadings = dispatch[\"readings\"]\nthreshold = dispatch[\"threshold\"]\nvalue = 0\nstreak = 0\nfor x in readings:\n    if x >= threshold:\n        streak += 1\n        value = max(value,streak)\n    else:\n        streak = 0\nhero.say({\"dispatch\": value})\ndata = hero.getData()\ntotal = 0\nfor i in range(len(data[\"weights\"])):\n    total += data[\"weights\"][i] * data[\"rates\"][i]\nhero.say(total)\nhero.moveXY(data[\"exit\"][\"x\"], data[\"exit\"][\"y\"])"
+                      },
+                      "desert-foundry-toll-field-09": {
+                        "python": "dispatch = hero.getData()[\"dispatch\"]\nreadings = dispatch[\"readings\"]\nthreshold = dispatch[\"threshold\"]\nvalue = 0\nfor i,x in enumerate(readings):\n    value += (i+1)*x\nhero.say({\"dispatch\": value})\ndata = hero.getData()\ntotal = 0\nfor i in range(len(data[\"weights\"])):\n    total += data[\"weights\"][i] * data[\"rates\"][i]\nhero.say(total)\nhero.moveXY(data[\"exit\"][\"x\"], data[\"exit\"][\"y\"])"
+                      },
+                      "desert-vesper-wells-field-01": {
+                        "python": "dispatch = hero.getData()[\"dispatch\"]\nreadings = dispatch[\"readings\"]\nthreshold = dispatch[\"threshold\"]\nvalue = 0\nfor x in readings:\n    if x >= threshold:\n        value += 1\nhero.say({\"dispatch\": value})\ndata = hero.getData()\nindex = 0\nfor i in range(len(data[\"wells\"])):\n    if sum(data[\"wells\"][i]) < sum(data[\"wells\"][index]):\n        index = i\nhero.say(index)\npost = data[\"posts\"][index]\nhero.moveXY(post[\"x\"], post[\"y\"])\nhero.moveXY(data[\"exit\"][\"x\"], data[\"exit\"][\"y\"])"
+                      },
+                      "desert-vesper-wells-field-06": {
+                        "python": "dispatch = hero.getData()[\"dispatch\"]\nreadings = dispatch[\"readings\"]\nthreshold = dispatch[\"threshold\"]\nvalue = 0\nfor x in readings:\n    value += max(0,x-threshold)\nhero.say({\"dispatch\": value})\ndata = hero.getData()\nindex = 0\nfor i in range(len(data[\"wells\"])):\n    if sum(data[\"wells\"][i]) < sum(data[\"wells\"][index]):\n        index = i\nhero.say(index)\npost = data[\"posts\"][index]\nhero.moveXY(post[\"x\"], post[\"y\"])\nhero.moveXY(data[\"exit\"][\"x\"], data[\"exit\"][\"y\"])"
+                      },
+                      "desert-vesper-wells-field-08": {
+                        "python": "dispatch = hero.getData()[\"dispatch\"]\nreadings = dispatch[\"readings\"]\nthreshold = dispatch[\"threshold\"]\nvalue = 0\nfor i in range(1,len(readings)):\n    if readings[i] < readings[i-1]:\n        value += 1\nhero.say({\"dispatch\": value})\ndata = hero.getData()\nindex = 0\nfor i in range(len(data[\"wells\"])):\n    if sum(data[\"wells\"][i]) < sum(data[\"wells\"][index]):\n        index = i\nhero.say(index)\npost = data[\"posts\"][index]\nhero.moveXY(post[\"x\"], post[\"y\"])\nhero.moveXY(data[\"exit\"][\"x\"], data[\"exit\"][\"y\"])"
+                      },
+                      "desert-vesper-wells-field-13": {
+                        "python": "dispatch = hero.getData()[\"dispatch\"]\nreadings = dispatch[\"readings\"]\nthreshold = dispatch[\"threshold\"]\nvalue = 0\nfor i in range(1,len(readings)):\n    if (readings[i] < threshold) != (readings[i-1] < threshold):\n        value += 1\nhero.say({\"dispatch\": value})\ndata = hero.getData()\nindex = 0\nfor i in range(len(data[\"wells\"])):\n    if sum(data[\"wells\"][i]) < sum(data[\"wells\"][index]):\n        index = i\nhero.say(index)\npost = data[\"posts\"][index]\nhero.moveXY(post[\"x\"], post[\"y\"])\nhero.moveXY(data[\"exit\"][\"x\"], data[\"exit\"][\"y\"])"
+                      },
+                      "desert-canvas-cut-field-03": {
+                        "python": "dispatch = hero.getData()[\"dispatch\"]\nreadings = dispatch[\"readings\"]\nthreshold = dispatch[\"threshold\"]\nvalue = -1\nfor i,x in enumerate(readings):\n    if x > threshold:\n        value = i\n        break\nhero.say({\"dispatch\": value})\ndata = hero.getData()\ndef rolls(length, width):\n    return (length + width - 1) // width\ntotal = 0\nfor length in data[\"lengths\"]:\n    total += rolls(length, data[\"width\"])\nhero.say(total)\nhero.moveXY(data[\"exit\"][\"x\"], data[\"exit\"][\"y\"])"
+                      },
+                      "desert-canvas-cut-field-07": {
+                        "python": "dispatch = hero.getData()[\"dispatch\"]\nreadings = dispatch[\"readings\"]\nthreshold = dispatch[\"threshold\"]\nvalue = 0\nif readings:\n    value = 1\n    for i in range(1,len(readings)):\n        if readings[i] <= readings[i-1]:\n            break\n        value += 1\nhero.say({\"dispatch\": value})\ndata = hero.getData()\ndef rolls(length, width):\n    return (length + width - 1) // width\ntotal = 0\nfor length in data[\"lengths\"]:\n    total += rolls(length, data[\"width\"])\nhero.say(total)\nhero.moveXY(data[\"exit\"][\"x\"], data[\"exit\"][\"y\"])"
+                      },
+                      "desert-canvas-cut-field-11": {
+                        "python": "dispatch = hero.getData()[\"dispatch\"]\nreadings = dispatch[\"readings\"]\nthreshold = dispatch[\"threshold\"]\nvalue = 0\nfor i in range(1,len(readings)):\n    if abs(readings[i]-threshold) < abs(readings[value]-threshold):\n        value = i\nhero.say({\"dispatch\": value})\ndata = hero.getData()\ndef rolls(length, width):\n    return (length + width - 1) // width\ntotal = 0\nfor length in data[\"lengths\"]:\n    total += rolls(length, data[\"width\"])\nhero.say(total)\nhero.moveXY(data[\"exit\"][\"x\"], data[\"exit\"][\"y\"])"
+                      },
+                      "desert-seal-reader-field-01": {
+                        "python": "dispatch = hero.getData()[\"dispatch\"]\nreadings = dispatch[\"readings\"]\nthreshold = dispatch[\"threshold\"]\nvalue = 0\nfor x in readings:\n    if x >= threshold:\n        value += 1\nhero.say({\"dispatch\": value})\ndata = hero.getData()\nmark = 0\nfor digit in data[\"marks\"]:\n    mark = (mark * 7 + digit) % 97\nhero.say(mark)\nhero.moveXY(data[\"exit\"][\"x\"], data[\"exit\"][\"y\"])"
+                      },
+                      "desert-seal-reader-field-04": {
+                        "python": "dispatch = hero.getData()[\"dispatch\"]\nreadings = dispatch[\"readings\"]\nthreshold = dispatch[\"threshold\"]\nvalue = -1\nfor i,x in enumerate(readings):\n    if x < threshold:\n        value = i\nhero.say({\"dispatch\": value})\ndata = hero.getData()\nmark = 0\nfor digit in data[\"marks\"]:\n    mark = (mark * 7 + digit) % 97\nhero.say(mark)\nhero.moveXY(data[\"exit\"][\"x\"], data[\"exit\"][\"y\"])"
+                      },
+                      "desert-seal-reader-field-09": {
+                        "python": "dispatch = hero.getData()[\"dispatch\"]\nreadings = dispatch[\"readings\"]\nthreshold = dispatch[\"threshold\"]\nvalue = 0\nfor i,x in enumerate(readings):\n    value += (i+1)*x\nhero.say({\"dispatch\": value})\ndata = hero.getData()\nmark = 0\nfor digit in data[\"marks\"]:\n    mark = (mark * 7 + digit) % 97\nhero.say(mark)\nhero.moveXY(data[\"exit\"][\"x\"], data[\"exit\"][\"y\"])"
+                      },
+                      "desert-seal-reader-field-13": {
+                        "python": "dispatch = hero.getData()[\"dispatch\"]\nreadings = dispatch[\"readings\"]\nthreshold = dispatch[\"threshold\"]\nvalue = 0\nfor i in range(1,len(readings)):\n    if (readings[i] < threshold) != (readings[i-1] < threshold):\n        value += 1\nhero.say({\"dispatch\": value})\ndata = hero.getData()\nmark = 0\nfor digit in data[\"marks\"]:\n    mark = (mark * 7 + digit) % 97\nhero.say(mark)\nhero.moveXY(data[\"exit\"][\"x\"], data[\"exit\"][\"y\"])"
+                      },
+                      "desert-glass-sentinels-field-02": {
+                        "python": "dispatch = hero.getData()[\"dispatch\"]\nreadings = dispatch[\"readings\"]\nthreshold = dispatch[\"threshold\"]\nvalue = 0\nfor x in readings:\n    value += x - threshold\nhero.say({\"dispatch\": value})\nguards = hero.findEnemies()\nweakest = guards[0]\nfor guard in guards:\n    if guard.health < weakest.health:\n        weakest = guard\nhero.say(weakest.id)\nhero.moveXY(weakest.x, weakest.y)\nwhile True:\n    target = None\n    for guard in hero.findEnemies():\n        if guard.id == weakest.id:\n            target = guard\n    if not target:\n        break\n    hero.attack(target)\ndata = hero.getData()\nhero.moveXY(data[\"exit\"][\"x\"], data[\"exit\"][\"y\"])"
+                      },
+                      "desert-glass-sentinels-field-06": {
+                        "python": "dispatch = hero.getData()[\"dispatch\"]\nreadings = dispatch[\"readings\"]\nthreshold = dispatch[\"threshold\"]\nvalue = 0\nfor x in readings:\n    value += max(0,x-threshold)\nhero.say({\"dispatch\": value})\nguards = hero.findEnemies()\nweakest = guards[0]\nfor guard in guards:\n    if guard.health < weakest.health:\n        weakest = guard\nhero.say(weakest.id)\nhero.moveXY(weakest.x, weakest.y)\nwhile True:\n    target = None\n    for guard in hero.findEnemies():\n        if guard.id == weakest.id:\n            target = guard\n    if not target:\n        break\n    hero.attack(target)\ndata = hero.getData()\nhero.moveXY(data[\"exit\"][\"x\"], data[\"exit\"][\"y\"])"
+                      },
+                      "desert-glass-sentinels-field-09": {
+                        "python": "dispatch = hero.getData()[\"dispatch\"]\nreadings = dispatch[\"readings\"]\nthreshold = dispatch[\"threshold\"]\nvalue = 0\nfor i,x in enumerate(readings):\n    value += (i+1)*x\nhero.say({\"dispatch\": value})\nguards = hero.findEnemies()\nweakest = guards[0]\nfor guard in guards:\n    if guard.health < weakest.health:\n        weakest = guard\nhero.say(weakest.id)\nhero.moveXY(weakest.x, weakest.y)\nwhile True:\n    target = None\n    for guard in hero.findEnemies():\n        if guard.id == weakest.id:\n            target = guard\n    if not target:\n        break\n    hero.attack(target)\ndata = hero.getData()\nhero.moveXY(data[\"exit\"][\"x\"], data[\"exit\"][\"y\"])"
+                      },
+                      "desert-glass-sentinels-field-13": {
+                        "python": "dispatch = hero.getData()[\"dispatch\"]\nreadings = dispatch[\"readings\"]\nthreshold = dispatch[\"threshold\"]\nvalue = 0\nfor i in range(1,len(readings)):\n    if (readings[i] < threshold) != (readings[i-1] < threshold):\n        value += 1\nhero.say({\"dispatch\": value})\nguards = hero.findEnemies()\nweakest = guards[0]\nfor guard in guards:\n    if guard.health < weakest.health:\n        weakest = guard\nhero.say(weakest.id)\nhero.moveXY(weakest.x, weakest.y)\nwhile True:\n    target = None\n    for guard in hero.findEnemies():\n        if guard.id == weakest.id:\n            target = guard\n    if not target:\n        break\n    hero.attack(target)\ndata = hero.getData()\nhero.moveXY(data[\"exit\"][\"x\"], data[\"exit\"][\"y\"])"
+                      },
+                      "desert-cistern-ridge-field-03": {
+                        "python": "dispatch = hero.getData()[\"dispatch\"]\nreadings = dispatch[\"readings\"]\nthreshold = dispatch[\"threshold\"]\nvalue = -1\nfor i,x in enumerate(readings):\n    if x > threshold:\n        value = i\n        break\nhero.say({\"dispatch\": value})\ndata = hero.getData()\nheights = data[\"heights\"]\ntotal = 0\nfor i in range(1, len(heights)):\n    total += max(0, heights[i] - heights[i-1])\nhero.say(total)\nhero.moveXY(data[\"exit\"][\"x\"], data[\"exit\"][\"y\"])"
+                      },
+                      "desert-cistern-ridge-field-06": {
+                        "python": "dispatch = hero.getData()[\"dispatch\"]\nreadings = dispatch[\"readings\"]\nthreshold = dispatch[\"threshold\"]\nvalue = 0\nfor x in readings:\n    value += max(0,x-threshold)\nhero.say({\"dispatch\": value})\ndata = hero.getData()\nheights = data[\"heights\"]\ntotal = 0\nfor i in range(1, len(heights)):\n    total += max(0, heights[i] - heights[i-1])\nhero.say(total)\nhero.moveXY(data[\"exit\"][\"x\"], data[\"exit\"][\"y\"])"
+                      },
+                      "desert-cistern-ridge-field-10": {
+                        "python": "dispatch = hero.getData()[\"dispatch\"]\nreadings = dispatch[\"readings\"]\nthreshold = dispatch[\"threshold\"]\nseen = []\nfor x in readings:\n    if x not in seen:\n        seen.append(x)\nvalue = len(seen)\nhero.say({\"dispatch\": value})\ndata = hero.getData()\nheights = data[\"heights\"]\ntotal = 0\nfor i in range(1, len(heights)):\n    total += max(0, heights[i] - heights[i-1])\nhero.say(total)\nhero.moveXY(data[\"exit\"][\"x\"], data[\"exit\"][\"y\"])"
+                      },
+                      "desert-trade-winds-field-01": {
+                        "python": "dispatch = hero.getData()[\"dispatch\"]\nreadings = dispatch[\"readings\"]\nthreshold = dispatch[\"threshold\"]\nvalue = 0\nfor x in readings:\n    if x >= threshold:\n        value += 1\nhero.say({\"dispatch\": value})\ndata = hero.getData()\ndef price(contract):\n    units, unitPrice, fragile = contract\n    return units * unitPrice + (3 if fragile else 0) + 2\ntotal = 0\nfor contract in data[\"contracts\"]:\n    total += price(contract)\nhero.say(total)\nhero.moveXY(data[\"exit\"][\"x\"], data[\"exit\"][\"y\"])"
+                      },
+                      "desert-trade-winds-field-05": {
+                        "python": "dispatch = hero.getData()[\"dispatch\"]\nreadings = dispatch[\"readings\"]\nthreshold = dispatch[\"threshold\"]\nvalue = 0\nstreak = 0\nfor x in readings:\n    if x >= threshold:\n        streak += 1\n        value = max(value,streak)\n    else:\n        streak = 0\nhero.say({\"dispatch\": value})\ndata = hero.getData()\ndef price(contract):\n    units, unitPrice, fragile = contract\n    return units * unitPrice + (3 if fragile else 0) + 2\ntotal = 0\nfor contract in data[\"contracts\"]:\n    total += price(contract)\nhero.say(total)\nhero.moveXY(data[\"exit\"][\"x\"], data[\"exit\"][\"y\"])"
+                      },
+                      "desert-trade-winds-field-08": {
+                        "python": "dispatch = hero.getData()[\"dispatch\"]\nreadings = dispatch[\"readings\"]\nthreshold = dispatch[\"threshold\"]\nvalue = 0\nfor i in range(1,len(readings)):\n    if readings[i] < readings[i-1]:\n        value += 1\nhero.say({\"dispatch\": value})\ndata = hero.getData()\ndef price(contract):\n    units, unitPrice, fragile = contract\n    return units * unitPrice + (3 if fragile else 0) + 2\ntotal = 0\nfor contract in data[\"contracts\"]:\n    total += price(contract)\nhero.say(total)\nhero.moveXY(data[\"exit\"][\"x\"], data[\"exit\"][\"y\"])"
+                      },
+                      "desert-trade-winds-field-12": {
+                        "python": "dispatch = hero.getData()[\"dispatch\"]\nreadings = dispatch[\"readings\"]\nthreshold = dispatch[\"threshold\"]\nvalue = 0\nfor i in range(1,len(readings)-1):\n    if readings[i] > readings[i-1] and readings[i] > readings[i+1]:\n        value += 1\nhero.say({\"dispatch\": value})\ndata = hero.getData()\ndef price(contract):\n    units, unitPrice, fragile = contract\n    return units * unitPrice + (3 if fragile else 0) + 2\ntotal = 0\nfor contract in data[\"contracts\"]:\n    total += price(contract)\nhero.say(total)\nhero.moveXY(data[\"exit\"][\"x\"], data[\"exit\"][\"y\"])"
+                      },
+                      "citadel-house-register-field-02": {
+                        "python": "dispatch = hero.getData()[\"dispatch\"]\nreadings = dispatch[\"readings\"]\nthreshold = dispatch[\"threshold\"]\nvalue = 0\nfor x in readings:\n    value += x - threshold\nhero.say({\"dispatch\": value})\ndata = hero.getData()\nhouse = data[\"houses\"][data[\"courier\"]]\nhero.say(data[\"codes\"][house])\nhero.moveXY(data[\"exit\"][\"x\"], data[\"exit\"][\"y\"])"
+                      },
+                      "citadel-house-register-field-06": {
+                        "python": "dispatch = hero.getData()[\"dispatch\"]\nreadings = dispatch[\"readings\"]\nthreshold = dispatch[\"threshold\"]\nvalue = 0\nfor x in readings:\n    value += max(0,x-threshold)\nhero.say({\"dispatch\": value})\ndata = hero.getData()\nhouse = data[\"houses\"][data[\"courier\"]]\nhero.say(data[\"codes\"][house])\nhero.moveXY(data[\"exit\"][\"x\"], data[\"exit\"][\"y\"])"
+                      },
+                      "citadel-house-register-field-07": {
+                        "python": "dispatch = hero.getData()[\"dispatch\"]\nreadings = dispatch[\"readings\"]\nthreshold = dispatch[\"threshold\"]\nvalue = 0\nif readings:\n    value = 1\n    for i in range(1,len(readings)):\n        if readings[i] <= readings[i-1]:\n            break\n        value += 1\nhero.say({\"dispatch\": value})\ndata = hero.getData()\nhouse = data[\"houses\"][data[\"courier\"]]\nhero.say(data[\"codes\"][house])\nhero.moveXY(data[\"exit\"][\"x\"], data[\"exit\"][\"y\"])"
+                      },
+                      "citadel-house-register-field-12": {
+                        "python": "dispatch = hero.getData()[\"dispatch\"]\nreadings = dispatch[\"readings\"]\nthreshold = dispatch[\"threshold\"]\nvalue = 0\nfor i in range(1,len(readings)-1):\n    if readings[i] > readings[i-1] and readings[i] > readings[i+1]:\n        value += 1\nhero.say({\"dispatch\": value})\ndata = hero.getData()\nhouse = data[\"houses\"][data[\"courier\"]]\nhero.say(data[\"codes\"][house])\nhero.moveXY(data[\"exit\"][\"x\"], data[\"exit\"][\"y\"])"
+                      },
+                      "citadel-lantern-gallery-field-04": {
+                        "python": "dispatch = hero.getData()[\"dispatch\"]\nreadings = dispatch[\"readings\"]\nthreshold = dispatch[\"threshold\"]\nvalue = -1\nfor i,x in enumerate(readings):\n    if x < threshold:\n        value = i\nhero.say({\"dispatch\": value})\ndata = hero.getData()\nlamps = data[\"lamps\"]\nfor r in range(len(lamps)):\n    for c in range(len(lamps[r])):\n        if lamps[r][c] == 1:\n            hero.moveXY(c + 2, r + 2)\nhero.moveXY(data[\"exit\"][\"x\"], data[\"exit\"][\"y\"])"
+                      },
+                      "citadel-lantern-gallery-field-06": {
+                        "python": "dispatch = hero.getData()[\"dispatch\"]\nreadings = dispatch[\"readings\"]\nthreshold = dispatch[\"threshold\"]\nvalue = 0\nfor x in readings:\n    value += max(0,x-threshold)\nhero.say({\"dispatch\": value})\ndata = hero.getData()\nlamps = data[\"lamps\"]\nfor r in range(len(lamps)):\n    for c in range(len(lamps[r])):\n        if lamps[r][c] == 1:\n            hero.moveXY(c + 2, r + 2)\nhero.moveXY(data[\"exit\"][\"x\"], data[\"exit\"][\"y\"])"
+                      },
+                      "citadel-lantern-gallery-field-09": {
+                        "python": "dispatch = hero.getData()[\"dispatch\"]\nreadings = dispatch[\"readings\"]\nthreshold = dispatch[\"threshold\"]\nvalue = 0\nfor i,x in enumerate(readings):\n    value += (i+1)*x\nhero.say({\"dispatch\": value})\ndata = hero.getData()\nlamps = data[\"lamps\"]\nfor r in range(len(lamps)):\n    for c in range(len(lamps[r])):\n        if lamps[r][c] == 1:\n            hero.moveXY(c + 2, r + 2)\nhero.moveXY(data[\"exit\"][\"x\"], data[\"exit\"][\"y\"])"
+                      },
+                      "citadel-coal-ledger-field-02": {
+                        "python": "dispatch = hero.getData()[\"dispatch\"]\nreadings = dispatch[\"readings\"]\nthreshold = dispatch[\"threshold\"]\nvalue = 0\nfor x in readings:\n    value += x - threshold\nhero.say({\"dispatch\": value})\ndata = hero.getData()\ntotals = {}\nfor foundry, weight in data[\"deliveries\"]:\n    if foundry not in totals:\n        totals[foundry] = 0\n    totals[foundry] += weight\nhero.say(totals)\nhero.moveXY(data[\"exit\"][\"x\"], data[\"exit\"][\"y\"])"
+                      },
+                      "citadel-coal-ledger-field-04": {
+                        "python": "dispatch = hero.getData()[\"dispatch\"]\nreadings = dispatch[\"readings\"]\nthreshold = dispatch[\"threshold\"]\nvalue = -1\nfor i,x in enumerate(readings):\n    if x < threshold:\n        value = i\nhero.say({\"dispatch\": value})\ndata = hero.getData()\ntotals = {}\nfor foundry, weight in data[\"deliveries\"]:\n    if foundry not in totals:\n        totals[foundry] = 0\n    totals[foundry] += weight\nhero.say(totals)\nhero.moveXY(data[\"exit\"][\"x\"], data[\"exit\"][\"y\"])"
+                      },
+                      "citadel-coal-ledger-field-09": {
+                        "python": "dispatch = hero.getData()[\"dispatch\"]\nreadings = dispatch[\"readings\"]\nthreshold = dispatch[\"threshold\"]\nvalue = 0\nfor i,x in enumerate(readings):\n    value += (i+1)*x\nhero.say({\"dispatch\": value})\ndata = hero.getData()\ntotals = {}\nfor foundry, weight in data[\"deliveries\"]:\n    if foundry not in totals:\n        totals[foundry] = 0\n    totals[foundry] += weight\nhero.say(totals)\nhero.moveXY(data[\"exit\"][\"x\"], data[\"exit\"][\"y\"])"
+                      },
+                      "citadel-coal-ledger-field-12": {
+                        "python": "dispatch = hero.getData()[\"dispatch\"]\nreadings = dispatch[\"readings\"]\nthreshold = dispatch[\"threshold\"]\nvalue = 0\nfor i in range(1,len(readings)-1):\n    if readings[i] > readings[i-1] and readings[i] > readings[i+1]:\n        value += 1\nhero.say({\"dispatch\": value})\ndata = hero.getData()\ntotals = {}\nfor foundry, weight in data[\"deliveries\"]:\n    if foundry not in totals:\n        totals[foundry] = 0\n    totals[foundry] += weight\nhero.say(totals)\nhero.moveXY(data[\"exit\"][\"x\"], data[\"exit\"][\"y\"])"
+                      },
+                      "citadel-silver-convoy-field-02": {
+                        "python": "dispatch = hero.getData()[\"dispatch\"]\nreadings = dispatch[\"readings\"]\nthreshold = dispatch[\"threshold\"]\nvalue = 0\nfor x in readings:\n    value += x - threshold\nhero.say({\"dispatch\": value})\ndata = hero.getData()\nrooms = data[\"rooms\"]\nfor ally in hero.findFriends():\n    hero.command(ally, \"move\", rooms[ally.id])\nhero.wait(30)\nhero.moveXY(data[\"exit\"][\"x\"], data[\"exit\"][\"y\"])"
+                      },
+                      "citadel-silver-convoy-field-06": {
+                        "python": "dispatch = hero.getData()[\"dispatch\"]\nreadings = dispatch[\"readings\"]\nthreshold = dispatch[\"threshold\"]\nvalue = 0\nfor x in readings:\n    value += max(0,x-threshold)\nhero.say({\"dispatch\": value})\ndata = hero.getData()\nrooms = data[\"rooms\"]\nfor ally in hero.findFriends():\n    hero.command(ally, \"move\", rooms[ally.id])\nhero.wait(30)\nhero.moveXY(data[\"exit\"][\"x\"], data[\"exit\"][\"y\"])"
+                      },
+                      "citadel-silver-convoy-field-10": {
+                        "python": "dispatch = hero.getData()[\"dispatch\"]\nreadings = dispatch[\"readings\"]\nthreshold = dispatch[\"threshold\"]\nseen = []\nfor x in readings:\n    if x not in seen:\n        seen.append(x)\nvalue = len(seen)\nhero.say({\"dispatch\": value})\ndata = hero.getData()\nrooms = data[\"rooms\"]\nfor ally in hero.findFriends():\n    hero.command(ally, \"move\", rooms[ally.id])\nhero.wait(30)\nhero.moveXY(data[\"exit\"][\"x\"], data[\"exit\"][\"y\"])"
+                      },
+                      "citadel-silver-convoy-field-14": {
+                        "python": "dispatch = hero.getData()[\"dispatch\"]\nreadings = dispatch[\"readings\"]\nthreshold = dispatch[\"threshold\"]\nvalue = 0\nfor i,x in enumerate(readings):\n    if i % 2 == 0:\n        value += x\n    else:\n        value -= x\nhero.say({\"dispatch\": value})\ndata = hero.getData()\nrooms = data[\"rooms\"]\nfor ally in hero.findFriends():\n    hero.command(ally, \"move\", rooms[ally.id])\nhero.wait(30)\nhero.moveXY(data[\"exit\"][\"x\"], data[\"exit\"][\"y\"])"
+                      },
+                      "citadel-frost-stencil-field-07": {
+                        "python": "dispatch = hero.getData()[\"dispatch\"]\nreadings = dispatch[\"readings\"]\nthreshold = dispatch[\"threshold\"]\nvalue = 0\nif readings:\n    value = 1\n    for i in range(1,len(readings)):\n        if readings[i] <= readings[i-1]:\n            break\n        value += 1\nhero.say({\"dispatch\": value})\ndata = hero.getData()\ngrid = data[\"grid\"]\nout = []\nfor c in range(len(grid[0])):\n    col = []\n    for r in range(len(grid)):\n        col.append(grid[r][c])\n    out.append(col)\nhero.say(out)\nhero.moveXY(data[\"exit\"][\"x\"], data[\"exit\"][\"y\"])"
+                      },
+                      "citadel-frost-stencil-field-12": {
+                        "python": "dispatch = hero.getData()[\"dispatch\"]\nreadings = dispatch[\"readings\"]\nthreshold = dispatch[\"threshold\"]\nvalue = 0\nfor i in range(1,len(readings)-1):\n    if readings[i] > readings[i-1] and readings[i] > readings[i+1]:\n        value += 1\nhero.say({\"dispatch\": value})\ndata = hero.getData()\ngrid = data[\"grid\"]\nout = []\nfor c in range(len(grid[0])):\n    col = []\n    for r in range(len(grid)):\n        col.append(grid[r][c])\n    out.append(col)\nhero.say(out)\nhero.moveXY(data[\"exit\"][\"x\"], data[\"exit\"][\"y\"])"
+                      },
+                      "citadel-bell-pairs-field-01": {
+                        "python": "dispatch = hero.getData()[\"dispatch\"]\nreadings = dispatch[\"readings\"]\nthreshold = dispatch[\"threshold\"]\nvalue = 0\nfor x in readings:\n    if x >= threshold:\n        value += 1\nhero.say({\"dispatch\": value})\ndata = hero.getData()\npitches = data[\"pitches\"]\ncount = 0\nfor i in range(len(pitches)):\n    for j in range(i+1, len(pitches)):\n        if pitches[i] + pitches[j] == data[\"tone\"]:\n            count += 1\nhero.say(count)\nhero.moveXY(data[\"exit\"][\"x\"], data[\"exit\"][\"y\"])"
+                      },
+                      "citadel-bell-pairs-field-06": {
+                        "python": "dispatch = hero.getData()[\"dispatch\"]\nreadings = dispatch[\"readings\"]\nthreshold = dispatch[\"threshold\"]\nvalue = 0\nfor x in readings:\n    value += max(0,x-threshold)\nhero.say({\"dispatch\": value})\ndata = hero.getData()\npitches = data[\"pitches\"]\ncount = 0\nfor i in range(len(pitches)):\n    for j in range(i+1, len(pitches)):\n        if pitches[i] + pitches[j] == data[\"tone\"]:\n            count += 1\nhero.say(count)\nhero.moveXY(data[\"exit\"][\"x\"], data[\"exit\"][\"y\"])"
+                      },
+                      "citadel-bell-pairs-field-08": {
+                        "python": "dispatch = hero.getData()[\"dispatch\"]\nreadings = dispatch[\"readings\"]\nthreshold = dispatch[\"threshold\"]\nvalue = 0\nfor i in range(1,len(readings)):\n    if readings[i] < readings[i-1]:\n        value += 1\nhero.say({\"dispatch\": value})\ndata = hero.getData()\npitches = data[\"pitches\"]\ncount = 0\nfor i in range(len(pitches)):\n    for j in range(i+1, len(pitches)):\n        if pitches[i] + pitches[j] == data[\"tone\"]:\n            count += 1\nhero.say(count)\nhero.moveXY(data[\"exit\"][\"x\"], data[\"exit\"][\"y\"])"
+                      },
+                      "citadel-bell-pairs-field-13": {
+                        "python": "dispatch = hero.getData()[\"dispatch\"]\nreadings = dispatch[\"readings\"]\nthreshold = dispatch[\"threshold\"]\nvalue = 0\nfor i in range(1,len(readings)):\n    if (readings[i] < threshold) != (readings[i-1] < threshold):\n        value += 1\nhero.say({\"dispatch\": value})\ndata = hero.getData()\npitches = data[\"pitches\"]\ncount = 0\nfor i in range(len(pitches)):\n    for j in range(i+1, len(pitches)):\n        if pitches[i] + pitches[j] == data[\"tone\"]:\n            count += 1\nhero.say(count)\nhero.moveXY(data[\"exit\"][\"x\"], data[\"exit\"][\"y\"])"
+                      },
+                      "citadel-snow-line-field-03": {
+                        "python": "dispatch = hero.getData()[\"dispatch\"]\nreadings = dispatch[\"readings\"]\nthreshold = dispatch[\"threshold\"]\nvalue = -1\nfor i,x in enumerate(readings):\n    if x > threshold:\n        value = i\n        break\nhero.say({\"dispatch\": value})\ndata = hero.getData()\nice = data[\"ice\"]\nbraces = 0\nfor r in range(len(ice)):\n    for c in range(len(ice[r])):\n        if ice[r][c] == 1:\n            for dr, dc in [[-1,0],[1,0],[0,-1],[0,1]]:\n                nr = r + dr\n                nc = c + dc\n                if nr < 0 or nr >= len(ice) or nc < 0 or nc >= len(ice[r]) or ice[nr][nc] == 0:\n                    braces += 1\nhero.say(braces)\nhero.moveXY(data[\"exit\"][\"x\"], data[\"exit\"][\"y\"])"
+                      },
+                      "citadel-snow-line-field-07": {
+                        "python": "dispatch = hero.getData()[\"dispatch\"]\nreadings = dispatch[\"readings\"]\nthreshold = dispatch[\"threshold\"]\nvalue = 0\nif readings:\n    value = 1\n    for i in range(1,len(readings)):\n        if readings[i] <= readings[i-1]:\n            break\n        value += 1\nhero.say({\"dispatch\": value})\ndata = hero.getData()\nice = data[\"ice\"]\nbraces = 0\nfor r in range(len(ice)):\n    for c in range(len(ice[r])):\n        if ice[r][c] == 1:\n            for dr, dc in [[-1,0],[1,0],[0,-1],[0,1]]:\n                nr = r + dr\n                nc = c + dc\n                if nr < 0 or nr >= len(ice) or nc < 0 or nc >= len(ice[r]) or ice[nr][nc] == 0:\n                    braces += 1\nhero.say(braces)\nhero.moveXY(data[\"exit\"][\"x\"], data[\"exit\"][\"y\"])"
+                      },
+                      "citadel-snow-line-field-11": {
+                        "python": "dispatch = hero.getData()[\"dispatch\"]\nreadings = dispatch[\"readings\"]\nthreshold = dispatch[\"threshold\"]\nvalue = 0\nfor i in range(1,len(readings)):\n    if abs(readings[i]-threshold) < abs(readings[value]-threshold):\n        value = i\nhero.say({\"dispatch\": value})\ndata = hero.getData()\nice = data[\"ice\"]\nbraces = 0\nfor r in range(len(ice)):\n    for c in range(len(ice[r])):\n        if ice[r][c] == 1:\n            for dr, dc in [[-1,0],[1,0],[0,-1],[0,1]]:\n                nr = r + dr\n                nc = c + dc\n                if nr < 0 or nr >= len(ice) or nc < 0 or nc >= len(ice[r]) or ice[nr][nc] == 0:\n                    braces += 1\nhero.say(braces)\nhero.moveXY(data[\"exit\"][\"x\"], data[\"exit\"][\"y\"])"
+                      },
+                      "citadel-crew-seals-field-01": {
+                        "python": "dispatch = hero.getData()[\"dispatch\"]\nreadings = dispatch[\"readings\"]\nthreshold = dispatch[\"threshold\"]\nvalue = 0\nfor x in readings:\n    if x >= threshold:\n        value += 1\nhero.say({\"dispatch\": value})\ndata = hero.getData()\nneed = data[\"need\"]\nfor i, team in enumerate(data[\"teams\"]):\n    if team[\"climb\"] >= need[\"climb\"] and team[\"repair\"] >= need[\"repair\"]:\n        break\nhero.say(i)\npost = data[\"posts\"][i]\nhero.moveXY(post[\"x\"], post[\"y\"])\nhero.moveXY(data[\"exit\"][\"x\"], data[\"exit\"][\"y\"])"
+                      },
+                      "citadel-crew-seals-field-05": {
+                        "python": "dispatch = hero.getData()[\"dispatch\"]\nreadings = dispatch[\"readings\"]\nthreshold = dispatch[\"threshold\"]\nvalue = 0\nstreak = 0\nfor x in readings:\n    if x >= threshold:\n        streak += 1\n        value = max(value,streak)\n    else:\n        streak = 0\nhero.say({\"dispatch\": value})\ndata = hero.getData()\nneed = data[\"need\"]\nfor i, team in enumerate(data[\"teams\"]):\n    if team[\"climb\"] >= need[\"climb\"] and team[\"repair\"] >= need[\"repair\"]:\n        break\nhero.say(i)\npost = data[\"posts\"][i]\nhero.moveXY(post[\"x\"], post[\"y\"])\nhero.moveXY(data[\"exit\"][\"x\"], data[\"exit\"][\"y\"])"
+                      },
+                      "citadel-crew-seals-field-10": {
+                        "python": "dispatch = hero.getData()[\"dispatch\"]\nreadings = dispatch[\"readings\"]\nthreshold = dispatch[\"threshold\"]\nseen = []\nfor x in readings:\n    if x not in seen:\n        seen.append(x)\nvalue = len(seen)\nhero.say({\"dispatch\": value})\ndata = hero.getData()\nneed = data[\"need\"]\nfor i, team in enumerate(data[\"teams\"]):\n    if team[\"climb\"] >= need[\"climb\"] and team[\"repair\"] >= need[\"repair\"]:\n        break\nhero.say(i)\npost = data[\"posts\"][i]\nhero.moveXY(post[\"x\"], post[\"y\"])\nhero.moveXY(data[\"exit\"][\"x\"], data[\"exit\"][\"y\"])"
+                      },
+                      "celestial-star-order-field-01": {
+                        "python": "dispatch = hero.getData()[\"dispatch\"]\nreadings = dispatch[\"readings\"]\nthreshold = dispatch[\"threshold\"]\nvalue = 0\nfor x in readings:\n    if x >= threshold:\n        value += 1\nhero.say({\"dispatch\": value})\ndata = hero.getData()\norders = data[\"orders\"]\nfor i in range(1, len(orders)):\n    item = orders[i]\n    j = i-1\n    while j >= 0 and orders[j][1] > item[1]:\n        orders[j+1] = orders[j]\n        j -= 1\n    orders[j+1] = item\nids = []\nfor item in orders:\n    ids.append(item[0])\nhero.say(ids)\nhero.moveXY(data[\"exit\"][\"x\"], data[\"exit\"][\"y\"])"
+                      },
+                      "celestial-star-order-field-07": {
+                        "python": "dispatch = hero.getData()[\"dispatch\"]\nreadings = dispatch[\"readings\"]\nthreshold = dispatch[\"threshold\"]\nvalue = 0\nif readings:\n    value = 1\n    for i in range(1,len(readings)):\n        if readings[i] <= readings[i-1]:\n            break\n        value += 1\nhero.say({\"dispatch\": value})\ndata = hero.getData()\norders = data[\"orders\"]\nfor i in range(1, len(orders)):\n    item = orders[i]\n    j = i-1\n    while j >= 0 and orders[j][1] > item[1]:\n        orders[j+1] = orders[j]\n        j -= 1\n    orders[j+1] = item\nids = []\nfor item in orders:\n    ids.append(item[0])\nhero.say(ids)\nhero.moveXY(data[\"exit\"][\"x\"], data[\"exit\"][\"y\"])"
+                      },
+                      "celestial-star-order-field-11": {
+                        "python": "dispatch = hero.getData()[\"dispatch\"]\nreadings = dispatch[\"readings\"]\nthreshold = dispatch[\"threshold\"]\nvalue = 0\nfor i in range(1,len(readings)):\n    if abs(readings[i]-threshold) < abs(readings[value]-threshold):\n        value = i\nhero.say({\"dispatch\": value})\ndata = hero.getData()\norders = data[\"orders\"]\nfor i in range(1, len(orders)):\n    item = orders[i]\n    j = i-1\n    while j >= 0 and orders[j][1] > item[1]:\n        orders[j+1] = orders[j]\n        j -= 1\n    orders[j+1] = item\nids = []\nfor item in orders:\n    ids.append(item[0])\nhero.say(ids)\nhero.moveXY(data[\"exit\"][\"x\"], data[\"exit\"][\"y\"])"
+                      },
+                      "celestial-eclipse-table-field-01": {
+                        "python": "dispatch = hero.getData()[\"dispatch\"]\nreadings = dispatch[\"readings\"]\nthreshold = dispatch[\"threshold\"]\nvalue = 0\nfor x in readings:\n    if x >= threshold:\n        value += 1\nhero.say({\"dispatch\": value})\ndata = hero.getData()\ndates = data[\"dates\"]\nlo = 0\nhi = len(dates)\nwhile lo < hi:\n    mid = (lo + hi) // 2\n    if dates[mid] < data[\"target\"]:\n        lo = mid + 1\n    else:\n        hi = mid\nhero.say(lo)\nhero.moveXY(data[\"exit\"][\"x\"], data[\"exit\"][\"y\"])"
+                      },
+                      "celestial-eclipse-table-field-05": {
+                        "python": "dispatch = hero.getData()[\"dispatch\"]\nreadings = dispatch[\"readings\"]\nthreshold = dispatch[\"threshold\"]\nvalue = 0\nstreak = 0\nfor x in readings:\n    if x >= threshold:\n        streak += 1\n        value = max(value,streak)\n    else:\n        streak = 0\nhero.say({\"dispatch\": value})\ndata = hero.getData()\ndates = data[\"dates\"]\nlo = 0\nhi = len(dates)\nwhile lo < hi:\n    mid = (lo + hi) // 2\n    if dates[mid] < data[\"target\"]:\n        lo = mid + 1\n    else:\n        hi = mid\nhero.say(lo)\nhero.moveXY(data[\"exit\"][\"x\"], data[\"exit\"][\"y\"])"
+                      },
+                      "celestial-eclipse-table-field-08": {
+                        "python": "dispatch = hero.getData()[\"dispatch\"]\nreadings = dispatch[\"readings\"]\nthreshold = dispatch[\"threshold\"]\nvalue = 0\nfor i in range(1,len(readings)):\n    if readings[i] < readings[i-1]:\n        value += 1\nhero.say({\"dispatch\": value})\ndata = hero.getData()\ndates = data[\"dates\"]\nlo = 0\nhi = len(dates)\nwhile lo < hi:\n    mid = (lo + hi) // 2\n    if dates[mid] < data[\"target\"]:\n        lo = mid + 1\n    else:\n        hi = mid\nhero.say(lo)\nhero.moveXY(data[\"exit\"][\"x\"], data[\"exit\"][\"y\"])"
+                      },
+                      "celestial-eclipse-table-field-11": {
+                        "python": "dispatch = hero.getData()[\"dispatch\"]\nreadings = dispatch[\"readings\"]\nthreshold = dispatch[\"threshold\"]\nvalue = 0\nfor i in range(1,len(readings)):\n    if abs(readings[i]-threshold) < abs(readings[value]-threshold):\n        value = i\nhero.say({\"dispatch\": value})\ndata = hero.getData()\ndates = data[\"dates\"]\nlo = 0\nhi = len(dates)\nwhile lo < hi:\n    mid = (lo + hi) // 2\n    if dates[mid] < data[\"target\"]:\n        lo = mid + 1\n    else:\n        hi = mid\nhero.say(lo)\nhero.moveXY(data[\"exit\"][\"x\"], data[\"exit\"][\"y\"])"
+                      },
+                      "celestial-comet-chant-field-01": {
+                        "python": "dispatch = hero.getData()[\"dispatch\"]\nreadings = dispatch[\"readings\"]\nthreshold = dispatch[\"threshold\"]\nvalue = 0\nfor x in readings:\n    if x >= threshold:\n        value += 1\nhero.say({\"dispatch\": value})\ndata = hero.getData()\ndef energy(node):\n    if isinstance(node, int):\n        return node\n    total = 0\n    for child in node:\n        total += energy(child)\n    return total\nhero.say(energy(data[\"choir\"]))\nhero.moveXY(data[\"exit\"][\"x\"], data[\"exit\"][\"y\"])"
+                      },
+                      "celestial-comet-chant-field-05": {
+                        "python": "dispatch = hero.getData()[\"dispatch\"]\nreadings = dispatch[\"readings\"]\nthreshold = dispatch[\"threshold\"]\nvalue = 0\nstreak = 0\nfor x in readings:\n    if x >= threshold:\n        streak += 1\n        value = max(value,streak)\n    else:\n        streak = 0\nhero.say({\"dispatch\": value})\ndata = hero.getData()\ndef energy(node):\n    if isinstance(node, int):\n        return node\n    total = 0\n    for child in node:\n        total += energy(child)\n    return total\nhero.say(energy(data[\"choir\"]))\nhero.moveXY(data[\"exit\"][\"x\"], data[\"exit\"][\"y\"])"
+                      },
+                      "celestial-comet-chant-field-09": {
+                        "python": "dispatch = hero.getData()[\"dispatch\"]\nreadings = dispatch[\"readings\"]\nthreshold = dispatch[\"threshold\"]\nvalue = 0\nfor i,x in enumerate(readings):\n    value += (i+1)*x\nhero.say({\"dispatch\": value})\ndata = hero.getData()\ndef energy(node):\n    if isinstance(node, int):\n        return node\n    total = 0\n    for child in node:\n        total += energy(child)\n    return total\nhero.say(energy(data[\"choir\"]))\nhero.moveXY(data[\"exit\"][\"x\"], data[\"exit\"][\"y\"])"
+                      },
+                      "celestial-comet-chant-field-13": {
+                        "python": "dispatch = hero.getData()[\"dispatch\"]\nreadings = dispatch[\"readings\"]\nthreshold = dispatch[\"threshold\"]\nvalue = 0\nfor i in range(1,len(readings)):\n    if (readings[i] < threshold) != (readings[i-1] < threshold):\n        value += 1\nhero.say({\"dispatch\": value})\ndata = hero.getData()\ndef energy(node):\n    if isinstance(node, int):\n        return node\n    total = 0\n    for child in node:\n        total += energy(child)\n    return total\nhero.say(energy(data[\"choir\"]))\nhero.moveXY(data[\"exit\"][\"x\"], data[\"exit\"][\"y\"])"
+                      },
+                      "celestial-orbital-dial-field-03": {
+                        "python": "dispatch = hero.getData()[\"dispatch\"]\nreadings = dispatch[\"readings\"]\nthreshold = dispatch[\"threshold\"]\nvalue = -1\nfor i,x in enumerate(readings):\n    if x > threshold:\n        value = i\n        break\nhero.say({\"dispatch\": value})\ndata = hero.getData()\nstation = data[\"start\"]\nfor pulse in data[\"pulses\"]:\n    if pulse == \"+\":\n        station = (station + 1) % 4\n    elif pulse == \"-\":\n        station = (station - 1) % 4\n    else:\n        station = (station * 2) % 4\nhero.say(station)\npost = data[\"posts\"][station]\nhero.moveXY(post[\"x\"], post[\"y\"])\nhero.moveXY(data[\"exit\"][\"x\"], data[\"exit\"][\"y\"])"
+                      },
+                      "celestial-orbital-dial-field-07": {
+                        "python": "dispatch = hero.getData()[\"dispatch\"]\nreadings = dispatch[\"readings\"]\nthreshold = dispatch[\"threshold\"]\nvalue = 0\nif readings:\n    value = 1\n    for i in range(1,len(readings)):\n        if readings[i] <= readings[i-1]:\n            break\n        value += 1\nhero.say({\"dispatch\": value})\ndata = hero.getData()\nstation = data[\"start\"]\nfor pulse in data[\"pulses\"]:\n    if pulse == \"+\":\n        station = (station + 1) % 4\n    elif pulse == \"-\":\n        station = (station - 1) % 4\n    else:\n        station = (station * 2) % 4\nhero.say(station)\npost = data[\"posts\"][station]\nhero.moveXY(post[\"x\"], post[\"y\"])\nhero.moveXY(data[\"exit\"][\"x\"], data[\"exit\"][\"y\"])"
+                      },
+                      "celestial-orbital-dial-field-14": {
+                        "python": "dispatch = hero.getData()[\"dispatch\"]\nreadings = dispatch[\"readings\"]\nthreshold = dispatch[\"threshold\"]\nvalue = 0\nfor i,x in enumerate(readings):\n    if i % 2 == 0:\n        value += x\n    else:\n        value -= x\nhero.say({\"dispatch\": value})\ndata = hero.getData()\nstation = data[\"start\"]\nfor pulse in data[\"pulses\"]:\n    if pulse == \"+\":\n        station = (station + 1) % 4\n    elif pulse == \"-\":\n        station = (station - 1) % 4\n    else:\n        station = (station * 2) % 4\nhero.say(station)\npost = data[\"posts\"][station]\nhero.moveXY(post[\"x\"], post[\"y\"])\nhero.moveXY(data[\"exit\"][\"x\"], data[\"exit\"][\"y\"])"
+                      },
+                      "celestial-skybridge-field-02": {
+                        "python": "dispatch = hero.getData()[\"dispatch\"]\nreadings = dispatch[\"readings\"]\nthreshold = dispatch[\"threshold\"]\nvalue = 0\nfor x in readings:\n    value += x - threshold\nhero.say({\"dispatch\": value})\ndata = hero.getData()\ntiles = hero.getMap()\nstart = data[\"start\"]\ngoal = data[\"exit\"]\nqueue = [[start[\"x\"], start[\"y\"], []]]\nseen = [[start[\"x\"], start[\"y\"]]]\nhead = 0\nwhile head < len(queue):\n    x, y, path = queue[head]\n    head += 1\n    if x == goal[\"x\"] and y == goal[\"y\"]:\n        break\n    for dx, dy, direction in [[1,0,\"R\"],[-1,0,\"L\"],[0,-1,\"U\"],[0,1,\"D\"]]:\n        nx = x + dx\n        ny = y + dy\n        if ny >= 0 and ny < len(tiles) and nx >= 0 and nx < len(tiles[ny]):\n            if tiles[ny][nx] not in [\"#\", \"~\"] and [nx,ny] not in seen:\n                seen.append([nx,ny])\n                queue.append([nx,ny,path + [direction]])\nfor direction in path:\n    if direction == \"R\":\n        hero.moveRight()\n    elif direction == \"L\":\n        hero.moveLeft()\n    elif direction == \"U\":\n        hero.moveUp()\n    else:\n        hero.moveDown()"
+                      },
+                      "celestial-skybridge-field-05": {
+                        "python": "dispatch = hero.getData()[\"dispatch\"]\nreadings = dispatch[\"readings\"]\nthreshold = dispatch[\"threshold\"]\nvalue = 0\nstreak = 0\nfor x in readings:\n    if x >= threshold:\n        streak += 1\n        value = max(value,streak)\n    else:\n        streak = 0\nhero.say({\"dispatch\": value})\ndata = hero.getData()\ntiles = hero.getMap()\nstart = data[\"start\"]\ngoal = data[\"exit\"]\nqueue = [[start[\"x\"], start[\"y\"], []]]\nseen = [[start[\"x\"], start[\"y\"]]]\nhead = 0\nwhile head < len(queue):\n    x, y, path = queue[head]\n    head += 1\n    if x == goal[\"x\"] and y == goal[\"y\"]:\n        break\n    for dx, dy, direction in [[1,0,\"R\"],[-1,0,\"L\"],[0,-1,\"U\"],[0,1,\"D\"]]:\n        nx = x + dx\n        ny = y + dy\n        if ny >= 0 and ny < len(tiles) and nx >= 0 and nx < len(tiles[ny]):\n            if tiles[ny][nx] not in [\"#\", \"~\"] and [nx,ny] not in seen:\n                seen.append([nx,ny])\n                queue.append([nx,ny,path + [direction]])\nfor direction in path:\n    if direction == \"R\":\n        hero.moveRight()\n    elif direction == \"L\":\n        hero.moveLeft()\n    elif direction == \"U\":\n        hero.moveUp()\n    else:\n        hero.moveDown()"
+                      },
+                      "celestial-skybridge-field-07": {
+                        "python": "dispatch = hero.getData()[\"dispatch\"]\nreadings = dispatch[\"readings\"]\nthreshold = dispatch[\"threshold\"]\nvalue = 0\nif readings:\n    value = 1\n    for i in range(1,len(readings)):\n        if readings[i] <= readings[i-1]:\n            break\n        value += 1\nhero.say({\"dispatch\": value})\ndata = hero.getData()\ntiles = hero.getMap()\nstart = data[\"start\"]\ngoal = data[\"exit\"]\nqueue = [[start[\"x\"], start[\"y\"], []]]\nseen = [[start[\"x\"], start[\"y\"]]]\nhead = 0\nwhile head < len(queue):\n    x, y, path = queue[head]\n    head += 1\n    if x == goal[\"x\"] and y == goal[\"y\"]:\n        break\n    for dx, dy, direction in [[1,0,\"R\"],[-1,0,\"L\"],[0,-1,\"U\"],[0,1,\"D\"]]:\n        nx = x + dx\n        ny = y + dy\n        if ny >= 0 and ny < len(tiles) and nx >= 0 and nx < len(tiles[ny]):\n            if tiles[ny][nx] not in [\"#\", \"~\"] and [nx,ny] not in seen:\n                seen.append([nx,ny])\n                queue.append([nx,ny,path + [direction]])\nfor direction in path:\n    if direction == \"R\":\n        hero.moveRight()\n    elif direction == \"L\":\n        hero.moveLeft()\n    elif direction == \"U\":\n        hero.moveUp()\n    else:\n        hero.moveDown()"
+                      },
+                      "celestial-skybridge-field-14": {
+                        "python": "dispatch = hero.getData()[\"dispatch\"]\nreadings = dispatch[\"readings\"]\nthreshold = dispatch[\"threshold\"]\nvalue = 0\nfor i,x in enumerate(readings):\n    if i % 2 == 0:\n        value += x\n    else:\n        value -= x\nhero.say({\"dispatch\": value})\ndata = hero.getData()\ntiles = hero.getMap()\nstart = data[\"start\"]\ngoal = data[\"exit\"]\nqueue = [[start[\"x\"], start[\"y\"], []]]\nseen = [[start[\"x\"], start[\"y\"]]]\nhead = 0\nwhile head < len(queue):\n    x, y, path = queue[head]\n    head += 1\n    if x == goal[\"x\"] and y == goal[\"y\"]:\n        break\n    for dx, dy, direction in [[1,0,\"R\"],[-1,0,\"L\"],[0,-1,\"U\"],[0,1,\"D\"]]:\n        nx = x + dx\n        ny = y + dy\n        if ny >= 0 and ny < len(tiles) and nx >= 0 and nx < len(tiles[ny]):\n            if tiles[ny][nx] not in [\"#\", \"~\"] and [nx,ny] not in seen:\n                seen.append([nx,ny])\n                queue.append([nx,ny,path + [direction]])\nfor direction in path:\n    if direction == \"R\":\n        hero.moveRight()\n    elif direction == \"L\":\n        hero.moveLeft()\n    elif direction == \"U\":\n        hero.moveUp()\n    else:\n        hero.moveDown()"
+                      },
+                      "celestial-observing-windows-field-02": {
+                        "python": "dispatch = hero.getData()[\"dispatch\"]\nreadings = dispatch[\"readings\"]\nthreshold = dispatch[\"threshold\"]\nvalue = 0\nfor x in readings:\n    value += x - threshold\nhero.say({\"dispatch\": value})\ndata = hero.getData()\nwindows = data[\"windows\"]\nfor i in range(1, len(windows)):\n    item = windows[i]\n    j = i-1\n    while j >= 0 and windows[j][1] > item[1]:\n        windows[j+1] = windows[j]\n        j -= 1\n    windows[j+1] = item\ncount = 0\nlast = None\nfor start, end in windows:\n    if last == None or start >= last:\n        count += 1\n        last = end\nhero.say(count)\nhero.moveXY(data[\"exit\"][\"x\"], data[\"exit\"][\"y\"])"
+                      },
+                      "celestial-observing-windows-field-06": {
+                        "python": "dispatch = hero.getData()[\"dispatch\"]\nreadings = dispatch[\"readings\"]\nthreshold = dispatch[\"threshold\"]\nvalue = 0\nfor x in readings:\n    value += max(0,x-threshold)\nhero.say({\"dispatch\": value})\ndata = hero.getData()\nwindows = data[\"windows\"]\nfor i in range(1, len(windows)):\n    item = windows[i]\n    j = i-1\n    while j >= 0 and windows[j][1] > item[1]:\n        windows[j+1] = windows[j]\n        j -= 1\n    windows[j+1] = item\ncount = 0\nlast = None\nfor start, end in windows:\n    if last == None or start >= last:\n        count += 1\n        last = end\nhero.say(count)\nhero.moveXY(data[\"exit\"][\"x\"], data[\"exit\"][\"y\"])"
+                      },
+                      "celestial-observing-windows-field-09": {
+                        "python": "dispatch = hero.getData()[\"dispatch\"]\nreadings = dispatch[\"readings\"]\nthreshold = dispatch[\"threshold\"]\nvalue = 0\nfor i,x in enumerate(readings):\n    value += (i+1)*x\nhero.say({\"dispatch\": value})\ndata = hero.getData()\nwindows = data[\"windows\"]\nfor i in range(1, len(windows)):\n    item = windows[i]\n    j = i-1\n    while j >= 0 and windows[j][1] > item[1]:\n        windows[j+1] = windows[j]\n        j -= 1\n    windows[j+1] = item\ncount = 0\nlast = None\nfor start, end in windows:\n    if last == None or start >= last:\n        count += 1\n        last = end\nhero.say(count)\nhero.moveXY(data[\"exit\"][\"x\"], data[\"exit\"][\"y\"])"
+                      },
+                      "celestial-observing-windows-field-13": {
+                        "python": "dispatch = hero.getData()[\"dispatch\"]\nreadings = dispatch[\"readings\"]\nthreshold = dispatch[\"threshold\"]\nvalue = 0\nfor i in range(1,len(readings)):\n    if (readings[i] < threshold) != (readings[i-1] < threshold):\n        value += 1\nhero.say({\"dispatch\": value})\ndata = hero.getData()\nwindows = data[\"windows\"]\nfor i in range(1, len(windows)):\n    item = windows[i]\n    j = i-1\n    while j >= 0 and windows[j][1] > item[1]:\n        windows[j+1] = windows[j]\n        j -= 1\n    windows[j+1] = item\ncount = 0\nlast = None\nfor start, end in windows:\n    if last == None or start >= last:\n        count += 1\n        last = end\nhero.say(count)\nhero.moveXY(data[\"exit\"][\"x\"], data[\"exit\"][\"y\"])"
+                      },
+                      "celestial-twin-catalogues-field-03": {
+                        "python": "dispatch = hero.getData()[\"dispatch\"]\nreadings = dispatch[\"readings\"]\nthreshold = dispatch[\"threshold\"]\nvalue = -1\nfor i,x in enumerate(readings):\n    if x > threshold:\n        value = i\n        break\nhero.say({\"dispatch\": value})\ndata = hero.getData()\nout = []\nfor name in data[\"west\"]:\n    if name in data[\"east\"] and name not in out:\n        out.append(name)\nhero.say(out)\nhero.moveXY(data[\"exit\"][\"x\"], data[\"exit\"][\"y\"])"
+                      },
+                      "celestial-twin-catalogues-field-07": {
+                        "python": "dispatch = hero.getData()[\"dispatch\"]\nreadings = dispatch[\"readings\"]\nthreshold = dispatch[\"threshold\"]\nvalue = 0\nif readings:\n    value = 1\n    for i in range(1,len(readings)):\n        if readings[i] <= readings[i-1]:\n            break\n        value += 1\nhero.say({\"dispatch\": value})\ndata = hero.getData()\nout = []\nfor name in data[\"west\"]:\n    if name in data[\"east\"] and name not in out:\n        out.append(name)\nhero.say(out)\nhero.moveXY(data[\"exit\"][\"x\"], data[\"exit\"][\"y\"])"
+                      },
+                      "celestial-twin-catalogues-field-10": {
+                        "python": "dispatch = hero.getData()[\"dispatch\"]\nreadings = dispatch[\"readings\"]\nthreshold = dispatch[\"threshold\"]\nseen = []\nfor x in readings:\n    if x not in seen:\n        seen.append(x)\nvalue = len(seen)\nhero.say({\"dispatch\": value})\ndata = hero.getData()\nout = []\nfor name in data[\"west\"]:\n    if name in data[\"east\"] and name not in out:\n        out.append(name)\nhero.say(out)\nhero.moveXY(data[\"exit\"][\"x\"], data[\"exit\"][\"y\"])"
+                      },
+                      "celestial-folded-orbits-field-01": {
+                        "python": "dispatch = hero.getData()[\"dispatch\"]\nreadings = dispatch[\"readings\"]\nthreshold = dispatch[\"threshold\"]\nvalue = 0\nfor x in readings:\n    if x >= threshold:\n        value += 1\nhero.say({\"dispatch\": value})\ndata = hero.getData()\ntarget = data[\"target\"]\ncounts = [0] * (target + 1)\ncounts[0] = 1\nfor weight in data[\"weights\"]:\n    for s in range(target, weight-1, -1):\n        counts[s] += counts[s-weight]\nhero.say(counts[target])\nhero.moveXY(data[\"exit\"][\"x\"], data[\"exit\"][\"y\"])"
+                      },
+                      "celestial-folded-orbits-field-04": {
+                        "python": "dispatch = hero.getData()[\"dispatch\"]\nreadings = dispatch[\"readings\"]\nthreshold = dispatch[\"threshold\"]\nvalue = -1\nfor i,x in enumerate(readings):\n    if x < threshold:\n        value = i\nhero.say({\"dispatch\": value})\ndata = hero.getData()\ntarget = data[\"target\"]\ncounts = [0] * (target + 1)\ncounts[0] = 1\nfor weight in data[\"weights\"]:\n    for s in range(target, weight-1, -1):\n        counts[s] += counts[s-weight]\nhero.say(counts[target])\nhero.moveXY(data[\"exit\"][\"x\"], data[\"exit\"][\"y\"])"
+                      },
+                      "celestial-folded-orbits-field-09": {
+                        "python": "dispatch = hero.getData()[\"dispatch\"]\nreadings = dispatch[\"readings\"]\nthreshold = dispatch[\"threshold\"]\nvalue = 0\nfor i,x in enumerate(readings):\n    value += (i+1)*x\nhero.say({\"dispatch\": value})\ndata = hero.getData()\ntarget = data[\"target\"]\ncounts = [0] * (target + 1)\ncounts[0] = 1\nfor weight in data[\"weights\"]:\n    for s in range(target, weight-1, -1):\n        counts[s] += counts[s-weight]\nhero.say(counts[target])\nhero.moveXY(data[\"exit\"][\"x\"], data[\"exit\"][\"y\"])"
+                      },
+                      "celestial-folded-orbits-field-11": {
+                        "python": "dispatch = hero.getData()[\"dispatch\"]\nreadings = dispatch[\"readings\"]\nthreshold = dispatch[\"threshold\"]\nvalue = 0\nfor i in range(1,len(readings)):\n    if abs(readings[i]-threshold) < abs(readings[value]-threshold):\n        value = i\nhero.say({\"dispatch\": value})\ndata = hero.getData()\ntarget = data[\"target\"]\ncounts = [0] * (target + 1)\ncounts[0] = 1\nfor weight in data[\"weights\"]:\n    for s in range(target, weight-1, -1):\n        counts[s] += counts[s-weight]\nhero.say(counts[target])\nhero.moveXY(data[\"exit\"][\"x\"], data[\"exit\"][\"y\"])"
+                      },
+                      "dominion-bellnet-field-01": {
+                        "python": "dispatch = hero.getData()[\"dispatch\"]\nreadings = dispatch[\"readings\"]\nthreshold = dispatch[\"threshold\"]\nvalue = 0\nfor x in readings:\n    if x >= threshold:\n        value += 1\nhero.say({\"dispatch\": value})\ndata = hero.getData()\nlinks = data[\"links\"]\nstart = data[\"start\"]\nfinish = data[\"finish\"]\nqueue = [[start,0]]\nseen = [start]\nhead = 0\nwhile head < len(queue):\n    tower, distance = queue[head]\n    head += 1\n    if tower == finish:\n        break\n    for neighbor in links[tower]:\n        if neighbor not in seen:\n            seen.append(neighbor)\n            queue.append([neighbor, distance+1])\nhero.say(distance)\nhero.moveXY(data[\"exit\"][\"x\"], data[\"exit\"][\"y\"])"
+                      },
+                      "dominion-bellnet-field-04": {
+                        "python": "dispatch = hero.getData()[\"dispatch\"]\nreadings = dispatch[\"readings\"]\nthreshold = dispatch[\"threshold\"]\nvalue = -1\nfor i,x in enumerate(readings):\n    if x < threshold:\n        value = i\nhero.say({\"dispatch\": value})\ndata = hero.getData()\nlinks = data[\"links\"]\nstart = data[\"start\"]\nfinish = data[\"finish\"]\nqueue = [[start,0]]\nseen = [start]\nhead = 0\nwhile head < len(queue):\n    tower, distance = queue[head]\n    head += 1\n    if tower == finish:\n        break\n    for neighbor in links[tower]:\n        if neighbor not in seen:\n            seen.append(neighbor)\n            queue.append([neighbor, distance+1])\nhero.say(distance)\nhero.moveXY(data[\"exit\"][\"x\"], data[\"exit\"][\"y\"])"
+                      },
+                      "dominion-bellnet-field-08": {
+                        "python": "dispatch = hero.getData()[\"dispatch\"]\nreadings = dispatch[\"readings\"]\nthreshold = dispatch[\"threshold\"]\nvalue = 0\nfor i in range(1,len(readings)):\n    if readings[i] < readings[i-1]:\n        value += 1\nhero.say({\"dispatch\": value})\ndata = hero.getData()\nlinks = data[\"links\"]\nstart = data[\"start\"]\nfinish = data[\"finish\"]\nqueue = [[start,0]]\nseen = [start]\nhead = 0\nwhile head < len(queue):\n    tower, distance = queue[head]\n    head += 1\n    if tower == finish:\n        break\n    for neighbor in links[tower]:\n        if neighbor not in seen:\n            seen.append(neighbor)\n            queue.append([neighbor, distance+1])\nhero.say(distance)\nhero.moveXY(data[\"exit\"][\"x\"], data[\"exit\"][\"y\"])"
+                      },
+                      "dominion-bellnet-field-14": {
+                        "python": "dispatch = hero.getData()[\"dispatch\"]\nreadings = dispatch[\"readings\"]\nthreshold = dispatch[\"threshold\"]\nvalue = 0\nfor i,x in enumerate(readings):\n    if i % 2 == 0:\n        value += x\n    else:\n        value -= x\nhero.say({\"dispatch\": value})\ndata = hero.getData()\nlinks = data[\"links\"]\nstart = data[\"start\"]\nfinish = data[\"finish\"]\nqueue = [[start,0]]\nseen = [start]\nhead = 0\nwhile head < len(queue):\n    tower, distance = queue[head]\n    head += 1\n    if tower == finish:\n        break\n    for neighbor in links[tower]:\n        if neighbor not in seen:\n            seen.append(neighbor)\n            queue.append([neighbor, distance+1])\nhero.say(distance)\nhero.moveXY(data[\"exit\"][\"x\"], data[\"exit\"][\"y\"])"
+                      },
+                      "dominion-silent-district-field-04": {
+                        "python": "dispatch = hero.getData()[\"dispatch\"]\nreadings = dispatch[\"readings\"]\nthreshold = dispatch[\"threshold\"]\nvalue = -1\nfor i,x in enumerate(readings):\n    if x < threshold:\n        value = i\nhero.say({\"dispatch\": value})\ndata = hero.getData()\nlinks = data[\"links\"]\nseen = []\ndef dfs(tower):\n    if tower in seen or tower in data[\"sealed\"]:\n        return\n    seen.append(tower)\n    for neighbor in links[tower]:\n        dfs(neighbor)\ndfs(data[\"start\"])\nhero.say(len(seen))\nhero.moveXY(data[\"exit\"][\"x\"], data[\"exit\"][\"y\"])"
+                      },
+                      "dominion-silent-district-field-09": {
+                        "python": "dispatch = hero.getData()[\"dispatch\"]\nreadings = dispatch[\"readings\"]\nthreshold = dispatch[\"threshold\"]\nvalue = 0\nfor i,x in enumerate(readings):\n    value += (i+1)*x\nhero.say({\"dispatch\": value})\ndata = hero.getData()\nlinks = data[\"links\"]\nseen = []\ndef dfs(tower):\n    if tower in seen or tower in data[\"sealed\"]:\n        return\n    seen.append(tower)\n    for neighbor in links[tower]:\n        dfs(neighbor)\ndfs(data[\"start\"])\nhero.say(len(seen))\nhero.moveXY(data[\"exit\"][\"x\"], data[\"exit\"][\"y\"])"
+                      },
+                      "dominion-silent-district-field-13": {
+                        "python": "dispatch = hero.getData()[\"dispatch\"]\nreadings = dispatch[\"readings\"]\nthreshold = dispatch[\"threshold\"]\nvalue = 0\nfor i in range(1,len(readings)):\n    if (readings[i] < threshold) != (readings[i-1] < threshold):\n        value += 1\nhero.say({\"dispatch\": value})\ndata = hero.getData()\nlinks = data[\"links\"]\nseen = []\ndef dfs(tower):\n    if tower in seen or tower in data[\"sealed\"]:\n        return\n    seen.append(tower)\n    for neighbor in links[tower]:\n        dfs(neighbor)\ndfs(data[\"start\"])\nhero.say(len(seen))\nhero.moveXY(data[\"exit\"][\"x\"], data[\"exit\"][\"y\"])"
+                      },
+                      "dominion-toll-of-ages-field-03": {
+                        "python": "dispatch = hero.getData()[\"dispatch\"]\nreadings = dispatch[\"readings\"]\nthreshold = dispatch[\"threshold\"]\nvalue = -1\nfor i,x in enumerate(readings):\n    if x > threshold:\n        value = i\n        break\nhero.say({\"dispatch\": value})\ndata = hero.getData()\ntolls = data[\"tolls\"]\ndp = [tolls[0]]\nfor i in range(1,len(tolls)):\n    best = dp[i-1]\n    if i >= 2:\n        best = min(best, dp[i-2])\n    dp.append(best+tolls[i])\nhero.say(dp[len(tolls)-1])\nhero.moveXY(data[\"exit\"][\"x\"], data[\"exit\"][\"y\"])"
+                      },
+                      "dominion-toll-of-ages-field-07": {
+                        "python": "dispatch = hero.getData()[\"dispatch\"]\nreadings = dispatch[\"readings\"]\nthreshold = dispatch[\"threshold\"]\nvalue = 0\nif readings:\n    value = 1\n    for i in range(1,len(readings)):\n        if readings[i] <= readings[i-1]:\n            break\n        value += 1\nhero.say({\"dispatch\": value})\ndata = hero.getData()\ntolls = data[\"tolls\"]\ndp = [tolls[0]]\nfor i in range(1,len(tolls)):\n    best = dp[i-1]\n    if i >= 2:\n        best = min(best, dp[i-2])\n    dp.append(best+tolls[i])\nhero.say(dp[len(tolls)-1])\nhero.moveXY(data[\"exit\"][\"x\"], data[\"exit\"][\"y\"])"
+                      },
+                      "dominion-toll-of-ages-field-11": {
+                        "python": "dispatch = hero.getData()[\"dispatch\"]\nreadings = dispatch[\"readings\"]\nthreshold = dispatch[\"threshold\"]\nvalue = 0\nfor i in range(1,len(readings)):\n    if abs(readings[i]-threshold) < abs(readings[value]-threshold):\n        value = i\nhero.say({\"dispatch\": value})\ndata = hero.getData()\ntolls = data[\"tolls\"]\ndp = [tolls[0]]\nfor i in range(1,len(tolls)):\n    best = dp[i-1]\n    if i >= 2:\n        best = min(best, dp[i-2])\n    dp.append(best+tolls[i])\nhero.say(dp[len(tolls)-1])\nhero.moveXY(data[\"exit\"][\"x\"], data[\"exit\"][\"y\"])"
+                      },
+                      "dominion-toll-of-ages-field-14": {
+                        "python": "dispatch = hero.getData()[\"dispatch\"]\nreadings = dispatch[\"readings\"]\nthreshold = dispatch[\"threshold\"]\nvalue = 0\nfor i,x in enumerate(readings):\n    if i % 2 == 0:\n        value += x\n    else:\n        value -= x\nhero.say({\"dispatch\": value})\ndata = hero.getData()\ntolls = data[\"tolls\"]\ndp = [tolls[0]]\nfor i in range(1,len(tolls)):\n    best = dp[i-1]\n    if i >= 2:\n        best = min(best, dp[i-2])\n    dp.append(best+tolls[i])\nhero.say(dp[len(tolls)-1])\nhero.moveXY(data[\"exit\"][\"x\"], data[\"exit\"][\"y\"])"
+                      },
+                      "dominion-mosaic-reserve-field-04": {
+                        "python": "dispatch = hero.getData()[\"dispatch\"]\nreadings = dispatch[\"readings\"]\nthreshold = dispatch[\"threshold\"]\nvalue = -1\nfor i,x in enumerate(readings):\n    if x < threshold:\n        value = i\nhero.say({\"dispatch\": value})\ndata = hero.getData()\npieces = data[\"pieces\"]\ncap = data[\"capacity\"]\nbest = [0] * (cap + 1)\nchoices = []\nfor c in range(cap+1):\n    choices.append([])\nfor i, piece in enumerate(pieces):\n    mass = piece[\"mass\"]\n    value = piece[\"value\"]\n    for c in range(cap, mass-1, -1):\n        score = best[c-mass] + value\n        if score > best[c]:\n            best[c] = score\n            choices[c] = choices[c-mass] + [i]\nhero.say(best[cap])\nfor i in choices[cap]:\n    piece = pieces[i]\n    hero.moveXY(piece[\"x\"],piece[\"y\"])\nhero.moveXY(data[\"exit\"][\"x\"], data[\"exit\"][\"y\"])"
+                      },
+                      "dominion-mosaic-reserve-field-06": {
+                        "python": "dispatch = hero.getData()[\"dispatch\"]\nreadings = dispatch[\"readings\"]\nthreshold = dispatch[\"threshold\"]\nvalue = 0\nfor x in readings:\n    value += max(0,x-threshold)\nhero.say({\"dispatch\": value})\ndata = hero.getData()\npieces = data[\"pieces\"]\ncap = data[\"capacity\"]\nbest = [0] * (cap + 1)\nchoices = []\nfor c in range(cap+1):\n    choices.append([])\nfor i, piece in enumerate(pieces):\n    mass = piece[\"mass\"]\n    value = piece[\"value\"]\n    for c in range(cap, mass-1, -1):\n        score = best[c-mass] + value\n        if score > best[c]:\n            best[c] = score\n            choices[c] = choices[c-mass] + [i]\nhero.say(best[cap])\nfor i in choices[cap]:\n    piece = pieces[i]\n    hero.moveXY(piece[\"x\"],piece[\"y\"])\nhero.moveXY(data[\"exit\"][\"x\"], data[\"exit\"][\"y\"])"
+                      },
+                      "dominion-mosaic-reserve-field-10": {
+                        "python": "dispatch = hero.getData()[\"dispatch\"]\nreadings = dispatch[\"readings\"]\nthreshold = dispatch[\"threshold\"]\nseen = []\nfor x in readings:\n    if x not in seen:\n        seen.append(x)\nvalue = len(seen)\nhero.say({\"dispatch\": value})\ndata = hero.getData()\npieces = data[\"pieces\"]\ncap = data[\"capacity\"]\nbest = [0] * (cap + 1)\nchoices = []\nfor c in range(cap+1):\n    choices.append([])\nfor i, piece in enumerate(pieces):\n    mass = piece[\"mass\"]\n    value = piece[\"value\"]\n    for c in range(cap, mass-1, -1):\n        score = best[c-mass] + value\n        if score > best[c]:\n            best[c] = score\n            choices[c] = choices[c-mass] + [i]\nhero.say(best[cap])\nfor i in choices[cap]:\n    piece = pieces[i]\n    hero.moveXY(piece[\"x\"],piece[\"y\"])\nhero.moveXY(data[\"exit\"][\"x\"], data[\"exit\"][\"y\"])"
+                      },
+                      "dominion-mosaic-reserve-field-13": {
+                        "python": "dispatch = hero.getData()[\"dispatch\"]\nreadings = dispatch[\"readings\"]\nthreshold = dispatch[\"threshold\"]\nvalue = 0\nfor i in range(1,len(readings)):\n    if (readings[i] < threshold) != (readings[i-1] < threshold):\n        value += 1\nhero.say({\"dispatch\": value})\ndata = hero.getData()\npieces = data[\"pieces\"]\ncap = data[\"capacity\"]\nbest = [0] * (cap + 1)\nchoices = []\nfor c in range(cap+1):\n    choices.append([])\nfor i, piece in enumerate(pieces):\n    mass = piece[\"mass\"]\n    value = piece[\"value\"]\n    for c in range(cap, mass-1, -1):\n        score = best[c-mass] + value\n        if score > best[c]:\n            best[c] = score\n            choices[c] = choices[c-mass] + [i]\nhero.say(best[cap])\nfor i in choices[cap]:\n    piece = pieces[i]\n    hero.moveXY(piece[\"x\"],piece[\"y\"])\nhero.moveXY(data[\"exit\"][\"x\"], data[\"exit\"][\"y\"])"
+                      },
+                      "dominion-toll-network-field-03": {
+                        "python": "dispatch = hero.getData()[\"dispatch\"]\nreadings = dispatch[\"readings\"]\nthreshold = dispatch[\"threshold\"]\nvalue = -1\nfor i,x in enumerate(readings):\n    if x > threshold:\n        value = i\n        break\nhero.say({\"dispatch\": value})\ndata = hero.getData()\nroads = data[\"roads\"]\ndist = {data[\"start\"]: 0}\nvisited = []\nwhile True:\n    best = None\n    for u in dist:\n        if u not in visited and (best == None or dist[u] < dist[best]):\n            best = u\n    if best == data[\"finish\"]:\n        break\n    visited.append(best)\n    for v, toll in roads[best]:\n        cost = dist[best] + toll\n        if v not in dist or cost < dist[v]:\n            dist[v] = cost\nhero.say(dist[data[\"finish\"]])\nhero.moveXY(data[\"exit\"][\"x\"], data[\"exit\"][\"y\"])"
+                      },
+                      "dominion-toll-network-field-07": {
+                        "python": "dispatch = hero.getData()[\"dispatch\"]\nreadings = dispatch[\"readings\"]\nthreshold = dispatch[\"threshold\"]\nvalue = 0\nif readings:\n    value = 1\n    for i in range(1,len(readings)):\n        if readings[i] <= readings[i-1]:\n            break\n        value += 1\nhero.say({\"dispatch\": value})\ndata = hero.getData()\nroads = data[\"roads\"]\ndist = {data[\"start\"]: 0}\nvisited = []\nwhile True:\n    best = None\n    for u in dist:\n        if u not in visited and (best == None or dist[u] < dist[best]):\n            best = u\n    if best == data[\"finish\"]:\n        break\n    visited.append(best)\n    for v, toll in roads[best]:\n        cost = dist[best] + toll\n        if v not in dist or cost < dist[v]:\n            dist[v] = cost\nhero.say(dist[data[\"finish\"]])\nhero.moveXY(data[\"exit\"][\"x\"], data[\"exit\"][\"y\"])"
+                      },
+                      "dominion-toll-network-field-10": {
+                        "python": "dispatch = hero.getData()[\"dispatch\"]\nreadings = dispatch[\"readings\"]\nthreshold = dispatch[\"threshold\"]\nseen = []\nfor x in readings:\n    if x not in seen:\n        seen.append(x)\nvalue = len(seen)\nhero.say({\"dispatch\": value})\ndata = hero.getData()\nroads = data[\"roads\"]\ndist = {data[\"start\"]: 0}\nvisited = []\nwhile True:\n    best = None\n    for u in dist:\n        if u not in visited and (best == None or dist[u] < dist[best]):\n            best = u\n    if best == data[\"finish\"]:\n        break\n    visited.append(best)\n    for v, toll in roads[best]:\n        cost = dist[best] + toll\n        if v not in dist or cost < dist[v]:\n            dist[v] = cost\nhero.say(dist[data[\"finish\"]])\nhero.moveXY(data[\"exit\"][\"x\"], data[\"exit\"][\"y\"])"
+                      },
+                      "dominion-lockworks-field-01": {
+                        "python": "dispatch = hero.getData()[\"dispatch\"]\nreadings = dispatch[\"readings\"]\nthreshold = dispatch[\"threshold\"]\nvalue = 0\nfor x in readings:\n    if x >= threshold:\n        value += 1\nhero.say({\"dispatch\": value})\ndata = hero.getData()\nrequires = data[\"requires\"]\nopened = []\nchanged = True\nwhile changed:\n    changed = False\n    for i in range(len(requires)):\n        if i not in opened:\n            ready = True\n            for pred in requires[i]:\n                if pred not in opened:\n                    ready = False\n            if ready:\n                opened.append(i)\n                changed = True\nhero.say(len(opened))\nhero.moveXY(data[\"exit\"][\"x\"], data[\"exit\"][\"y\"])"
+                      },
+                      "dominion-lockworks-field-05": {
+                        "python": "dispatch = hero.getData()[\"dispatch\"]\nreadings = dispatch[\"readings\"]\nthreshold = dispatch[\"threshold\"]\nvalue = 0\nstreak = 0\nfor x in readings:\n    if x >= threshold:\n        streak += 1\n        value = max(value,streak)\n    else:\n        streak = 0\nhero.say({\"dispatch\": value})\ndata = hero.getData()\nrequires = data[\"requires\"]\nopened = []\nchanged = True\nwhile changed:\n    changed = False\n    for i in range(len(requires)):\n        if i not in opened:\n            ready = True\n            for pred in requires[i]:\n                if pred not in opened:\n                    ready = False\n            if ready:\n                opened.append(i)\n                changed = True\nhero.say(len(opened))\nhero.moveXY(data[\"exit\"][\"x\"], data[\"exit\"][\"y\"])"
+                      },
+                      "dominion-lockworks-field-08": {
+                        "python": "dispatch = hero.getData()[\"dispatch\"]\nreadings = dispatch[\"readings\"]\nthreshold = dispatch[\"threshold\"]\nvalue = 0\nfor i in range(1,len(readings)):\n    if readings[i] < readings[i-1]:\n        value += 1\nhero.say({\"dispatch\": value})\ndata = hero.getData()\nrequires = data[\"requires\"]\nopened = []\nchanged = True\nwhile changed:\n    changed = False\n    for i in range(len(requires)):\n        if i not in opened:\n            ready = True\n            for pred in requires[i]:\n                if pred not in opened:\n                    ready = False\n            if ready:\n                opened.append(i)\n                changed = True\nhero.say(len(opened))\nhero.moveXY(data[\"exit\"][\"x\"], data[\"exit\"][\"y\"])"
+                      },
+                      "dominion-lockworks-field-11": {
+                        "python": "dispatch = hero.getData()[\"dispatch\"]\nreadings = dispatch[\"readings\"]\nthreshold = dispatch[\"threshold\"]\nvalue = 0\nfor i in range(1,len(readings)):\n    if abs(readings[i]-threshold) < abs(readings[value]-threshold):\n        value = i\nhero.say({\"dispatch\": value})\ndata = hero.getData()\nrequires = data[\"requires\"]\nopened = []\nchanged = True\nwhile changed:\n    changed = False\n    for i in range(len(requires)):\n        if i not in opened:\n            ready = True\n            for pred in requires[i]:\n                if pred not in opened:\n                    ready = False\n            if ready:\n                opened.append(i)\n                changed = True\nhero.say(len(opened))\nhero.moveXY(data[\"exit\"][\"x\"], data[\"exit\"][\"y\"])"
+                      },
+                      "dominion-river-lanterns-field-01": {
+                        "python": "dispatch = hero.getData()[\"dispatch\"]\nreadings = dispatch[\"readings\"]\nthreshold = dispatch[\"threshold\"]\nvalue = 0\nfor x in readings:\n    if x >= threshold:\n        value += 1\nhero.say({\"dispatch\": value})\ndata = hero.getData()\ntiles = hero.getMap()\ngoal = data[\"exit\"]\ndp = []\nfor row in tiles:\n    dp.append([0] * len(row))\ndp[1][1] = 1\nfor y in range(1,goal[\"y\"]+1):\n    for x in range(1,goal[\"x\"]+1):\n        if x == 1 and y == 1:\n            continue\n        if tiles[y][x] not in [\"#\", \"~\"]:\n            dp[y][x] = dp[y-1][x] + dp[y][x-1]\nhero.say(dp[goal[\"y\"]][goal[\"x\"]])\nhero.moveXY(goal[\"x\"],goal[\"y\"])"
+                      },
+                      "dominion-river-lanterns-field-04": {
+                        "python": "dispatch = hero.getData()[\"dispatch\"]\nreadings = dispatch[\"readings\"]\nthreshold = dispatch[\"threshold\"]\nvalue = -1\nfor i,x in enumerate(readings):\n    if x < threshold:\n        value = i\nhero.say({\"dispatch\": value})\ndata = hero.getData()\ntiles = hero.getMap()\ngoal = data[\"exit\"]\ndp = []\nfor row in tiles:\n    dp.append([0] * len(row))\ndp[1][1] = 1\nfor y in range(1,goal[\"y\"]+1):\n    for x in range(1,goal[\"x\"]+1):\n        if x == 1 and y == 1:\n            continue\n        if tiles[y][x] not in [\"#\", \"~\"]:\n            dp[y][x] = dp[y-1][x] + dp[y][x-1]\nhero.say(dp[goal[\"y\"]][goal[\"x\"]])\nhero.moveXY(goal[\"x\"],goal[\"y\"])"
+                      },
+                      "dominion-river-lanterns-field-08": {
+                        "python": "dispatch = hero.getData()[\"dispatch\"]\nreadings = dispatch[\"readings\"]\nthreshold = dispatch[\"threshold\"]\nvalue = 0\nfor i in range(1,len(readings)):\n    if readings[i] < readings[i-1]:\n        value += 1\nhero.say({\"dispatch\": value})\ndata = hero.getData()\ntiles = hero.getMap()\ngoal = data[\"exit\"]\ndp = []\nfor row in tiles:\n    dp.append([0] * len(row))\ndp[1][1] = 1\nfor y in range(1,goal[\"y\"]+1):\n    for x in range(1,goal[\"x\"]+1):\n        if x == 1 and y == 1:\n            continue\n        if tiles[y][x] not in [\"#\", \"~\"]:\n            dp[y][x] = dp[y-1][x] + dp[y][x-1]\nhero.say(dp[goal[\"y\"]][goal[\"x\"]])\nhero.moveXY(goal[\"x\"],goal[\"y\"])"
+                      },
+                      "dominion-river-lanterns-field-12": {
+                        "python": "dispatch = hero.getData()[\"dispatch\"]\nreadings = dispatch[\"readings\"]\nthreshold = dispatch[\"threshold\"]\nvalue = 0\nfor i in range(1,len(readings)-1):\n    if readings[i] > readings[i-1] and readings[i] > readings[i+1]:\n        value += 1\nhero.say({\"dispatch\": value})\ndata = hero.getData()\ntiles = hero.getMap()\ngoal = data[\"exit\"]\ndp = []\nfor row in tiles:\n    dp.append([0] * len(row))\ndp[1][1] = 1\nfor y in range(1,goal[\"y\"]+1):\n    for x in range(1,goal[\"x\"]+1):\n        if x == 1 and y == 1:\n            continue\n        if tiles[y][x] not in [\"#\", \"~\"]:\n            dp[y][x] = dp[y-1][x] + dp[y][x-1]\nhero.say(dp[goal[\"y\"]][goal[\"x\"]])\nhero.moveXY(goal[\"x\"],goal[\"y\"])"
+                      },
+                      "dominion-last-road-field-02": {
+                        "python": "dispatch = hero.getData()[\"dispatch\"]\nreadings = dispatch[\"readings\"]\nthreshold = dispatch[\"threshold\"]\nvalue = 0\nfor x in readings:\n    value += x - threshold\nhero.say({\"dispatch\": value})\ntiles = hero.getMap()\ndata = hero.getData()\ngoal = data[\"exit\"]\nstart = {\"x\":1,\"y\":1}\nif \"start\" in data:\n    start = data[\"start\"]\nsx, sy = start[\"x\"], start[\"y\"]\ngx, gy = goal[\"x\"], goal[\"y\"]\nbest = []\nfor row in tiles:\n    best.append([99999] * len(row))\nbest[sy][sx] = 0\nh = abs(sx-gx) + abs(sy-gy)\nfrontier = [[h,h,sy,sx,0]]\nexpansions = 0\nwhile len(frontier) > 0:\n    index = 0\n    for i in range(1,len(frontier)):\n        a = frontier[i]\n        b = frontier[index]\n        if a[0] < b[0] or (a[0] == b[0] and (a[1] < b[1] or (a[1] == b[1] and (a[2] < b[2] or (a[2] == b[2] and a[3] < b[3]))))):\n            index = i\n    f,h,y,x,g = frontier.pop(index)\n    if g != best[y][x]:\n        continue\n    expansions += 1\n    if x == gx and y == gy:\n        break\n    for dx,dy in [[1,0],[-1,0],[0,1],[0,-1]]:\n        nx,ny = x+dx,y+dy\n        if ny >= 0 and ny < len(tiles) and nx >= 0 and nx < len(tiles[ny]):\n            if tiles[ny][nx] not in [\"#\",\"~\"] and g+1 < best[ny][nx]:\n                best[ny][nx] = g+1\n                nh = abs(nx-gx)+abs(ny-gy)\n                frontier.append([g+1+nh,nh,ny,nx,g+1])\nhero.say([g,expansions])\nhero.moveXY(gx,gy)"
+                      },
+                      "dominion-last-road-field-05": {
+                        "python": "dispatch = hero.getData()[\"dispatch\"]\nreadings = dispatch[\"readings\"]\nthreshold = dispatch[\"threshold\"]\nvalue = 0\nstreak = 0\nfor x in readings:\n    if x >= threshold:\n        streak += 1\n        value = max(value,streak)\n    else:\n        streak = 0\nhero.say({\"dispatch\": value})\ntiles = hero.getMap()\ndata = hero.getData()\ngoal = data[\"exit\"]\nstart = {\"x\":1,\"y\":1}\nif \"start\" in data:\n    start = data[\"start\"]\nsx, sy = start[\"x\"], start[\"y\"]\ngx, gy = goal[\"x\"], goal[\"y\"]\nbest = []\nfor row in tiles:\n    best.append([99999] * len(row))\nbest[sy][sx] = 0\nh = abs(sx-gx) + abs(sy-gy)\nfrontier = [[h,h,sy,sx,0]]\nexpansions = 0\nwhile len(frontier) > 0:\n    index = 0\n    for i in range(1,len(frontier)):\n        a = frontier[i]\n        b = frontier[index]\n        if a[0] < b[0] or (a[0] == b[0] and (a[1] < b[1] or (a[1] == b[1] and (a[2] < b[2] or (a[2] == b[2] and a[3] < b[3]))))):\n            index = i\n    f,h,y,x,g = frontier.pop(index)\n    if g != best[y][x]:\n        continue\n    expansions += 1\n    if x == gx and y == gy:\n        break\n    for dx,dy in [[1,0],[-1,0],[0,1],[0,-1]]:\n        nx,ny = x+dx,y+dy\n        if ny >= 0 and ny < len(tiles) and nx >= 0 and nx < len(tiles[ny]):\n            if tiles[ny][nx] not in [\"#\",\"~\"] and g+1 < best[ny][nx]:\n                best[ny][nx] = g+1\n                nh = abs(nx-gx)+abs(ny-gy)\n                frontier.append([g+1+nh,nh,ny,nx,g+1])\nhero.say([g,expansions])\nhero.moveXY(gx,gy)"
+                      },
+                      "dominion-last-road-field-10": {
+                        "python": "dispatch = hero.getData()[\"dispatch\"]\nreadings = dispatch[\"readings\"]\nthreshold = dispatch[\"threshold\"]\nseen = []\nfor x in readings:\n    if x not in seen:\n        seen.append(x)\nvalue = len(seen)\nhero.say({\"dispatch\": value})\ntiles = hero.getMap()\ndata = hero.getData()\ngoal = data[\"exit\"]\nstart = {\"x\":1,\"y\":1}\nif \"start\" in data:\n    start = data[\"start\"]\nsx, sy = start[\"x\"], start[\"y\"]\ngx, gy = goal[\"x\"], goal[\"y\"]\nbest = []\nfor row in tiles:\n    best.append([99999] * len(row))\nbest[sy][sx] = 0\nh = abs(sx-gx) + abs(sy-gy)\nfrontier = [[h,h,sy,sx,0]]\nexpansions = 0\nwhile len(frontier) > 0:\n    index = 0\n    for i in range(1,len(frontier)):\n        a = frontier[i]\n        b = frontier[index]\n        if a[0] < b[0] or (a[0] == b[0] and (a[1] < b[1] or (a[1] == b[1] and (a[2] < b[2] or (a[2] == b[2] and a[3] < b[3]))))):\n            index = i\n    f,h,y,x,g = frontier.pop(index)\n    if g != best[y][x]:\n        continue\n    expansions += 1\n    if x == gx and y == gy:\n        break\n    for dx,dy in [[1,0],[-1,0],[0,1],[0,-1]]:\n        nx,ny = x+dx,y+dy\n        if ny >= 0 and ny < len(tiles) and nx >= 0 and nx < len(tiles[ny]):\n            if tiles[ny][nx] not in [\"#\",\"~\"] and g+1 < best[ny][nx]:\n                best[ny][nx] = g+1\n                nh = abs(nx-gx)+abs(ny-gy)\n                frontier.append([g+1+nh,nh,ny,nx,g+1])\nhero.say([g,expansions])\nhero.moveXY(gx,gy)"
+                      },
+                      "dominion-last-road-field-13": {
+                        "python": "dispatch = hero.getData()[\"dispatch\"]\nreadings = dispatch[\"readings\"]\nthreshold = dispatch[\"threshold\"]\nvalue = 0\nfor i in range(1,len(readings)):\n    if (readings[i] < threshold) != (readings[i-1] < threshold):\n        value += 1\nhero.say({\"dispatch\": value})\ntiles = hero.getMap()\ndata = hero.getData()\ngoal = data[\"exit\"]\nstart = {\"x\":1,\"y\":1}\nif \"start\" in data:\n    start = data[\"start\"]\nsx, sy = start[\"x\"], start[\"y\"]\ngx, gy = goal[\"x\"], goal[\"y\"]\nbest = []\nfor row in tiles:\n    best.append([99999] * len(row))\nbest[sy][sx] = 0\nh = abs(sx-gx) + abs(sy-gy)\nfrontier = [[h,h,sy,sx,0]]\nexpansions = 0\nwhile len(frontier) > 0:\n    index = 0\n    for i in range(1,len(frontier)):\n        a = frontier[i]\n        b = frontier[index]\n        if a[0] < b[0] or (a[0] == b[0] and (a[1] < b[1] or (a[1] == b[1] and (a[2] < b[2] or (a[2] == b[2] and a[3] < b[3]))))):\n            index = i\n    f,h,y,x,g = frontier.pop(index)\n    if g != best[y][x]:\n        continue\n    expansions += 1\n    if x == gx and y == gy:\n        break\n    for dx,dy in [[1,0],[-1,0],[0,1],[0,-1]]:\n        nx,ny = x+dx,y+dy\n        if ny >= 0 and ny < len(tiles) and nx >= 0 and nx < len(tiles[ny]):\n            if tiles[ny][nx] not in [\"#\",\"~\"] and g+1 < best[ny][nx]:\n                best[ny][nx] = g+1\n                nh = abs(nx-gx)+abs(ny-gy)\n                frontier.append([g+1+nh,nh,ny,nx,g+1])\nhero.say([g,expansions])\nhero.moveXY(gx,gy)"
+                      }
+                    },
+                    "custom": {},
+                    "arena": {},
+                    "equipment": {},
+                    "xp": 11715,
+                    "gold": 2350,
+                    "gems": 197,
+                    "heroId": "warrior",
+                    "inventory": [],
+                    "achievements": [
+                      "first-light",
+                      "pathfinder",
+                      "realmwalker"
+                    ],
+                    "preferences": {
+                      "language": "python",
+                      "speed": 3,
+                      "grid": true,
+                      "missionId": "dominion-last-road-field-13"
+                    }
+                  }
+                }
+              ],
+              "indexes": []
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
