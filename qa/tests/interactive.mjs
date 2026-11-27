@@ -1,0 +1,8 @@
+import {chromium} from 'playwright';
+import readline from 'node:readline';
+import fs from 'node:fs';
+const b=await chromium.launch({channel:'chrome',headless:true});const ctx=await b.newContext({viewport:{width:1440,height:1000}});const p=await ctx.newPage();const url=process.env.QA_URL||'https://alexismycity.github.io/codequest-alpha/';
+const log=(...a)=>{console.log(...a);fs.appendFileSync('evidence/session.log',a.join(' ')+'\n')};p.on('pageerror',e=>log('PAGEERROR',e.message));p.on('console',m=>{if(m.type()==='error'||m.type()==='warning')log('CONSOLE',m.type(),m.text())});p.on('requestfailed',r=>log('REQUESTFAILED',r.url(),r.failure()?.errorText));
+await p.goto(url);await p.getByRole('button',{name:'Run code'}).waitFor();
+const body=async()=>log(await p.locator('body').innerText());const click=async(name)=>p.getByRole('button',{name,exact:true}).click();const tab=async(name)=>p.getByText(name,{exact:true}).last().click();const edit=async(code)=>{const e=p.getByRole('textbox',{name:/code editor/i});await e.click();await p.keyboard.press('Meta+a');await p.keyboard.insertText(code);log('CODE',JSON.stringify(code));};const run=async(code,submit=false)=>{await edit(code);await click(submit?'Submit':'Run code');await p.waitForTimeout(1800);await body();};const shot=async(name)=>p.screenshot({path:`evidence/${name}.png`,fullPage:true});const buttons=async()=>log(JSON.stringify(await p.getByRole('button').allTextContents()));
+await body();log('READY');const rl=readline.createInterface({input:process.stdin,terminal:false});for await(const line of rl){try{if(line==='exit')break;await eval(`(async()=>{${line}})()`);log('READY')}catch(e){log('ERROR',e.message);log('READY')}}await b.close();

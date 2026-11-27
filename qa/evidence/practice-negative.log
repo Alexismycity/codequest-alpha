@@ -1,0 +1,14 @@
+[
+  { name: 'missing dispatch', status: 'pass', overflow: undefined },
+  { name: 'incorrect dispatch', status: 'pass', overflow: undefined },
+  {
+    name: 'alternate valid dispatch',
+    status: 'pass',
+    overflow: undefined
+  },
+  {
+    name: 'mobile overflowing button',
+    status: 'diagnostic',
+    overflow: [ [Object] ]
+  }
+]
