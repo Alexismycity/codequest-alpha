@@ -1,0 +1,253 @@
+{
+  "npm": {
+    "@codemirror/autocomplete": {
+      "version": "6.20.4",
+      "commit": "5e4c57ab8d0bfd0a8428c6c129741f4a47faa8fc"
+    },
+    "@codemirror/commands": {
+      "version": "6.11.2",
+      "commit": "2d2511920a7201ba65e3a9d86e5bd941aef8dc25"
+    },
+    "@codemirror/lang-javascript": {
+      "version": "6.2.5",
+      "commit": "a202a000e8d3d107d1c340db933d9f09a828308a"
+    },
+    "@codemirror/lang-python": {
+      "version": "6.2.1",
+      "commit": "b29a2dd8f52bd1f3194d9a0d1d65631cda1c3c47"
+    },
+    "@codemirror/language": {
+      "version": "6.13.1",
+      "commit": "21a38068286652eceb17d8e02da88cbed52f8263"
+    },
+    "@codemirror/lint": {
+      "version": "6.9.8",
+      "commit": "f71583124fa13052d0ac1c5ead5813448a429353"
+    },
+    "@codemirror/state": {
+      "version": "6.7.6",
+      "commit": "651084c8a322b3a19b2bb3e00eee7d4a61d641af"
+    },
+    "@codemirror/streamparser": {
+      "version": "6.0.0",
+      "commit": "e8750deb555c08c6b9cea9956daf748c23e3da92"
+    },
+    "@codemirror/view": {
+      "version": "6.44.0",
+      "commit": "83a9e9e8ad2827fde3f12b4fb2ccec6630404742"
+    },
+    "@fontsource/cinzel": {
+      "version": "5.3.0",
+      "commit": "02b28c06b126c852a5b966b44aef777ca923f6f6"
+    },
+    "@fontsource/crimson-text": {
+      "version": "5.3.0",
+      "commit": "02b28c06b126c852a5b966b44aef777ca923f6f6"
+    },
+    "@fontsource/ibm-plex-mono": {
+      "version": "5.3.0",
+      "commit": "02b28c06b126c852a5b966b44aef777ca923f6f6"
+    },
+    "@fontsource/inter": {
+      "version": "5.3.0",
+      "commit": "02b28c06b126c852a5b966b44aef777ca923f6f6"
+    },
+    "@jitl/quickjs-ffi-types": {
+      "version": "0.32.0",
+      "commit": "df4efb9ef2cb25c417ecb57986da462d11b244ed"
+    },
+    "@jitl/quickjs-wasmfile-debug-asyncify": {
+      "version": "0.32.0",
+      "commit": "df4efb9ef2cb25c417ecb57986da462d11b244ed"
+    },
+    "@jitl/quickjs-wasmfile-debug-sync": {
+      "version": "0.32.0",
+      "commit": "df4efb9ef2cb25c417ecb57986da462d11b244ed"
+    },
+    "@jitl/quickjs-wasmfile-release-asyncify": {
+      "version": "0.32.0",
+      "commit": "df4efb9ef2cb25c417ecb57986da462d11b244ed"
+    },
+    "@jitl/quickjs-wasmfile-release-sync": {
+      "version": "0.32.0",
+      "commit": "df4efb9ef2cb25c417ecb57986da462d11b244ed"
+    },
+    "@lezer/common": {
+      "version": "1.5.7",
+      "commit": "885cff0d1b1623eb4c684ae2dda0e14624cb4543"
+    },
+    "@lezer/highlight": {
+      "version": "1.2.5",
+      "commit": "411321ba47cffc8845e79e1a3c773e0bcaf8b5b5"
+    },
+    "@lezer/javascript": {
+      "version": "1.5.7",
+      "commit": "779f6a9fbb302df49457a0e8c58bc7ff14b7ee14"
+    },
+    "@lezer/lr": {
+      "version": "1.4.13",
+      "commit": "df257eb65972a2eefef4c938108c6a0a5363eef5"
+    },
+    "@lezer/python": {
+      "version": "1.1.20",
+      "commit": "411ed29248c897877cec6f81e262057ff869db1d"
+    },
+    "@marijn/find-cluster-break": {
+      "version": "1.0.4",
+      "commit": "098961685c964055851434a40cbffb815057cc06"
+    },
+    "acorn": {
+      "version": "8.19.0",
+      "commit": "0e0ece7cc7202624d4aca531be4b515b0114b5d0"
+    },
+    "crelt": {
+      "version": "1.0.7",
+      "commit": "86f0f8a7ebc3a8655aa55c307e5f2d97c72c2d46"
+    },
+    "jsbi": {
+      "version": "3.2.5",
+      "commit": "85d3d1656f8255486befae89d979b8dce612e900"
+    },
+    "lucide-react": {
+      "version": "0.468.0",
+      "commit": "f12b0de177fbc2a6795e99be065887e72b237123"
+    },
+    "quickjs-emscripten": {
+      "version": "0.32.0",
+      "commit": "df4efb9ef2cb25c417ecb57986da462d11b244ed"
+    },
+    "quickjs-emscripten-core": {
+      "version": "0.32.0",
+      "commit": "df4efb9ef2cb25c417ecb57986da462d11b244ed"
+    },
+    "react": {
+      "version": "19.3.1",
+      "commit": "61aa00df822d0eb76d0362eb8b6fdd3527693efe"
+    },
+    "react-dom": {
+      "version": "19.3.1",
+      "commit": "61aa00df822d0eb76d0362eb8b6fdd3527693efe"
+    },
+    "scheduler": {
+      "version": "0.28.0",
+      "commit": "1d34f91dfde6bba84d08b683aaba164c7194dacb"
+    },
+    "skulpt": {
+      "version": "1.2.0",
+      "commit": "e3c1c1a4e081362d96ba8afc5997be516b437f30"
+    },
+    "style-mod": {
+      "version": "4.1.5",
+      "commit": "016e312a96913014ac794434ab777cbd2c5c0344"
+    },
+    "w3c-keyname": {
+      "version": "2.2.8",
+      "commit": "5ea93b04bb62230c7de4165e3a9b5c840f05cd44"
+    }
+  },
+  "embedded": [
+    {
+      "name": "fastestsmallesttextencoderdecoder",
+      "version": "1.0.22",
+      "commit": "1d75dcef4535610b057d9f94b64a9f5a349ad34d",
+      "url": "https://registry.npmjs.org/fastestsmallesttextencoderdecoder/-/fastestsmallesttextencoderdecoder-1.0.22.tgz",
+      "sourceSha256": "498c49338e0adf6bc64acfcf6dd47bb4c17a61fa6bc6446842c7dfa85606a1fc"
+    },
+    {
+      "name": "jsbi",
+      "version": "3.1.4",
+      "commit": "2af14046bea7aaafc4db211dc4a786b2f5f08ccd",
+      "url": "https://registry.npmjs.org/jsbi/-/jsbi-3.1.4.tgz",
+      "sourceSha256": "0b545d7b6e76ca8ac4bafc6cee6a68a75de3b23e0c5fed75481366803f71f646"
+    },
+    {
+      "name": "process",
+      "version": "0.11.10",
+      "commit": "557aa46f283caccce603dbb9c376b3d81067c510",
+      "url": "https://registry.npmjs.org/process/-/process-0.11.10.tgz",
+      "sourceSha256": "a199f9fdd8f0f94be4bfe5407c4969d261aa6f080c372c1a359815dc6187f32c"
+    },
+    {
+      "name": "setimmediate",
+      "version": "1.0.5",
+      "commit": "f1ccbfdf09cb93aadf77c4aa749ea554503b9234",
+      "url": "https://registry.npmjs.org/setimmediate/-/setimmediate-1.0.5.tgz",
+      "sourceSha256": "9dc2eb8ff83f16f42fa5d9721bc15ac5a0b12eca91d185b7840dacf3381b3cd7"
+    },
+    {
+      "name": "strftime",
+      "version": "0.10.0",
+      "commit": "793ecfb7b492da0818c60ca205e86799027d4c1d",
+      "url": "https://registry.npmjs.org/strftime/-/strftime-0.10.0.tgz",
+      "sourceSha256": "061a360e8126a72678565d2b1788d4104b9fdb344c208d0cce120df0e53e5974"
+    }
+  ],
+  "embeddedNoticeSources": [
+    {
+      "name": "Feather (Lucide icon portions)",
+      "url": "https://raw.githubusercontent.com/feathericons/feather/1b002399e8758fb2bccea4d07312dc9e0f43dcb8/LICENSE",
+      "sha256": "308028e93fcf84972523cdf6e616f73168546b4953895f516d01287f16fe7bee"
+    },
+    {
+      "name": "CPython portions of Skulpt",
+      "url": "https://raw.githubusercontent.com/python/cpython/63a976e114f4c20656ca211b7f545b329d1b6675/LICENSE",
+      "sha256": "20670dc0c110d4ba22ac52bcfbdd46d31bda5e2adb539c78aa86c81b7c82d95b"
+    },
+    {
+      "name": "PyPy portions of Skulpt",
+      "url": "https://raw.githubusercontent.com/pypy/pypy/ae9d4390ce7be7d36e38ffc35703c63041b9d76a/LICENSE",
+      "sha256": "6e2ce86949979167170f578c6c41a99a832ae0992d1e33381f84326c463ce6c6"
+    },
+    {
+      "name": "Emscripten 5.0.1 runtime",
+      "url": "https://raw.githubusercontent.com/emscripten-core/emscripten/8c5f43157a3f069ade75876e23061330521eabde/LICENSE",
+      "sha256": "620a78084fc7ca97c0b5dea9abf891f3ffcadfdbf305276f099c9c4e12fc1d86"
+    },
+    {
+      "name": "musl libc in Emscripten",
+      "url": "https://raw.githubusercontent.com/emscripten-core/emscripten/8c5f43157a3f069ade75876e23061330521eabde/system/lib/libc/musl/COPYRIGHT",
+      "sha256": "f9bc4423732350eb0b3f7ed7e91d530298476f8fec0c6c427a1c04ade22655af"
+    },
+    {
+      "name": "LLVM runtime license with compiler exception",
+      "url": "https://raw.githubusercontent.com/llvm/llvm-project/87f0227cb60147a26a1eeb4fb06e3b505e9c7261/compiler-rt/LICENSE.TXT",
+      "sha256": "1a8f1058753f1ba890de984e48f0242a3a5c29a6a8f2ed9fd813f36985387e8d"
+    },
+    {
+      "name": "Unicode character data",
+      "url": "https://raw.githubusercontent.com/unicode-org/unicodetools/67a24e84716ff24aef6375d619d990b5ca456fa2/LICENSE",
+      "sha256": "fe5c62b543e287981db198f2acfa0ca732d12591a1024536dc8fd85dacd77104"
+    },
+    {
+      "name": "FastestSmallestTextEncoderDecoder in Skulpt",
+      "url": "https://raw.githubusercontent.com/anonyco/FastestSmallestTextEncoderDecoder/f04c88cf11024672e4d3e3dd59b9530b50eefbed/LICENSE",
+      "sha256": "7179683e8000e6bdc9bbc60d85edf0a4ac8e76f951857f54fcb775d5886f1309"
+    },
+    {
+      "name": "webpack bootstrap embedded in Skulpt",
+      "url": "https://raw.githubusercontent.com/webpack/webpack/444e59f8a427f94f0064cae6765e5a3c4b78596d/LICENSE",
+      "sha256": "9068a8782d2fb4c6e432cfa25334efa56f722822180570802bf86e71b6003b1e"
+    },
+    {
+      "name": "GNU GPL version 3 for the pythonds Python package",
+      "url": "https://raw.githubusercontent.com/psads/pythonds3/4177480c0c43912dd007e19a206d51b451e629bc/LICENSE",
+      "sha256": "e79e9c8a0c85d735ff98185918ec94ed7d175efc377012787aebcf3b80f0d90b"
+    },
+    {
+      "name": "strptime metadata at revision identified by Skulpt",
+      "url": "https://raw.githubusercontent.com/Katochimoto/strptime/bef3182332b65794c2568e6e3ba849fe2cd80809/package.json",
+      "sha256": "5248448ee1908fb0d552719b8ee7355c84a1e81f0c80527a1b39d24142624817"
+    },
+    {
+      "name": "process shim in Skulpt",
+      "url": "https://registry.npmjs.org/process/-/process-0.11.10.tgz#LICENSE",
+      "sha256": "59a400d04c5078579acc27ddd6452c1bdf763f9506e01364700935fbb1a7c91b"
+    },
+    {
+      "name": "setimmediate shim in Skulpt",
+      "url": "https://registry.npmjs.org/setimmediate/-/setimmediate-1.0.5.tgz#LICENSE.txt",
+      "sha256": "c4b4ad3a5746f1f5249a6dd90396ec519264e1bb02e01e48a6522c48a3a97cb4"
+    }
+  ],
+  "noticeFileSha256": "d00b937c301a02ecb6ba0141ef43d1fe8ff20a70526aeb19caaa48e47152e234"
+}
