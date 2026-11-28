@@ -1,13 +1,15 @@
 # CodeQuest QA remediation status
 
-Updated November 27, 2026. Status: deployed and independently verified.
+Updated November 28, 2026. Status: deployed to both public hosts and independently verified.
 
-- Public game: https://alexismycity.github.io/codequest-alpha/
+- Public GitHub Pages game: https://alexismycity.github.io/codequest-alpha/
+- Public ChatGPT Sites game: https://codequest-realms-of-logic.uppergazelle.chatgpt.site/
 - Deployment repository: https://github.com/Alexismycity/codequest-alpha
-- Private development source revision: `1c5755abb561e9388801860485ddb2e9ec3be511`
-- Public deployment commit: `549695dff26ddbf007650388bfaa2c6881912763`
-- Successful Pages workflow: https://github.com/Alexismycity/codequest-alpha/actions/runs/46110361514
-- Production offline-cache release: `82627a24319baf`
+- Private development source revision: `22b121c0beb7f10f0ce85fcdcdd7d5cb0e26f3c5`
+- Public deployment commit: `2e468bc2fa934fe31fe7bf7e300d9b60c9ab134d`
+- Successful Pages workflow: https://github.com/Alexismycity/codequest-alpha/actions/runs/46180864689
+- Production offline-cache release: `2527e8cffd9ec8`
+- ChatGPT Sites release: version 5 from the same reviewed source
 
 ## Bug register disposition
 
@@ -18,7 +20,7 @@ Updated November 27, 2026. Status: deployed and independently verified.
 | CQ-003 | Resolved | Semaphore Wharf and Ballast Pair give Python and JavaScript data-access examples. Ballast Pair explicitly aligns weight and berth indices. |
 | CQ-O01 | Resolved | Rewards commit before continuation. A failed journal write preserves the passing replay and supports a one-time retry without duplicate rewards. |
 
-The follow-up also adds accessible roving workspace tabs, editor exit instructions, dialog focus restoration, keyboard map painting, direct coordinate inspection, journal startup gating, transactional corrupt-record recovery, temporary play without overwriting the browser record, concurrent-draft conflict handling, rejected-final-promise errors, independently certified route tolls, and bounded three-version offline cache retention.
+The follow-up also adds accessible roving workspace tabs, editor exit instructions, dialog focus restoration, keyboard map painting, direct coordinate inspection, journal startup gating, transactional corrupt-record recovery, temporary play without overwriting the browser record, concurrent-draft conflict handling, rejected-final-promise errors, independently certified route tolls, bounded three-version offline cache retention, byte-verified offline installation, stricter mission-schema certification, and stale-package release protection.
 
 ## Final verification
 
@@ -26,12 +28,12 @@ The follow-up also adds accessible roving workspace tabs, editor exit instructio
 | --- | --- |
 | TypeScript, diff hygiene, licenses | Passed. Notices cover 37 packages and 13 embedded Python sources. |
 | Production dependency audit | Zero known vulnerabilities. |
-| Headless tests | 88 passed. |
-| Browser tests | 46 passed in each of Chrome, WebKit, and Firefox 159 on Ubuntu 24.04 ARM64. No failures or skips. |
+| Headless tests | 92 passed. |
+| Browser tests | The exact package passed 49 flows in Chromium and 49 in WebKit. The unchanged application bundle previously passed all 49 in Linux Firefox 159; native macOS Firefox still cannot create its temporary profile. |
 | Campaign certification | 616 missions, 1,838 worlds, 1,222 transfer cases, 7,352 references, 72 alternatives, and 6,610 negative probes passed deterministically. |
 | Loadout certification | 9,190 runs passed across five unequipped heroes. |
 | Public integrity | All 37 served production files and all 39 public Git blobs match the reviewed release. JavaScript and WebAssembly MIME types are correct. |
-| Live gameplay | Python and JavaScript passed online and offline. Rewards and drafts survived reload. Export/import passed in a fresh browser context. |
+| Live gameplay | Both public hosts passed Python and JavaScript online and offline. Rewards and drafts survived reload. GitHub Pages export/import passed in a fresh browser context. |
 
 The public `main` branch contains compiled deployment output only. Editable source, local paths, credentials, private hosting metadata, and development history were not published.
 
