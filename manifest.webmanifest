@@ -1,0 +1,19 @@
+{
+  "name": "CodeQuest: Realms of Logic",
+  "short_name": "CodeQuest",
+  "description": "A single-player programming RPG for Python and JavaScript.",
+  "id": "./",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#111411",
+  "theme_color": "#111411",
+  "icons": [
+    {
+      "src": "./crest.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
