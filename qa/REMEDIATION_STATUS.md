@@ -34,7 +34,7 @@ The follow-up also adds accessible roving workspace tabs, editor exit instructio
 | Loadout certification | 9,190 runs passed across five unequipped heroes. |
 | Public integrity | All 37 served production files and all 39 public Git blobs match the reviewed release. JavaScript and WebAssembly MIME types are correct. |
 | Live gameplay | Both public hosts passed Python and JavaScript online and offline. Rewards and drafts survived reload. GitHub Pages export/import passed in a fresh browser context. |
-| Complete production journal | A fresh GitHub Pages browser profile earned all 616 missions, rejected the required wrong submissions without changing rewards, restored 30,890 XP, 5,758 gold, and 628 gems after reload, and imported the complete journal into a clean context. |
+| Complete production journals | Independent JavaScript and Python profiles each earned all 616 missions, rejected the required wrong submissions without changing rewards, restored 30,890 XP, 5,758 gold, and 628 gems after reload, and imported the complete journal into a clean context. Python disconnected at practice mission 281 and completed the remaining 282 missions offline. |
 
 The public `main` branch contains compiled deployment output only. Editable source, local paths, credentials, private hosting metadata, and development history were not published.
 
