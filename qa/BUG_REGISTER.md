@@ -1,4 +1,6 @@
-# Bug register
+# Bug register — initial QA snapshot
+
+> **Historical record · November 27, 2026.** This document preserves the first black-box QA pass, before the editable source and current test suite were available. Statements such as “source unavailable,” open regressions, and proposed remediation describe that point in time. See [REMEDIATION_STATUS.md](REMEDIATION_STATUS.md) for the deployed disposition of CQ-001, CQ-002, CQ-003, and CQ-O01, and [TEST_COVERAGE.md](TEST_COVERAGE.md) for current coverage.
 
 No P0 or P1 game defect was established across the completed 53 story and 550 practice missions. This is limited evidence and not a statement that no such defect exists.
 
