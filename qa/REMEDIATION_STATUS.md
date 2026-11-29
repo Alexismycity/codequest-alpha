@@ -7,7 +7,8 @@ The current certification summary in `TEST_COVERAGE.md` was reconciled at commit
 - Public GitHub Pages game: https://alexismycity.github.io/codequest-alpha/
 - Public ChatGPT Sites game: https://codequest-realms-of-logic.uppergazelle.chatgpt.site/
 - Deployment repository: https://github.com/Alexismycity/codequest-alpha
-- Current verification/package source revision: `43dc69b436c0c636be4294c20cd1c6b284abf4ae`\n- Playable application source revision: `43acc6767ba8458ca8b9c5c48f317a168f0d0adc` (runtime unchanged by the verifier follow-up)
+- Current verification/package source revision: `43dc69b436c0c636be4294c20cd1c6b284abf4ae`
+- Playable application source revision: `43acc6767ba8458ca8b9c5c48f317a168f0d0adc` (runtime unchanged by the verifier follow-up)
 - Public deployment commit: `2852a478821f212996fb6fb196fb08670ccec93b`
 - Successful Pages workflow: https://github.com/Alexismycity/codequest-alpha/actions/runs/46212190857
 - Production offline-cache release: `8bddfd008509a2`
