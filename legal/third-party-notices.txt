@@ -15,7 +15,7 @@ See credits.html for the project art and the Python library source archive.
 @codemirror/lint 6.9.8
 @codemirror/state 6.7.6
 @codemirror/streamparser 6.0.0
-@codemirror/view 6.44.0
+@codemirror/view 6.44.2
 
 MIT License
 

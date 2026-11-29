@@ -6,4 +6,4 @@ CodeQuest is a free single-player programming RPG. Write real Python or JavaScri
 
 This branch contains the reviewed static deployment. It includes compiled browser files, embedded runtime assets, and open-source notices. Development history and editable source are maintained separately. The independent QA evidence is available on the [`codex/qa-playtest-2026-11-27`](https://github.com/Alexismycity/codequest-alpha/tree/codex/qa-playtest-2026-11-27/qa) branch.
 
-Deployment source revision `22b121c0beb7f10f0ce85fcdcdd7d5cb0e26f3c5`. Progress stays in this browser origin. Export the player journal before clearing site data or moving to another host.
+Deployment source revision `43acc6767ba8458ca8b9c5c48f317a168f0d0adc`. Progress stays in this browser origin. Export the player journal before clearing site data or moving to another host.
