@@ -1,4 +1,6 @@
-# Educational review
+# Educational review — initial QA snapshot
+
+> **Historical record · November 27, 2026.** This qualitative review predates the rebuilt practice set, source-level remediation, and full two-language 616-mission production sweeps. Its learner observations remain useful, but its testing gaps are not current. See [REMEDIATION_STATUS.md](REMEDIATION_STATUS.md) and [TEST_COVERAGE.md](TEST_COVERAGE.md) for the deployed evidence and remaining research boundaries.
 
 The opening realm progresses from sequential commands to direction changes, state, variables/properties, combat targets, coordinates and switches, strings, and arithmetic. The Frontier introduces while loops. Independent solutions demonstrate that the early missions can accept real programming constructs, including an alternative JavaScript loop in the first mission.
 
