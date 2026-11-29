@@ -13,13 +13,14 @@ This branch preserves the independent black-box playtest, its screenshots and ra
 | Item | Result |
 |---|---|
 | Playable build | Offline-cache release `8bddfd008509a2` |
-| GitHub deployment | Commit `2852a478821f212996fb6fb196fb08670ccec93b`; [successful Pages workflow](https://github.com/Alexismycity/codequest-alpha/actions/runs/46212190857) |
+| GitHub deployment | Commit `6e55998d82fb6a190481607a810ce4b640c479e0`; [successful Pages workflow](https://github.com/Alexismycity/codequest-alpha/actions/runs/46213046886) |
 | ChatGPT Sites | Public version 6; playable files match the same certified application build |
 | Headless suite | 97 tests passed |
 | Normal browser suite | 49 Chromium and 49 WebKit flows passed; the unchanged application bundle previously passed 49 Linux Firefox flows |
 | Campaign certification | 616 missions over 1,838 worlds, including 1,222 transfer cases, 72 alternatives, and 6,610 negative probes |
 | Complete production journals | Independent JavaScript and Python profiles each completed all 616 missions and restored 30,890 XP, 5,758 gold, and 628 gems after reload |
-| Public integrity | All 37 served production files and all 39 Git blobs match the reviewed Pages package |
+| Public integrity | All 37 served production files and all 40 Git blobs match the reviewed Pages package |
+| License | GitHub detects the root project license as SPDX `MIT`; third-party notices remain under `legal/` |
 
 ## Historical reports
 
