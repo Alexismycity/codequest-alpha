@@ -2,14 +2,16 @@
 
 Updated November 28, 2026. Status: deployed to both public hosts and independently verified.
 
+The current certification summary in `TEST_COVERAGE.md` was reconciled at commit `47f3e831889619f120a932ba7053dc024ec1e3d0`; the original 603-mission exploration remains preserved as historical evidence.
+
 - Public GitHub Pages game: https://alexismycity.github.io/codequest-alpha/
 - Public ChatGPT Sites game: https://codequest-realms-of-logic.uppergazelle.chatgpt.site/
 - Deployment repository: https://github.com/Alexismycity/codequest-alpha
-- Private development source revision: `43acc6767ba8458ca8b9c5c48f317a168f0d0adc`
-- Public deployment commit: `7557d694e8e7d2e3733e142b75cd14989893b6e5`
-- Successful Pages workflow: https://github.com/Alexismycity/codequest-alpha/actions/runs/46205287375
+- Current verification/package source revision: `43dc69b436c0c636be4294c20cd1c6b284abf4ae`\n- Playable application source revision: `43acc6767ba8458ca8b9c5c48f317a168f0d0adc` (runtime unchanged by the verifier follow-up)
+- Public deployment commit: `2852a478821f212996fb6fb196fb08670ccec93b`
+- Successful Pages workflow: https://github.com/Alexismycity/codequest-alpha/actions/runs/46212190857
 - Production offline-cache release: `8bddfd008509a2`
-- ChatGPT Sites release: version 6 from the same reviewed source
+- ChatGPT Sites release: public version 6 from the playable application source above
 
 ## Bug register disposition
 
@@ -28,7 +30,7 @@ The follow-up also adds accessible roving workspace tabs, editor exit instructio
 | --- | --- |
 | TypeScript, diff hygiene, licenses | Passed. Notices cover 37 packages and 13 embedded Python sources. |
 | Production dependency audit | Zero known vulnerabilities. |
-| Headless tests | 95 passed. |
+| Headless tests | 97 passed, including strict GitHub Pages target and browser-selection regressions. |
 | Browser tests | The exact package passed 49 flows in Chromium and 49 in WebKit. The unchanged application bundle previously passed all 49 in Linux Firefox 159; native macOS Firefox still cannot create its temporary profile. |
 | Campaign certification | 616 missions, 1,838 worlds, 1,222 transfer cases, 7,352 references, 72 alternatives, and 6,610 negative probes passed deterministically. |
 | Loadout certification | 9,190 runs passed across five unequipped heroes. |
