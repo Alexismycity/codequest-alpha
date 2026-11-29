@@ -2,6 +2,25 @@
 
 See LEVEL_COMPLETION_MATRIX.csv for the full 603-entry inventory and individual statuses. Initial locking is separate from untested status.
 
+## Current certified release coverage · November 28, 2026
+
+This section is the source of truth for the deployed release. The 603-entry matrix and the exploratory results below are preserved as historical evidence from the first QA campaign; CodeQuest now contains 53 story and 563 practice missions. Exact source, deployment, build, and workflow identifiers are in [REMEDIATION_STATUS.md](REMEDIATION_STATUS.md).
+
+| Area | Current evidence | Remaining boundary |
+|---|---|---|
+| Complete campaign UI | Independent JavaScript and Python profiles each completed all 616 missions on GitHub Pages, rejected required wrong submissions without changing rewards, restored the complete journal after reload, and imported it into a clean context. Python completed the final 282 missions offline. | Automated walkthroughs do not establish learning outcomes. |
+| Curriculum and transfer | Deterministic certification covers 616 missions, 1,838 worlds, 1,222 transfer cases, 7,352 references, 72 alternatives, and 6,610 negative probes. | New curriculum changes must rerun certification. |
+| Simulation and execution | Both languages cover movement, pathfinding, collection, doors, switches, combat, health, abilities, replay, Stop, timeouts, stack exhaustion, syntax/runtime locations, bounded loops, free coding, and final-promise rejection. | The embedded QuickJS wrapper has no host tracker for a detached rejected promise followed by an unrelated final expression. |
+| Persistence and recovery | Parallel-tab edits and one-time rewards, migration, corrupt-record backup recovery, failed and oversized writes, explicit import validation, export/import, stale-draft conflicts, and cross-origin save transfer are covered. | Progress remains local to each browser origin; export before clearing data or changing hosts. |
+| Loadout and Workshop | 9,190 certified loadout runs cover five unequipped heroes. Browser flows cover unlocking, purchasing, equipping, ability use, keyboard map painting, persistent custom maps, legacy repair, and real Python play. The Workshop verifier also agrees with exhaustive physical walks over 200 seeded layouts. | Cosmetic and curriculum changes still need visual review. |
+| Accessibility and responsive UI | Browser tests cover accessible names and states, announced filter counts, roving tabs, focus restoration, editor exit instructions, keyboard map painting and inspection, typed coordinates, 320 px loadout, 390 px navigation, tablet layout, and document overflow. | A real assistive-technology audit and participant observation remain open. |
+| Offline and update safety | Tests cover byte-verified installation, public subpaths, both interpreters offline, interrupted installs and updates, altered/sign-in response rejection, bounded three-version caches, and save transfer while storage is blocked. | Browser storage eviction remains outside application control. |
+| Browsers and public hosts | The exact package passed 49 Chromium and 49 WebKit flows. The unchanged application bundle previously passed 49 Linux Firefox flows. Both public hosts passed Python and JavaScript online and offline. | Native macOS Firefox 159 cannot create its temporary automation profile on this host; it fails before CodeQuest loads. |
+| Integrity, licensing and dependencies | 95 headless tests, TypeScript, release-source checks, 37-package and 13-source notices, and a zero-vulnerability production audit passed. All 37 served files and 39 public Git blobs match the reviewed Pages release. | Recheck after every package or build change. |
+| Audio | CodeQuest has no audio subsystem in the current product scope. | Add dedicated testing if audio is introduced. |
+
+## Initial exploratory matrix (historical)
+
 | Area | Status | Evidence or remaining work |
 |---|---|---|
 | Full story campaign | Verified | 53/53; final atlas after reload, session.log, result screenshots and earned profile. |
@@ -24,7 +43,7 @@ From the qa directory, install dependencies with npm ci; use an installed Chrome
 
 Initial harness failures are preserved separately as *-regression-initial.json. Treat failed assertions as investigation leads, not automatically product bugs.
 
-## Story completion checkpoint
+## Initial story completion checkpoint (historical)
 
 53/53 story missions completed via normal UI. Final story profile: 5475 XP, 1254 gold, 64 gems. Deployed and local regression each passed 15/16; mobile overflow reproduced (CQ-002). Initial deployed stress passed 7/9; corrected confirmation run passed 8/9, including confirmed rewards surviving reload during replay. Mobile overflow remained the sole failure. Individual incorrect and alternate solution coverage remains incomplete. No source development build was available; local comparison used the public static build.
 
@@ -32,7 +51,7 @@ Initial harness failures are preserved separately as *-regression-initial.json. 
 
 The first practice mission rejected a missing dispatch and a deliberately incorrect dispatch without XP changes. An alternative generator-expression solution succeeded and awarded 35 XP. All three checks passed in the deployed Chrome run (evidence/practice-negative.json and screenshots; tests/practice-negative.mjs). The same run identified the Workshop button as the 390px overflow source.
 
-## Current practice results
+## Initial practice inventory result (historical)
 
 Story 53/53 complete; practice 550/550 complete, 0 failed, 0 partial, 0 attempted, 0 untested. Total 603/603 entries completed.
 
