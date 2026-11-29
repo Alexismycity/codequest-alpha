@@ -1,4 +1,6 @@
-# Remediation and continuation roadmap
+# Remediation and continuation roadmap — initial plan
+
+> **Historical record · November 27, 2026.** The established product defects and automated validation priorities below were completed or superseded by the source-backed remediation. This list is retained to show the original plan, not as an active backlog. See [REMEDIATION_STATUS.md](REMEDIATION_STATUS.md) for final dispositions and [TEST_COVERAGE.md](TEST_COVERAGE.md) for current limits.
 
 1. **P1 validation priority:** all 603 missions are verified through ordinary UI play. Expand per-mission negative, alternative-solution and JavaScript coverage; retain evidence and use the existing playthrough runner for regressions.
 2. **P1 validation priority:** expand execution and storage recovery testing; Stop, rapid clicks, duplicate rewards and ordinary refresh were verified. Add cross-browser tests once engines are available.
