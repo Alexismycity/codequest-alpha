@@ -1,4 +1,6 @@
-# Gameplay quality scorecard
+# Gameplay quality scorecard — initial QA snapshot
+
+> **Historical record · November 27, 2026.** These scores describe the original 603-mission black-box assessment and have not been retroactively raised after remediation. The rationales’ open testing gaps are preserved as evidence of what was known then. See [REMEDIATION_STATUS.md](REMEDIATION_STATUS.md) and [TEST_COVERAGE.md](TEST_COVERAGE.md) for the current 616-mission certification and deployed status.
 
 Scale: 0 unusable, 25 major barriers, 50 functional but substantial gaps, 75 solid early product, 100 consistently polished and validated. These are qualitative product judgments, with coverage reported separately. All 603 catalogued missions completed through the deployed interface, comprising 53 story missions and 550 practice variants.
 
