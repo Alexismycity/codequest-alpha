@@ -7,12 +7,13 @@ The current certification summary in `TEST_COVERAGE.md` was reconciled at commit
 - Public GitHub Pages game: https://alexismycity.github.io/codequest-alpha/
 - Public ChatGPT Sites game: https://codequest-realms-of-logic.uppergazelle.chatgpt.site/
 - Deployment repository: https://github.com/Alexismycity/codequest-alpha
-- Current verification/package source revision: `43dc69b436c0c636be4294c20cd1c6b284abf4ae`
+- Current verification/package source revision: `00667cd14e8afb0ef08dec6590e72e5355b29853`
 - Playable application source revision: `43acc6767ba8458ca8b9c5c48f317a168f0d0adc` (runtime unchanged by the verifier follow-up)
-- Public deployment commit: `2852a478821f212996fb6fb196fb08670ccec93b`
-- Successful Pages workflow: https://github.com/Alexismycity/codequest-alpha/actions/runs/46212190857
+- Public deployment commit: `6e55998d82fb6a190481607a810ce4b640c479e0`
+- Successful Pages workflow: https://github.com/Alexismycity/codequest-alpha/actions/runs/46213046886
 - Production offline-cache release: `8bddfd008509a2`
 - ChatGPT Sites release: public version 6 from the playable application source above
+- Repository license: root `LICENSE` is detected by GitHub as SPDX `MIT`; third-party notices remain under `legal/`
 
 ## Bug register disposition
 
@@ -35,7 +36,7 @@ The follow-up also adds accessible roving workspace tabs, editor exit instructio
 | Browser tests | The exact package passed 49 flows in Chromium and 49 in WebKit. The unchanged application bundle previously passed all 49 in Linux Firefox 159; native macOS Firefox still cannot create its temporary profile. |
 | Campaign certification | 616 missions, 1,838 worlds, 1,222 transfer cases, 7,352 references, 72 alternatives, and 6,610 negative probes passed deterministically. |
 | Loadout certification | 9,190 runs passed across five unequipped heroes. |
-| Public integrity | All 37 served production files and all 39 public Git blobs match the reviewed release. JavaScript and WebAssembly MIME types are correct. |
+| Public integrity | All 37 served production files and all 40 public Git blobs match the reviewed release. JavaScript and WebAssembly MIME types are correct. |
 | Live gameplay | Both public hosts passed Python and JavaScript online and offline. Rewards and drafts survived reload. GitHub Pages export/import passed in a fresh browser context. |
 | Complete production journals | Independent JavaScript and Python profiles each earned all 616 missions, rejected the required wrong submissions without changing rewards, restored 30,890 XP, 5,758 gold, and 628 gems after reload, and imported the complete journal into a clean context. Python disconnected at practice mission 281 and completed the remaining 282 missions offline. |
 
