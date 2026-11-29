@@ -1,4 +1,6 @@
-# CodeQuest alpha — playtest report
+# CodeQuest alpha — initial playtest report
+
+> **Historical record · November 27, 2026.** This report preserves the first black-box campaign pass, when only deployed artifacts were available. Its “current,” “unverified,” and remaining-work statements are point-in-time findings, not the present release status. See [REMEDIATION_STATUS.md](REMEDIATION_STATUS.md) and [TEST_COVERAGE.md](TEST_COVERAGE.md) for current source-backed, cross-browser, offline, persistence, loadout, Workshop, and full-campaign evidence.
 
 **27 November 2026 | Deployed GitHub Pages build | Isolated Chrome profiles**
 
@@ -48,7 +50,7 @@ Both environments passed 15/16 regression checks; mobile overflow reproduced. In
 
 Representative practice dispatch checks rejected both an absent and an incorrect answer with no XP reward; a distinct generator-expression solution succeeded and earned 35 XP. The negative cases exercised the extra dispatch objective separately from the base mission, and are recorded in evidence/practice-negative.json. The UI disclosed each dispatch objective and data key.
 
-## Current practice results
+## Initial practice results (historical)
 
 Story 53/53 complete; practice 550/550 complete, 0 failed, 0 partial, 0 attempted, 0 untested. Total 603/603 entries completed.
 
