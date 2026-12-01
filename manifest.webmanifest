@@ -10,10 +10,50 @@
   "theme_color": "#111411",
   "icons": [
     {
-      "src": "./crest.svg",
-      "sizes": "any",
-      "type": "image/svg+xml",
+      "src": "./crest-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
       "purpose": "any"
+    },
+    {
+      "src": "./crest-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./crest-maskable.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Learning Passport",
+      "url": "./?open=passport",
+      "icons": [{ "src": "./crest-192.png", "sizes": "192x192" }]
+    },
+    {
+      "name": "Workshop",
+      "url": "./?open=workshop",
+      "icons": [{ "src": "./crest-192.png", "sizes": "192x192" }]
+    }
+  ],
+  "screenshots": [
+    {
+      "src": "./art/install-desktop.webp",
+      "sizes": "1280x800",
+      "type": "image/webp",
+      "form_factor": "wide",
+      "label": "First Light mission with map and Python editor"
+    },
+    {
+      "src": "./art/install-mobile.webp",
+      "sizes": "390x844",
+      "type": "image/webp",
+      "form_factor": "narrow",
+      "label": "First Light mission in the mobile layout"
     }
   ]
 }
