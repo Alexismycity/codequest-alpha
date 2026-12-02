@@ -8,4 +8,4 @@ This branch contains the reviewed static deployment. It includes compiled browse
 
 Original CodeQuest materials use the [MIT license](LICENSE). Distributed third-party software and fonts retain the licenses collected under [`legal/`](legal/).
 
-Deployment source revision `7510f371f638a0d566c9f2bf96c04df8bd4d7f32`. Progress stays in each browser origin, so the two public hosts keep separate journals. Export the player journal before clearing site data or moving to another host.
+Deployment source revision `60d8006b43b58d226b907a979c453aa63a2ca719`. Progress stays in each browser origin, so the two public hosts keep separate journals. Export the player journal before clearing site data or moving to another host.
